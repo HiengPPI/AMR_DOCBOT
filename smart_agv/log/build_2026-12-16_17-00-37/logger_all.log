@@ -1,0 +1,211 @@
+[0.344s] DEBUG:colcon:Command line arguments: ['/usr/bin/colcon', 'build', '--symlink-install', '--packages-select', 'yesense_std_ros2']
+[0.345s] DEBUG:colcon:Parsed command line arguments: Namespace(log_base=None, log_level=None, verb_name='build', build_base='build', install_base='install', merge_install=False, symlink_install=True, test_result_base=None, continue_on_error=False, executor='parallel', parallel_workers=6, event_handlers=None, ignore_user_meta=False, metas=['./colcon.meta'], base_paths=['.'], packages_ignore=None, packages_ignore_regex=None, paths=None, packages_up_to=None, packages_up_to_regex=None, packages_above=None, packages_above_and_dependencies=None, packages_above_depth=None, packages_select_by_dep=None, packages_skip_by_dep=None, packages_skip_up_to=None, packages_select_build_failed=False, packages_skip_build_finished=False, packages_select_test_failures=False, packages_skip_test_passed=False, packages_select=['yesense_std_ros2'], packages_skip=None, packages_select_regex=None, packages_skip_regex=None, packages_start=None, packages_end=None, allow_overriding=[], cmake_args=None, cmake_target=None, cmake_target_skip_unavailable=False, cmake_clean_cache=False, cmake_clean_first=False, cmake_force_configure=False, ament_cmake_args=None, catkin_cmake_args=None, catkin_skip_building_tests=False, mixin_files=None, mixin=None, verb_parser=<colcon_mixin.mixin.mixin_argument.MixinArgumentDecorator object at 0xffffabaaf0d0>, verb_extension=<colcon_core.verb.build.BuildVerb object at 0xffffaba69000>, main=<bound method BuildVerb.main of <colcon_core.verb.build.BuildVerb object at 0xffffaba69000>>, mixin_verb=('build',))
+[0.837s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) check parameters
+[0.837s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) check parameters
+[0.837s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) check parameters
+[0.838s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) check parameters
+[0.838s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) discover
+[0.838s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) discover
+[0.838s] INFO:colcon.colcon_core.package_discovery:Crawling recursively for packages in '/home/jetson_orin/agv_wifi_update/smart_agv'
+[0.839s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ignore', 'ignore_ament_install']
+[0.840s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore'
+[0.840s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore_ament_install'
+[0.840s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_pkg']
+[0.840s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_pkg'
+[0.841s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_meta']
+[0.841s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_meta'
+[0.841s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ros']
+[0.841s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ros'
+[0.923s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['cmake', 'python']
+[0.923s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'cmake'
+[0.924s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python'
+[0.924s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['python_setup_py']
+[0.924s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python_setup_py'
+[0.924s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extensions ['ignore', 'ignore_ament_install']
+[0.925s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extension 'ignore'
+[0.925s] Level 1:colcon.colcon_core.package_identification:_identify(build) ignored
+[0.925s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extensions ['ignore', 'ignore_ament_install']
+[0.926s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extension 'ignore'
+[0.926s] Level 1:colcon.colcon_core.package_identification:_identify(install) ignored
+[0.926s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extensions ['ignore', 'ignore_ament_install']
+[0.927s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extension 'ignore'
+[0.927s] Level 1:colcon.colcon_core.package_identification:_identify(log) ignored
+[0.927s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ignore', 'ignore_ament_install']
+[0.928s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore'
+[0.928s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore_ament_install'
+[0.928s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_pkg']
+[0.928s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_pkg'
+[0.929s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_meta']
+[0.929s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_meta'
+[0.932s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ros']
+[0.933s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ros'
+[0.933s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['cmake', 'python']
+[0.934s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'cmake'
+[0.934s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python'
+[0.934s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['python_setup_py']
+[0.934s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python_setup_py'
+[0.935s] Level 1:colcon.colcon_core.package_identification:_identify(src/serial_ros2) by extensions ['ignore', 'ignore_ament_install']
+[0.935s] Level 1:colcon.colcon_core.package_identification:_identify(src/serial_ros2) by extension 'ignore'
+[0.935s] Level 1:colcon.colcon_core.package_identification:_identify(src/serial_ros2) by extension 'ignore_ament_install'
+[0.936s] Level 1:colcon.colcon_core.package_identification:_identify(src/serial_ros2) by extensions ['colcon_pkg']
+[0.936s] Level 1:colcon.colcon_core.package_identification:_identify(src/serial_ros2) by extension 'colcon_pkg'
+[0.936s] Level 1:colcon.colcon_core.package_identification:_identify(src/serial_ros2) by extensions ['colcon_meta']
+[0.936s] Level 1:colcon.colcon_core.package_identification:_identify(src/serial_ros2) by extension 'colcon_meta'
+[0.937s] Level 1:colcon.colcon_core.package_identification:_identify(src/serial_ros2) by extensions ['ros']
+[0.937s] Level 1:colcon.colcon_core.package_identification:_identify(src/serial_ros2) by extension 'ros'
+[0.949s] DEBUG:colcon.colcon_core.package_identification:Package 'src/serial_ros2' with type 'ros.ament_cmake' and name 'serial'
+[0.950s] Level 1:colcon.colcon_core.package_identification:_identify(src/sllidar_ros2) by extensions ['ignore', 'ignore_ament_install']
+[0.950s] Level 1:colcon.colcon_core.package_identification:_identify(src/sllidar_ros2) by extension 'ignore'
+[0.950s] Level 1:colcon.colcon_core.package_identification:_identify(src/sllidar_ros2) by extension 'ignore_ament_install'
+[0.951s] Level 1:colcon.colcon_core.package_identification:_identify(src/sllidar_ros2) by extensions ['colcon_pkg']
+[0.951s] Level 1:colcon.colcon_core.package_identification:_identify(src/sllidar_ros2) by extension 'colcon_pkg'
+[0.951s] Level 1:colcon.colcon_core.package_identification:_identify(src/sllidar_ros2) by extensions ['colcon_meta']
+[0.951s] Level 1:colcon.colcon_core.package_identification:_identify(src/sllidar_ros2) by extension 'colcon_meta'
+[0.951s] Level 1:colcon.colcon_core.package_identification:_identify(src/sllidar_ros2) by extensions ['ros']
+[0.952s] Level 1:colcon.colcon_core.package_identification:_identify(src/sllidar_ros2) by extension 'ros'
+[0.954s] DEBUG:colcon.colcon_core.package_identification:Package 'src/sllidar_ros2' with type 'ros.ament_cmake' and name 'sllidar_ros2'
+[0.955s] Level 1:colcon.colcon_core.package_identification:_identify(src/smart_agv) by extensions ['ignore', 'ignore_ament_install']
+[0.955s] Level 1:colcon.colcon_core.package_identification:_identify(src/smart_agv) by extension 'ignore'
+[0.955s] Level 1:colcon.colcon_core.package_identification:_identify(src/smart_agv) by extension 'ignore_ament_install'
+[0.956s] Level 1:colcon.colcon_core.package_identification:_identify(src/smart_agv) by extensions ['colcon_pkg']
+[0.956s] Level 1:colcon.colcon_core.package_identification:_identify(src/smart_agv) by extension 'colcon_pkg'
+[0.956s] Level 1:colcon.colcon_core.package_identification:_identify(src/smart_agv) by extensions ['colcon_meta']
+[0.956s] Level 1:colcon.colcon_core.package_identification:_identify(src/smart_agv) by extension 'colcon_meta'
+[0.956s] Level 1:colcon.colcon_core.package_identification:_identify(src/smart_agv) by extensions ['ros']
+[0.957s] Level 1:colcon.colcon_core.package_identification:_identify(src/smart_agv) by extension 'ros'
+[0.959s] DEBUG:colcon.colcon_core.package_identification:Package 'src/smart_agv' with type 'ros.ament_python' and name 'smart_agv'
+[0.960s] Level 1:colcon.colcon_core.package_identification:_identify(src/smart_agv_lidar) by extensions ['ignore', 'ignore_ament_install']
+[0.960s] Level 1:colcon.colcon_core.package_identification:_identify(src/smart_agv_lidar) by extension 'ignore'
+[0.960s] Level 1:colcon.colcon_core.package_identification:_identify(src/smart_agv_lidar) by extension 'ignore_ament_install'
+[0.961s] Level 1:colcon.colcon_core.package_identification:_identify(src/smart_agv_lidar) by extensions ['colcon_pkg']
+[0.961s] Level 1:colcon.colcon_core.package_identification:_identify(src/smart_agv_lidar) by extension 'colcon_pkg'
+[0.961s] Level 1:colcon.colcon_core.package_identification:_identify(src/smart_agv_lidar) by extensions ['colcon_meta']
+[0.961s] Level 1:colcon.colcon_core.package_identification:_identify(src/smart_agv_lidar) by extension 'colcon_meta'
+[0.962s] Level 1:colcon.colcon_core.package_identification:_identify(src/smart_agv_lidar) by extensions ['ros']
+[0.962s] Level 1:colcon.colcon_core.package_identification:_identify(src/smart_agv_lidar) by extension 'ros'
+[0.964s] DEBUG:colcon.colcon_core.package_identification:Package 'src/smart_agv_lidar' with type 'ros.ament_python' and name 'smart_agv_lidar'
+[0.965s] Level 1:colcon.colcon_core.package_identification:_identify(src/yesense_interface) by extensions ['ignore', 'ignore_ament_install']
+[0.965s] Level 1:colcon.colcon_core.package_identification:_identify(src/yesense_interface) by extension 'ignore'
+[0.966s] Level 1:colcon.colcon_core.package_identification:_identify(src/yesense_interface) by extension 'ignore_ament_install'
+[0.966s] Level 1:colcon.colcon_core.package_identification:_identify(src/yesense_interface) by extensions ['colcon_pkg']
+[0.966s] Level 1:colcon.colcon_core.package_identification:_identify(src/yesense_interface) by extension 'colcon_pkg'
+[0.966s] Level 1:colcon.colcon_core.package_identification:_identify(src/yesense_interface) by extensions ['colcon_meta']
+[0.966s] Level 1:colcon.colcon_core.package_identification:_identify(src/yesense_interface) by extension 'colcon_meta'
+[0.967s] Level 1:colcon.colcon_core.package_identification:_identify(src/yesense_interface) by extensions ['ros']
+[0.967s] Level 1:colcon.colcon_core.package_identification:_identify(src/yesense_interface) by extension 'ros'
+[0.970s] DEBUG:colcon.colcon_core.package_identification:Package 'src/yesense_interface' with type 'ros.ament_cmake' and name 'yesense_interface'
+[0.971s] Level 1:colcon.colcon_core.package_identification:_identify(src/yesense_std_ros2) by extensions ['ignore', 'ignore_ament_install']
+[0.971s] Level 1:colcon.colcon_core.package_identification:_identify(src/yesense_std_ros2) by extension 'ignore'
+[0.971s] Level 1:colcon.colcon_core.package_identification:_identify(src/yesense_std_ros2) by extension 'ignore_ament_install'
+[0.972s] Level 1:colcon.colcon_core.package_identification:_identify(src/yesense_std_ros2) by extensions ['colcon_pkg']
+[0.972s] Level 1:colcon.colcon_core.package_identification:_identify(src/yesense_std_ros2) by extension 'colcon_pkg'
+[0.972s] Level 1:colcon.colcon_core.package_identification:_identify(src/yesense_std_ros2) by extensions ['colcon_meta']
+[0.972s] Level 1:colcon.colcon_core.package_identification:_identify(src/yesense_std_ros2) by extension 'colcon_meta'
+[0.972s] Level 1:colcon.colcon_core.package_identification:_identify(src/yesense_std_ros2) by extensions ['ros']
+[0.973s] Level 1:colcon.colcon_core.package_identification:_identify(src/yesense_std_ros2) by extension 'ros'
+[0.976s] DEBUG:colcon.colcon_core.package_identification:Package 'src/yesense_std_ros2' with type 'ros.ament_cmake' and name 'yesense_std_ros2'
+[0.976s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) using defaults
+[0.976s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) discover
+[0.976s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) using defaults
+[0.976s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) discover
+[0.977s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) using defaults
+[1.039s] INFO:colcon.colcon_core.package_selection:Skipping not selected package 'serial' in 'src/serial_ros2'
+[1.039s] INFO:colcon.colcon_core.package_selection:Skipping not selected package 'sllidar_ros2' in 'src/sllidar_ros2'
+[1.040s] INFO:colcon.colcon_core.package_selection:Skipping not selected package 'smart_agv_lidar' in 'src/smart_agv_lidar'
+[1.040s] INFO:colcon.colcon_core.package_selection:Skipping not selected package 'yesense_interface' in 'src/yesense_interface'
+[1.040s] INFO:colcon.colcon_core.package_selection:Skipping not selected package 'smart_agv' in 'src/smart_agv'
+[1.041s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) check parameters
+[1.042s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) discover
+[1.052s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 6 installed packages in /home/jetson_orin/agv_wifi_update/smart_agv/install
+[1.053s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 1 installed packages in /home/jetson_orin/abu_r2_ws/install
+[1.055s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 1 installed packages in /home/jetson_orin/abu_r1_robot/install
+[1.060s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 7 installed packages in /home/jetson_orin/abu2026_ws/install
+[1.062s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 18 installed packages in /home/jetson_orin/PPI_WS/install
+[1.063s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 1 installed packages in /home/jetson_orin/yahboomcar_ws/install
+[1.066s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 318 installed packages in /opt/ros/humble
+[1.072s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) using defaults
+[1.182s] WARNING:colcon.colcon_core.package_selection:Some selected packages are already built in one or more underlay workspaces:
+	'yesense_std_ros2' is in: /home/jetson_orin/PPI_WS/install/yesense_std_ros2, /home/jetson_orin/agv_wifi_update/smart_agv/install/yesense_std_ros2
+If a package in a merged underlay workspace is overridden and it installs headers, then all packages in the overlay must sort their include directories by workspace order. Failure to do so may result in build failures or undefined behavior at run time.
+If the overridden package is used by another package in any underlay, then the overriding package in the overlay must be API and ABI compatible or undefined behavior at run time may occur.
+
+If you understand the risks and want to override a package anyways, add the following to the command line:
+	--allow-overriding yesense_std_ros2
+
+This may be promoted to an error in a future release of colcon-override-check.
+[1.184s] Level 5:colcon.colcon_core.verb:set package 'yesense_std_ros2' build argument 'cmake_args' from command line to 'None'
+[1.184s] Level 5:colcon.colcon_core.verb:set package 'yesense_std_ros2' build argument 'cmake_target' from command line to 'None'
+[1.184s] Level 5:colcon.colcon_core.verb:set package 'yesense_std_ros2' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[1.184s] Level 5:colcon.colcon_core.verb:set package 'yesense_std_ros2' build argument 'cmake_clean_cache' from command line to 'False'
+[1.184s] Level 5:colcon.colcon_core.verb:set package 'yesense_std_ros2' build argument 'cmake_clean_first' from command line to 'False'
+[1.185s] Level 5:colcon.colcon_core.verb:set package 'yesense_std_ros2' build argument 'cmake_force_configure' from command line to 'False'
+[1.185s] Level 5:colcon.colcon_core.verb:set package 'yesense_std_ros2' build argument 'ament_cmake_args' from command line to 'None'
+[1.185s] Level 5:colcon.colcon_core.verb:set package 'yesense_std_ros2' build argument 'catkin_cmake_args' from command line to 'None'
+[1.185s] Level 5:colcon.colcon_core.verb:set package 'yesense_std_ros2' build argument 'catkin_skip_building_tests' from command line to 'False'
+[1.185s] DEBUG:colcon.colcon_core.verb:Building package 'yesense_std_ros2' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/jetson_orin/agv_wifi_update/smart_agv/build/yesense_std_ros2', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/jetson_orin/agv_wifi_update/smart_agv/install/yesense_std_ros2', 'merge_install': False, 'path': '/home/jetson_orin/agv_wifi_update/smart_agv/src/yesense_std_ros2', 'symlink_install': True, 'test_result_base': None}
+[1.185s] INFO:colcon.colcon_core.executor:Executing jobs using 'parallel' executor
+[1.190s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete
+[1.191s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/jetson_orin/agv_wifi_update/smart_agv/src/yesense_std_ros2' with build type 'ament_cmake'
+[1.191s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/jetson_orin/agv_wifi_update/smart_agv/src/yesense_std_ros2'
+[1.206s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_core.shell.bat': Not used on non-Windows systems
+[1.207s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[1.207s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[1.260s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/jetson_orin/agv_wifi_update/smart_agv/build/yesense_std_ros2': CMAKE_PREFIX_PATH=/home/jetson_orin/agv_wifi_update/smart_agv/install/yesense_interface:/home/jetson_orin/agv_wifi_update/smart_agv/install/serial:/home/jetson_orin/agv_wifi_update/smart_agv/install/yesense_std_ros2:/home/jetson_orin/agv_wifi_update/smart_agv/install/sllidar_ros2:/home/jetson_orin/abu2026_ws/install/abu_msgs:/home/jetson_orin/PPI_WS/install/yesense_std_ros2:/home/jetson_orin/PPI_WS/install/yesense_interface:/home/jetson_orin/PPI_WS/install/yahboomcar_base_node:/home/jetson_orin/PPI_WS/install/yahboom_web_savmap_interfaces:/home/jetson_orin/PPI_WS/install/serial:/home/jetson_orin/PPI_WS/install/rplidar_ros:/home/jetson_orin/PPI_WS/install/robot_pose_publisher_ros2:/home/jetson_orin/PPI_WS/install/ds4_driver:/home/jetson_orin/PPI_WS/install/ds4_driver_msgs:/home/jetson_orin/agv_wifi_update/smart_agv/install/smart_agv:/home/jetson_orin/agv_wifi_update/smart_agv/install/smart_agv_lidar:/home/jetson_orin/abu_r2_ws/install/r2_robot:/home/jetson_orin/abu_r1_robot/install/abu_r1_robot:/home/jetson_orin/abu2026_ws/install/abu_vision:/home/jetson_orin/abu2026_ws/install/abu_teleop_link:/home/jetson_orin/abu2026_ws/install/abu_sensor_fusion:/home/jetson_orin/abu2026_ws/install/abu_encoder:/home/jetson_orin/abu2026_ws/install/abu_can_motor:/home/jetson_orin/abu2026_ws/install/abu_arm_control:/home/jetson_orin/PPI_WS/install/yahboomcar_serial_comm:/home/jetson_orin/PPI_WS/install/yahboomcar_nav:/home/jetson_orin/PPI_WS/install/yahboomcar_multi:/home/jetson_orin/PPI_WS/install/yahboomcar_laser:/home/jetson_orin/PPI_WS/install/yahboomcar_description:/home/jetson_orin/PPI_WS/install/yahboomcar_ctrl:/home/jetson_orin/PPI_WS/install/yahboomcar_bringup:/home/jetson_orin/PPI_WS/install/yahboom_app_save_map:/home/jetson_orin/PPI_WS/install/laserscan_to_point_publisher:/home/jetson_orin/yahboomcar_ws/install/yahboomcar_serial_comm:/opt/ros/humble /usr/bin/cmake --build /home/jetson_orin/agv_wifi_update/smart_agv/build/yesense_std_ros2 -- -j6 -l6
+[3.764s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/jetson_orin/agv_wifi_update/smart_agv/build/yesense_std_ros2' returned '0': CMAKE_PREFIX_PATH=/home/jetson_orin/agv_wifi_update/smart_agv/install/yesense_interface:/home/jetson_orin/agv_wifi_update/smart_agv/install/serial:/home/jetson_orin/agv_wifi_update/smart_agv/install/yesense_std_ros2:/home/jetson_orin/agv_wifi_update/smart_agv/install/sllidar_ros2:/home/jetson_orin/abu2026_ws/install/abu_msgs:/home/jetson_orin/PPI_WS/install/yesense_std_ros2:/home/jetson_orin/PPI_WS/install/yesense_interface:/home/jetson_orin/PPI_WS/install/yahboomcar_base_node:/home/jetson_orin/PPI_WS/install/yahboom_web_savmap_interfaces:/home/jetson_orin/PPI_WS/install/serial:/home/jetson_orin/PPI_WS/install/rplidar_ros:/home/jetson_orin/PPI_WS/install/robot_pose_publisher_ros2:/home/jetson_orin/PPI_WS/install/ds4_driver:/home/jetson_orin/PPI_WS/install/ds4_driver_msgs:/home/jetson_orin/agv_wifi_update/smart_agv/install/smart_agv:/home/jetson_orin/agv_wifi_update/smart_agv/install/smart_agv_lidar:/home/jetson_orin/abu_r2_ws/install/r2_robot:/home/jetson_orin/abu_r1_robot/install/abu_r1_robot:/home/jetson_orin/abu2026_ws/install/abu_vision:/home/jetson_orin/abu2026_ws/install/abu_teleop_link:/home/jetson_orin/abu2026_ws/install/abu_sensor_fusion:/home/jetson_orin/abu2026_ws/install/abu_encoder:/home/jetson_orin/abu2026_ws/install/abu_can_motor:/home/jetson_orin/abu2026_ws/install/abu_arm_control:/home/jetson_orin/PPI_WS/install/yahboomcar_serial_comm:/home/jetson_orin/PPI_WS/install/yahboomcar_nav:/home/jetson_orin/PPI_WS/install/yahboomcar_multi:/home/jetson_orin/PPI_WS/install/yahboomcar_laser:/home/jetson_orin/PPI_WS/install/yahboomcar_description:/home/jetson_orin/PPI_WS/install/yahboomcar_ctrl:/home/jetson_orin/PPI_WS/install/yahboomcar_bringup:/home/jetson_orin/PPI_WS/install/yahboom_app_save_map:/home/jetson_orin/PPI_WS/install/laserscan_to_point_publisher:/home/jetson_orin/yahboomcar_ws/install/yahboomcar_serial_comm:/opt/ros/humble /usr/bin/cmake --build /home/jetson_orin/agv_wifi_update/smart_agv/build/yesense_std_ros2 -- -j6 -l6
+[3.793s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/jetson_orin/agv_wifi_update/smart_agv/build/yesense_std_ros2': CMAKE_PREFIX_PATH=/home/jetson_orin/agv_wifi_update/smart_agv/install/yesense_interface:/home/jetson_orin/agv_wifi_update/smart_agv/install/serial:/home/jetson_orin/agv_wifi_update/smart_agv/install/yesense_std_ros2:/home/jetson_orin/agv_wifi_update/smart_agv/install/sllidar_ros2:/home/jetson_orin/abu2026_ws/install/abu_msgs:/home/jetson_orin/PPI_WS/install/yesense_std_ros2:/home/jetson_orin/PPI_WS/install/yesense_interface:/home/jetson_orin/PPI_WS/install/yahboomcar_base_node:/home/jetson_orin/PPI_WS/install/yahboom_web_savmap_interfaces:/home/jetson_orin/PPI_WS/install/serial:/home/jetson_orin/PPI_WS/install/rplidar_ros:/home/jetson_orin/PPI_WS/install/robot_pose_publisher_ros2:/home/jetson_orin/PPI_WS/install/ds4_driver:/home/jetson_orin/PPI_WS/install/ds4_driver_msgs:/home/jetson_orin/agv_wifi_update/smart_agv/install/smart_agv:/home/jetson_orin/agv_wifi_update/smart_agv/install/smart_agv_lidar:/home/jetson_orin/abu_r2_ws/install/r2_robot:/home/jetson_orin/abu_r1_robot/install/abu_r1_robot:/home/jetson_orin/abu2026_ws/install/abu_vision:/home/jetson_orin/abu2026_ws/install/abu_teleop_link:/home/jetson_orin/abu2026_ws/install/abu_sensor_fusion:/home/jetson_orin/abu2026_ws/install/abu_encoder:/home/jetson_orin/abu2026_ws/install/abu_can_motor:/home/jetson_orin/abu2026_ws/install/abu_arm_control:/home/jetson_orin/PPI_WS/install/yahboomcar_serial_comm:/home/jetson_orin/PPI_WS/install/yahboomcar_nav:/home/jetson_orin/PPI_WS/install/yahboomcar_multi:/home/jetson_orin/PPI_WS/install/yahboomcar_laser:/home/jetson_orin/PPI_WS/install/yahboomcar_description:/home/jetson_orin/PPI_WS/install/yahboomcar_ctrl:/home/jetson_orin/PPI_WS/install/yahboomcar_bringup:/home/jetson_orin/PPI_WS/install/yahboom_app_save_map:/home/jetson_orin/PPI_WS/install/laserscan_to_point_publisher:/home/jetson_orin/yahboomcar_ws/install/yahboomcar_serial_comm:/opt/ros/humble /usr/bin/cmake --install /home/jetson_orin/agv_wifi_update/smart_agv/build/yesense_std_ros2
+[31.217s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(yesense_std_ros2)
+[31.220s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/jetson_orin/agv_wifi_update/smart_agv/build/yesense_std_ros2' returned '0': CMAKE_PREFIX_PATH=/home/jetson_orin/agv_wifi_update/smart_agv/install/yesense_interface:/home/jetson_orin/agv_wifi_update/smart_agv/install/serial:/home/jetson_orin/agv_wifi_update/smart_agv/install/yesense_std_ros2:/home/jetson_orin/agv_wifi_update/smart_agv/install/sllidar_ros2:/home/jetson_orin/abu2026_ws/install/abu_msgs:/home/jetson_orin/PPI_WS/install/yesense_std_ros2:/home/jetson_orin/PPI_WS/install/yesense_interface:/home/jetson_orin/PPI_WS/install/yahboomcar_base_node:/home/jetson_orin/PPI_WS/install/yahboom_web_savmap_interfaces:/home/jetson_orin/PPI_WS/install/serial:/home/jetson_orin/PPI_WS/install/rplidar_ros:/home/jetson_orin/PPI_WS/install/robot_pose_publisher_ros2:/home/jetson_orin/PPI_WS/install/ds4_driver:/home/jetson_orin/PPI_WS/install/ds4_driver_msgs:/home/jetson_orin/agv_wifi_update/smart_agv/install/smart_agv:/home/jetson_orin/agv_wifi_update/smart_agv/install/smart_agv_lidar:/home/jetson_orin/abu_r2_ws/install/r2_robot:/home/jetson_orin/abu_r1_robot/install/abu_r1_robot:/home/jetson_orin/abu2026_ws/install/abu_vision:/home/jetson_orin/abu2026_ws/install/abu_teleop_link:/home/jetson_orin/abu2026_ws/install/abu_sensor_fusion:/home/jetson_orin/abu2026_ws/install/abu_encoder:/home/jetson_orin/abu2026_ws/install/abu_can_motor:/home/jetson_orin/abu2026_ws/install/abu_arm_control:/home/jetson_orin/PPI_WS/install/yahboomcar_serial_comm:/home/jetson_orin/PPI_WS/install/yahboomcar_nav:/home/jetson_orin/PPI_WS/install/yahboomcar_multi:/home/jetson_orin/PPI_WS/install/yahboomcar_laser:/home/jetson_orin/PPI_WS/install/yahboomcar_description:/home/jetson_orin/PPI_WS/install/yahboomcar_ctrl:/home/jetson_orin/PPI_WS/install/yahboomcar_bringup:/home/jetson_orin/PPI_WS/install/yahboom_app_save_map:/home/jetson_orin/PPI_WS/install/laserscan_to_point_publisher:/home/jetson_orin/yahboomcar_ws/install/yahboomcar_serial_comm:/opt/ros/humble /usr/bin/cmake --install /home/jetson_orin/agv_wifi_update/smart_agv/build/yesense_std_ros2
+[31.236s] Level 1:colcon.colcon_core.environment:checking '/home/jetson_orin/agv_wifi_update/smart_agv/install/yesense_std_ros2' for CMake module files
+[31.238s] Level 1:colcon.colcon_core.environment:checking '/home/jetson_orin/agv_wifi_update/smart_agv/install/yesense_std_ros2' for CMake config files
+[31.240s] Level 1:colcon.colcon_core.shell:create_environment_hook('yesense_std_ros2', 'cmake_prefix_path')
+[31.241s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/jetson_orin/agv_wifi_update/smart_agv/install/yesense_std_ros2/share/yesense_std_ros2/hook/cmake_prefix_path.ps1'
+[31.244s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/jetson_orin/agv_wifi_update/smart_agv/install/yesense_std_ros2/share/yesense_std_ros2/hook/cmake_prefix_path.dsv'
+[31.246s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/jetson_orin/agv_wifi_update/smart_agv/install/yesense_std_ros2/share/yesense_std_ros2/hook/cmake_prefix_path.sh'
+[31.250s] Level 1:colcon.colcon_core.environment:checking '/home/jetson_orin/agv_wifi_update/smart_agv/install/yesense_std_ros2/lib'
+[31.250s] Level 1:colcon.colcon_core.environment:checking '/home/jetson_orin/agv_wifi_update/smart_agv/install/yesense_std_ros2/bin'
+[31.251s] Level 1:colcon.colcon_core.environment:checking '/home/jetson_orin/agv_wifi_update/smart_agv/install/yesense_std_ros2/lib/pkgconfig/yesense_std_ros2.pc'
+[31.252s] Level 1:colcon.colcon_core.environment:checking '/home/jetson_orin/agv_wifi_update/smart_agv/install/yesense_std_ros2/lib/python3.10/site-packages'
+[31.253s] Level 1:colcon.colcon_core.environment:checking '/home/jetson_orin/agv_wifi_update/smart_agv/install/yesense_std_ros2/bin'
+[31.254s] INFO:colcon.colcon_core.shell:Creating package script '/home/jetson_orin/agv_wifi_update/smart_agv/install/yesense_std_ros2/share/yesense_std_ros2/package.ps1'
+[31.258s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/jetson_orin/agv_wifi_update/smart_agv/install/yesense_std_ros2/share/yesense_std_ros2/package.dsv'
+[31.260s] INFO:colcon.colcon_core.shell:Creating package script '/home/jetson_orin/agv_wifi_update/smart_agv/install/yesense_std_ros2/share/yesense_std_ros2/package.sh'
+[31.263s] INFO:colcon.colcon_core.shell:Creating package script '/home/jetson_orin/agv_wifi_update/smart_agv/install/yesense_std_ros2/share/yesense_std_ros2/package.bash'
+[31.266s] INFO:colcon.colcon_core.shell:Creating package script '/home/jetson_orin/agv_wifi_update/smart_agv/install/yesense_std_ros2/share/yesense_std_ros2/package.zsh'
+[31.269s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/jetson_orin/agv_wifi_update/smart_agv/install/yesense_std_ros2/share/colcon-core/packages/yesense_std_ros2)
+[31.272s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(yesense_std_ros2)
+[31.273s] Level 1:colcon.colcon_core.environment:checking '/home/jetson_orin/agv_wifi_update/smart_agv/install/yesense_std_ros2' for CMake module files
+[31.274s] Level 1:colcon.colcon_core.environment:checking '/home/jetson_orin/agv_wifi_update/smart_agv/install/yesense_std_ros2' for CMake config files
+[31.276s] Level 1:colcon.colcon_core.shell:create_environment_hook('yesense_std_ros2', 'cmake_prefix_path')
+[31.277s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/jetson_orin/agv_wifi_update/smart_agv/install/yesense_std_ros2/share/yesense_std_ros2/hook/cmake_prefix_path.ps1'
+[31.279s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/jetson_orin/agv_wifi_update/smart_agv/install/yesense_std_ros2/share/yesense_std_ros2/hook/cmake_prefix_path.dsv'
+[31.284s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/jetson_orin/agv_wifi_update/smart_agv/install/yesense_std_ros2/share/yesense_std_ros2/hook/cmake_prefix_path.sh'
+[31.288s] Level 1:colcon.colcon_core.environment:checking '/home/jetson_orin/agv_wifi_update/smart_agv/install/yesense_std_ros2/lib'
+[31.289s] Level 1:colcon.colcon_core.environment:checking '/home/jetson_orin/agv_wifi_update/smart_agv/install/yesense_std_ros2/bin'
+[31.289s] Level 1:colcon.colcon_core.environment:checking '/home/jetson_orin/agv_wifi_update/smart_agv/install/yesense_std_ros2/lib/pkgconfig/yesense_std_ros2.pc'
+[31.292s] Level 1:colcon.colcon_core.environment:checking '/home/jetson_orin/agv_wifi_update/smart_agv/install/yesense_std_ros2/lib/python3.10/site-packages'
+[31.293s] Level 1:colcon.colcon_core.environment:checking '/home/jetson_orin/agv_wifi_update/smart_agv/install/yesense_std_ros2/bin'
+[31.294s] INFO:colcon.colcon_core.shell:Creating package script '/home/jetson_orin/agv_wifi_update/smart_agv/install/yesense_std_ros2/share/yesense_std_ros2/package.ps1'
+[31.296s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/jetson_orin/agv_wifi_update/smart_agv/install/yesense_std_ros2/share/yesense_std_ros2/package.dsv'
+[31.297s] INFO:colcon.colcon_core.shell:Creating package script '/home/jetson_orin/agv_wifi_update/smart_agv/install/yesense_std_ros2/share/yesense_std_ros2/package.sh'
+[31.298s] INFO:colcon.colcon_core.shell:Creating package script '/home/jetson_orin/agv_wifi_update/smart_agv/install/yesense_std_ros2/share/yesense_std_ros2/package.bash'
+[31.300s] INFO:colcon.colcon_core.shell:Creating package script '/home/jetson_orin/agv_wifi_update/smart_agv/install/yesense_std_ros2/share/yesense_std_ros2/package.zsh'
+[31.301s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/jetson_orin/agv_wifi_update/smart_agv/install/yesense_std_ros2/share/colcon-core/packages/yesense_std_ros2)
+[31.302s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:closing loop
+[31.303s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:loop closed
+[31.303s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete finished with '0'
+[31.303s] DEBUG:colcon.colcon_core.event_reactor:joining thread
+[31.322s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.terminal_notifier': Not used on non-Darwin systems
+[31.322s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.win32': Not used on non-Windows systems
+[31.322s] INFO:colcon.colcon_notification.desktop_notification:Sending desktop notification using 'notify2'
+[31.323s] DEBUG:colcon.colcon_notification.desktop_notification.notify2:Failed to initialize notify2: org.freedesktop.DBus.Error.AccessDenied: Failed to connect to socket /run/user/1000/bus: Operation not permitted
+[31.323s] DEBUG:colcon.colcon_core.event_reactor:joined thread
+[31.324s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/jetson_orin/agv_wifi_update/smart_agv/install/local_setup.ps1'
+[31.327s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/jetson_orin/agv_wifi_update/smart_agv/install/_local_setup_util_ps1.py'
+[31.334s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/jetson_orin/agv_wifi_update/smart_agv/install/setup.ps1'
+[31.344s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/jetson_orin/agv_wifi_update/smart_agv/install/local_setup.sh'
+[31.346s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/jetson_orin/agv_wifi_update/smart_agv/install/_local_setup_util_sh.py'
+[31.348s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/jetson_orin/agv_wifi_update/smart_agv/install/setup.sh'
+[31.358s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/jetson_orin/agv_wifi_update/smart_agv/install/local_setup.bash'
+[31.361s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/jetson_orin/agv_wifi_update/smart_agv/install/setup.bash'
+[31.368s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/jetson_orin/agv_wifi_update/smart_agv/install/local_setup.zsh'
+[31.370s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/jetson_orin/agv_wifi_update/smart_agv/install/setup.zsh'

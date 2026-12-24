@@ -1,0 +1,1 @@
+/home/jetson_orin/agv_wifi_update/smart_agv/src/sllidar_ros2/launch/sllidar_a2m12_launch .py

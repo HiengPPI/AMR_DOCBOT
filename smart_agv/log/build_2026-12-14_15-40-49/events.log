@@ -1,0 +1,787 @@
+[0.000000] (-) TimerEvent: {}
+[0.008908] (ds4drv) JobQueued: {'identifier': 'ds4drv', 'dependencies': OrderedDict()}
+[0.009068] (sllidar_ros2) JobQueued: {'identifier': 'sllidar_ros2', 'dependencies': OrderedDict()}
+[0.009592] (smart_agv) JobQueued: {'identifier': 'smart_agv', 'dependencies': OrderedDict()}
+[0.009688] (smart_agv_lidar) JobQueued: {'identifier': 'smart_agv_lidar', 'dependencies': OrderedDict()}
+[0.009750] (ds4drv) JobStarted: {'identifier': 'ds4drv'}
+[0.034507] (sllidar_ros2) JobStarted: {'identifier': 'sllidar_ros2'}
+[0.056940] (smart_agv) JobStarted: {'identifier': 'smart_agv'}
+[0.092545] (-) TimerEvent: {}
+[0.114306] (smart_agv_lidar) JobStarted: {'identifier': 'smart_agv_lidar'}
+[0.192944] (-) TimerEvent: {}
+[0.293671] (-) TimerEvent: {}
+[0.394400] (-) TimerEvent: {}
+[0.495620] (-) TimerEvent: {}
+[0.596334] (-) TimerEvent: {}
+[0.697141] (-) TimerEvent: {}
+[0.797830] (-) TimerEvent: {}
+[0.898542] (-) TimerEvent: {}
+[0.999553] (-) TimerEvent: {}
+[1.100335] (-) TimerEvent: {}
+[1.126833] (sllidar_ros2) JobProgress: {'identifier': 'sllidar_ros2', 'progress': 'cmake'}
+[1.137160] (sllidar_ros2) JobProgress: {'identifier': 'sllidar_ros2', 'progress': 'build'}
+[1.137339] (sllidar_ros2) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/jetson_orin/agv_wifi_update/smart_agv/build/sllidar_ros2', '--', '-j6', '-l6'], 'cwd': '/home/jetson_orin/agv_wifi_update/smart_agv/build/sllidar_ros2', 'env': OrderedDict([('GJS_DEBUG_TOPICS', 'JS ERROR;JS LOG'), ('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'jetson_orin'), ('XDG_SESSION_TYPE', 'x11'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/home/jetson_orin/PPI_WS/install/yesense_interface/lib:/home/jetson_orin/PPI_WS/install/yahboom_web_savmap_interfaces/lib:/home/jetson_orin/PPI_WS/install/serial/lib:/home/jetson_orin/PPI_WS/install/ds4_driver_msgs/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/aarch64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/jetson_orin'), ('OLDPWD', '/home/jetson_orin/agv_wifi_update'), ('DESKTOP_SESSION', 'ubuntu'), ('GIO_LAUNCHED_DESKTOP_FILE', '/usr/share/applications/terminator.desktop'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('MANAGERPID', '1841'), ('SYSTEMD_EXEC_PID', '2659'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('TERMINATOR_DBUS_NAME', 'net.tenshu.Terminator23558193cd9818af7fe4d2c2f5bd9d00f'), ('GIO_LAUNCHED_DESKTOP_FILE_PID', '4190'), ('IM_CONFIG_PHASE', '1'), ('COLCON_PREFIX_PATH', '/home/jetson_orin/agv_wifi_update/smart_agv/install:/home/jetson_orin/abu_r2_ws/install:/home/jetson_orin/abu_r1_robot/install:/home/jetson_orin/abu2026_ws/install:/home/jetson_orin/PPI_WS/install:/home/jetson_orin/yahboomcar_ws/install'), ('ROS_DISTRO', 'humble'), ('GTK_IM_MODULE', 'ibus'), ('LOGNAME', 'jetson_orin'), ('JOURNAL_STREAM', '8:46439'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'jetson_orin'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('WINDOWPATH', '2'), ('PATH', '/opt/ros/humble/bin:/home/jetson_orin/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin'), ('SESSION_MANAGER', 'local/orin3:@/tmp/.ICE-unix/2631,unix/orin3:/tmp/.ICE-unix/2631'), ('INVOCATION_ID', 'd4df7d3a0c964b72878065353f4b5b4a'), ('XDG_MENU_PREFIX', 'gnome-'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':1'), ('TERMINATOR_DBUS_PATH', '/net/tenshu/Terminator2'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('IBUS_DISABLE_SNOOPER', '1'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/gdm/Xauthority'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/home/jetson_orin/agv_wifi_update/smart_agv/install/smart_agv:/home/jetson_orin/abu_r2_ws/install/r2_robot:/home/jetson_orin/abu_r1_robot/install/abu_r1_robot:/home/jetson_orin/abu2026_ws/install/abu_vision:/home/jetson_orin/abu2026_ws/install/abu_teleop_link:/home/jetson_orin/abu2026_ws/install/abu_sensor_fusion:/home/jetson_orin/abu2026_ws/install/abu_encoder:/home/jetson_orin/abu2026_ws/install/abu_can_motor:/home/jetson_orin/abu2026_ws/install/abu_arm_control:/home/jetson_orin/abu2026_ws/install/abu_msgs:/home/jetson_orin/PPI_WS/install/yesense_std_ros2:/home/jetson_orin/PPI_WS/install/yesense_interface:/home/jetson_orin/PPI_WS/install/yahboomcar_serial_comm:/home/jetson_orin/PPI_WS/install/yahboomcar_nav:/home/jetson_orin/PPI_WS/install/yahboomcar_multi:/home/jetson_orin/PPI_WS/install/yahboomcar_laser:/home/jetson_orin/PPI_WS/install/yahboomcar_description:/home/jetson_orin/PPI_WS/install/yahboomcar_ctrl:/home/jetson_orin/PPI_WS/install/yahboomcar_bringup:/home/jetson_orin/PPI_WS/install/yahboomcar_base_node:/home/jetson_orin/PPI_WS/install/yahboom_web_savmap_interfaces:/home/jetson_orin/PPI_WS/install/yahboom_app_save_map:/home/jetson_orin/PPI_WS/install/serial:/home/jetson_orin/PPI_WS/install/rplidar_ros:/home/jetson_orin/PPI_WS/install/robot_pose_publisher_ros2:/home/jetson_orin/PPI_WS/install/laserscan_to_point_publisher:/home/jetson_orin/PPI_WS/install/ds4_driver:/home/jetson_orin/PPI_WS/install/ds4_driver_msgs:/home/jetson_orin/yahboomcar_ws/install/yahboomcar_serial_comm:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('TERMINATOR_UUID', 'urn:uuid:6aede726-788a-4719-b630-c715c50ffe8b'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('GPG_AGENT_INFO', '/run/user/1000/gnupg/S.gpg-agent:0:1'), ('GJS_DEBUG_OUTPUT', 'stderr'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/jetson_orin/agv_wifi_update/smart_agv/build/sllidar_ros2'), ('LC_ALL', 'en_US.UTF-8'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/'), ('PYTHONPATH', '/home/jetson_orin/agv_wifi_update/smart_agv/build/smart_agv:/home/jetson_orin/agv_wifi_update/smart_agv/install/smart_agv/lib/python3.10/site-packages:/home/jetson_orin/abu_r2_ws/install/r2_robot/lib/python3.10/site-packages:/home/jetson_orin/abu_r1_robot/install/abu_r1_robot/lib/python3.10/site-packages:/home/jetson_orin/abu2026_ws/install/abu_vision/lib/python3.10/site-packages:/home/jetson_orin/abu2026_ws/build/abu_teleop_link:/home/jetson_orin/abu2026_ws/install/abu_teleop_link/lib/python3.10/site-packages:/home/jetson_orin/abu2026_ws/build/abu_sensor_fusion:/home/jetson_orin/abu2026_ws/install/abu_sensor_fusion/lib/python3.10/site-packages:/home/jetson_orin/abu2026_ws/build/abu_encoder:/home/jetson_orin/abu2026_ws/install/abu_encoder/lib/python3.10/site-packages:/home/jetson_orin/abu2026_ws/build/abu_can_motor:/home/jetson_orin/abu2026_ws/install/abu_can_motor/lib/python3.10/site-packages:/home/jetson_orin/abu2026_ws/build/abu_arm_control:/home/jetson_orin/abu2026_ws/install/abu_arm_control/lib/python3.10/site-packages:/home/jetson_orin/PPI_WS/install/yesense_interface/local/lib/python3.10/dist-packages:/home/jetson_orin/PPI_WS/install/yahboomcar_serial_comm/lib/python3.10/site-packages:/home/jetson_orin/PPI_WS/build/yahboomcar_nav:/home/jetson_orin/PPI_WS/install/yahboomcar_nav/lib/python3.10/site-packages:/home/jetson_orin/PPI_WS/build/yahboomcar_multi:/home/jetson_orin/PPI_WS/install/yahboomcar_multi/lib/python3.10/site-packages:/home/jetson_orin/PPI_WS/build/yahboomcar_laser:/home/jetson_orin/PPI_WS/install/yahboomcar_laser/lib/python3.10/site-packages:/home/jetson_orin/PPI_WS/build/yahboomcar_description:/home/jetson_orin/PPI_WS/install/yahboomcar_description/lib/python3.10/site-packages:/home/jetson_orin/PPI_WS/build/yahboomcar_ctrl:/home/jetson_orin/PPI_WS/install/yahboomcar_ctrl/lib/python3.10/site-packages:/home/jetson_orin/PPI_WS/install/yahboomcar_bringup/lib/python3.10/site-packages:/home/jetson_orin/PPI_WS/install/yahboom_web_savmap_interfaces/local/lib/python3.10/dist-packages:/home/jetson_orin/PPI_WS/build/yahboom_app_save_map:/home/jetson_orin/PPI_WS/install/yahboom_app_save_map/lib/python3.10/site-packages:/home/jetson_orin/PPI_WS/install/laserscan_to_point_publisher/lib/python3.10/site-packages:/home/jetson_orin/PPI_WS/install/ds4_driver/local/lib/python3.10/dist-packages:/home/jetson_orin/PPI_WS/install/ds4_driver_msgs/local/lib/python3.10/dist-packages:/home/jetson_orin/yahboomcar_ws/build/yahboomcar_serial_comm:/home/jetson_orin/yahboomcar_ws/install/yahboomcar_serial_comm/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/home/jetson_orin/abu2026_ws/install/abu_msgs:/home/jetson_orin/PPI_WS/install/yesense_std_ros2:/home/jetson_orin/PPI_WS/install/yesense_interface:/home/jetson_orin/PPI_WS/install/yahboomcar_base_node:/home/jetson_orin/PPI_WS/install/yahboom_web_savmap_interfaces:/home/jetson_orin/PPI_WS/install/serial:/home/jetson_orin/PPI_WS/install/rplidar_ros:/home/jetson_orin/PPI_WS/install/robot_pose_publisher_ros2:/home/jetson_orin/PPI_WS/install/ds4_driver:/home/jetson_orin/PPI_WS/install/ds4_driver_msgs:/home/jetson_orin/agv_wifi_update/smart_agv/install/smart_agv:/home/jetson_orin/abu_r2_ws/install/r2_robot:/home/jetson_orin/abu_r1_robot/install/abu_r1_robot:/home/jetson_orin/abu2026_ws/install/abu_vision:/home/jetson_orin/abu2026_ws/install/abu_teleop_link:/home/jetson_orin/abu2026_ws/install/abu_sensor_fusion:/home/jetson_orin/abu2026_ws/install/abu_encoder:/home/jetson_orin/abu2026_ws/install/abu_can_motor:/home/jetson_orin/abu2026_ws/install/abu_arm_control:/home/jetson_orin/PPI_WS/install/yahboomcar_serial_comm:/home/jetson_orin/PPI_WS/install/yahboomcar_nav:/home/jetson_orin/PPI_WS/install/yahboomcar_multi:/home/jetson_orin/PPI_WS/install/yahboomcar_laser:/home/jetson_orin/PPI_WS/install/yahboomcar_description:/home/jetson_orin/PPI_WS/install/yahboomcar_ctrl:/home/jetson_orin/PPI_WS/install/yahboomcar_bringup:/home/jetson_orin/PPI_WS/install/yahboom_app_save_map:/home/jetson_orin/PPI_WS/install/laserscan_to_point_publisher:/home/jetson_orin/yahboomcar_ws/install/yahboomcar_serial_comm:/opt/ros/humble')]), 'shell': False}
+[1.200487] (-) TimerEvent: {}
+[1.301245] (-) TimerEvent: {}
+[1.401930] (-) TimerEvent: {}
+[1.502741] (-) TimerEvent: {}
+[1.603465] (-) TimerEvent: {}
+[1.704152] (-) TimerEvent: {}
+[1.804858] (-) TimerEvent: {}
+[1.905527] (-) TimerEvent: {}
+[2.006199] (-) TimerEvent: {}
+[2.106908] (-) TimerEvent: {}
+[2.207861] (-) TimerEvent: {}
+[2.308535] (-) TimerEvent: {}
+[2.409249] (-) TimerEvent: {}
+[2.441304] (sllidar_ros2) StdoutLine: {'line': b'[  5%] \x1b[32mBuilding CXX object CMakeFiles/sllidar_node.dir/sdk/src/arch/linux/net_socket.cpp.o\x1b[0m\n'}
+[2.441926] (sllidar_ros2) StdoutLine: {'line': b'[ 10%] \x1b[32mBuilding CXX object CMakeFiles/sllidar_node.dir/src/sllidar_node.cpp.o\x1b[0m\n'}
+[2.442138] (sllidar_ros2) StdoutLine: {'line': b'[ 15%] \x1b[32mBuilding CXX object CMakeFiles/sllidar_client.dir/src/sllidar_client.cpp.o\x1b[0m\n'}
+[2.442316] (sllidar_ros2) StdoutLine: {'line': b'[ 20%] \x1b[32mBuilding CXX object CMakeFiles/sllidar_node.dir/sdk/src/arch/linux/timer.cpp.o\x1b[0m\n'}
+[2.442488] (sllidar_ros2) StdoutLine: {'line': b'[ 25%] \x1b[32mBuilding CXX object CMakeFiles/sllidar_node.dir/sdk/src/arch/linux/net_serial.cpp.o\x1b[0m\n'}
+[2.442651] (sllidar_ros2) StdoutLine: {'line': b'[ 30%] \x1b[32mBuilding CXX object CMakeFiles/sllidar_node.dir/sdk/src/dataunpacker/dataunpacker.cpp.o\x1b[0m\n'}
+[2.509467] (-) TimerEvent: {}
+[2.610288] (-) TimerEvent: {}
+[2.711056] (-) TimerEvent: {}
+[2.811776] (-) TimerEvent: {}
+[2.912448] (-) TimerEvent: {}
+[3.013210] (-) TimerEvent: {}
+[3.113950] (-) TimerEvent: {}
+[3.214700] (-) TimerEvent: {}
+[3.300366] (sllidar_ros2) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/home/jetson_orin/agv_wifi_update/smart_agv/src/sllidar_ros2/./sdk/include/rplidar_protocol.h:36\x1b[m\x1b[K,\n'}
+[3.301116] (sllidar_ros2) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/jetson_orin/agv_wifi_update/smart_agv/src/sllidar_ros2/./sdk/include/rplidar.h:39\x1b[m\x1b[K,\n'}
+[3.301358] (sllidar_ros2) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/jetson_orin/agv_wifi_update/smart_agv/src/sllidar_ros2/./sdk/src/sdkcommon.h:49\x1b[m\x1b[K,\n'}
+[3.301545] (sllidar_ros2) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/jetson_orin/agv_wifi_update/smart_agv/src/sllidar_ros2/sdk/src/arch/linux/net_socket.cpp:10\x1b[m\x1b[K:\n'}
+[3.301719] (sllidar_ros2) StderrLine: {'line': b'\x1b[01m\x1b[K/home/jetson_orin/agv_wifi_update/smart_agv/src/sllidar_ros2/./sdk/include/sl_lidar_protocol.h:66:16:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[KISO C++ forbids zero-size array \xe2\x80\x98\x1b[01m\x1b[Kdata\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wpedantic\x07-Wpedantic\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[3.301901] (sllidar_ros2) StderrLine: {'line': b'   66 |     sl_u8 data[\x1b[01;35m\x1b[K0\x1b[m\x1b[K];\n'}
+[3.302065] (sllidar_ros2) StderrLine: {'line': b'      |                \x1b[01;35m\x1b[K^\x1b[m\x1b[K\n'}
+[3.303021] (sllidar_ros2) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/home/jetson_orin/agv_wifi_update/smart_agv/src/sllidar_ros2/./sdk/include/rplidar_cmd.h:36\x1b[m\x1b[K,\n'}
+[3.303363] (sllidar_ros2) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/jetson_orin/agv_wifi_update/smart_agv/src/sllidar_ros2/./sdk/include/rplidar.h:40\x1b[m\x1b[K,\n'}
+[3.303568] (sllidar_ros2) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/jetson_orin/agv_wifi_update/smart_agv/src/sllidar_ros2/./sdk/src/sdkcommon.h:49\x1b[m\x1b[K,\n'}
+[3.303737] (sllidar_ros2) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/jetson_orin/agv_wifi_update/smart_agv/src/sllidar_ros2/sdk/src/arch/linux/net_socket.cpp:10\x1b[m\x1b[K:\n'}
+[3.303904] (sllidar_ros2) StderrLine: {'line': b'\x1b[01m\x1b[K/home/jetson_orin/agv_wifi_update/smart_agv/src/sllidar_ros2/./sdk/include/sl_lidar_cmd.h:324:20:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[KISO C++ forbids zero-size array \xe2\x80\x98\x1b[01m\x1b[Kpayload\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wpedantic\x07-Wpedantic\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[3.304076] (sllidar_ros2) StderrLine: {'line': b'  324 |     sl_u8  payload[\x1b[01;35m\x1b[K0\x1b[m\x1b[K];\n'}
+[3.304235] (sllidar_ros2) StderrLine: {'line': b'      |                    \x1b[01;35m\x1b[K^\x1b[m\x1b[K\n'}
+[3.314849] (-) TimerEvent: {}
+[3.382995] (sllidar_ros2) StdoutLine: {'line': b'[ 35%] \x1b[32mBuilding CXX object CMakeFiles/sllidar_node.dir/sdk/src/dataunpacker/unpacker/handler_capsules.cpp.o\x1b[0m\n'}
+[3.384100] (sllidar_ros2) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/home/jetson_orin/agv_wifi_update/smart_agv/src/sllidar_ros2/./sdk/include/rplidar_protocol.h:36\x1b[m\x1b[K,\n'}
+[3.384446] (sllidar_ros2) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/jetson_orin/agv_wifi_update/smart_agv/src/sllidar_ros2/./sdk/include/rplidar.h:39\x1b[m\x1b[K,\n'}
+[3.384640] (sllidar_ros2) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/jetson_orin/agv_wifi_update/smart_agv/src/sllidar_ros2/./sdk/src/sdkcommon.h:49\x1b[m\x1b[K,\n'}
+[3.384840] (sllidar_ros2) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/jetson_orin/agv_wifi_update/smart_agv/src/sllidar_ros2/sdk/src/dataunpacker/dataunnpacker_commondef.h:41\x1b[m\x1b[K,\n'}
+[3.385009] (sllidar_ros2) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/jetson_orin/agv_wifi_update/smart_agv/src/sllidar_ros2/sdk/src/dataunpacker/dataunpacker.cpp:39\x1b[m\x1b[K:\n'}
+[3.385172] (sllidar_ros2) StderrLine: {'line': b'\x1b[01m\x1b[K/home/jetson_orin/agv_wifi_update/smart_agv/src/sllidar_ros2/./sdk/include/sl_lidar_protocol.h:66:16:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[KISO C++ forbids zero-size array \xe2\x80\x98\x1b[01m\x1b[Kdata\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wpedantic\x07-Wpedantic\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[3.385341] (sllidar_ros2) StderrLine: {'line': b'   66 |     sl_u8 data[\x1b[01;35m\x1b[K0\x1b[m\x1b[K];\n'}
+[3.385493] (sllidar_ros2) StderrLine: {'line': b'      |                \x1b[01;35m\x1b[K^\x1b[m\x1b[K\n'}
+[3.390979] (sllidar_ros2) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/home/jetson_orin/agv_wifi_update/smart_agv/src/sllidar_ros2/./sdk/include/rplidar_cmd.h:36\x1b[m\x1b[K,\n'}
+[3.391495] (sllidar_ros2) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/jetson_orin/agv_wifi_update/smart_agv/src/sllidar_ros2/./sdk/include/rplidar.h:40\x1b[m\x1b[K,\n'}
+[3.391691] (sllidar_ros2) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/jetson_orin/agv_wifi_update/smart_agv/src/sllidar_ros2/./sdk/src/sdkcommon.h:49\x1b[m\x1b[K,\n'}
+[3.391866] (sllidar_ros2) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/jetson_orin/agv_wifi_update/smart_agv/src/sllidar_ros2/sdk/src/dataunpacker/dataunnpacker_commondef.h:41\x1b[m\x1b[K,\n'}
+[3.392073] (sllidar_ros2) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/jetson_orin/agv_wifi_update/smart_agv/src/sllidar_ros2/sdk/src/dataunpacker/dataunpacker.cpp:39\x1b[m\x1b[K:\n'}
+[3.392233] (sllidar_ros2) StderrLine: {'line': b'\x1b[01m\x1b[K/home/jetson_orin/agv_wifi_update/smart_agv/src/sllidar_ros2/./sdk/include/sl_lidar_cmd.h:324:20:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[KISO C++ forbids zero-size array \xe2\x80\x98\x1b[01m\x1b[Kpayload\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wpedantic\x07-Wpedantic\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[3.392398] (sllidar_ros2) StderrLine: {'line': b'  324 |     sl_u8  payload[\x1b[01;35m\x1b[K0\x1b[m\x1b[K];\n'}
+[3.392548] (sllidar_ros2) StderrLine: {'line': b'      |                    \x1b[01;35m\x1b[K^\x1b[m\x1b[K\n'}
+[3.415028] (-) TimerEvent: {}
+[3.476600] (sllidar_ros2) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/home/jetson_orin/agv_wifi_update/smart_agv/src/sllidar_ros2/./sdk/src/arch/linux/arch_linux.h:42\x1b[m\x1b[K,\n'}
+[3.477235] (sllidar_ros2) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/jetson_orin/agv_wifi_update/smart_agv/src/sllidar_ros2/./sdk/src/sdkcommon.h:41\x1b[m\x1b[K,\n'}
+[3.477446] (sllidar_ros2) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/jetson_orin/agv_wifi_update/smart_agv/src/sllidar_ros2/sdk/src/arch/linux/net_socket.cpp:10\x1b[m\x1b[K:\n'}
+[3.477620] (sllidar_ros2) StderrLine: {'line': b'\x1b[01m\x1b[K/home/jetson_orin/agv_wifi_update/smart_agv/src/sllidar_ros2/sdk/src/arch/linux/net_socket.cpp:\x1b[m\x1b[K In member function \xe2\x80\x98\x1b[01m\x1b[Kvirtual u_result rp::arch::net::DGramSocketImpl::sendTo(const rp::net::SocketAddress*, const void*, size_t)\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[3.477821] (sllidar_ros2) StderrLine: {'line': b'\x1b[01m\x1b[K/home/jetson_orin/agv_wifi_update/smart_agv/src/sllidar_ros2/sdk/src/arch/linux/net_socket.cpp:733:24:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kcomparison of integer expressions of different signedness: \xe2\x80\x98\x1b[01m\x1b[Kint\x1b[m\x1b[K\xe2\x80\x99 and \xe2\x80\x98\x1b[01m\x1b[Ksize_t\x1b[m\x1b[K\xe2\x80\x99 {aka \xe2\x80\x98\x1b[01m\x1b[Klong unsigned int\x1b[m\x1b[K\xe2\x80\x99} [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wsign-compare\x07-Wsign-compare\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[3.477998] (sllidar_ros2) StderrLine: {'line': b'  733 |             assert(\x1b[01;35m\x1b[Kans == len\x1b[m\x1b[K);\n'}
+[3.478154] (sllidar_ros2) StderrLine: {'line': b'      |                    \x1b[01;35m\x1b[K~~~~^~~~~~\x1b[m\x1b[K\n'}
+[3.515228] (-) TimerEvent: {}
+[3.615982] (-) TimerEvent: {}
+[3.629461] (sllidar_ros2) StderrLine: {'line': b'\x1b[01m\x1b[K/home/jetson_orin/agv_wifi_update/smart_agv/src/sllidar_ros2/sdk/src/arch/linux/net_serial.cpp:\x1b[m\x1b[K In member function \xe2\x80\x98\x1b[01m\x1b[Kbool rp::arch::net::raw_serial::open(const char*, uint32_t, uint32_t)\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[3.630032] (sllidar_ros2) StderrLine: {'line': b'\x1b[01m\x1b[K/home/jetson_orin/agv_wifi_update/smart_agv/src/sllidar_ros2/sdk/src/arch/linux/net_serial.cpp:97:74:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kunused parameter \xe2\x80\x98\x1b[01m\x1b[Kflags\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter\x07-Wunused-parameter\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[3.630244] (sllidar_ros2) StderrLine: {'line': b'   97 | bool raw_serial::open(const char * portname, uint32_t baudrate, \x1b[01;35m\x1b[Kuint32_t flags\x1b[m\x1b[K)\n'}
+[3.630421] (sllidar_ros2) StderrLine: {'line': b'      |                                                                 \x1b[01;35m\x1b[K~~~~~~~~~^~~~~\x1b[m\x1b[K\n'}
+[3.630829] (sllidar_ros2) StderrLine: {'line': b'\x1b[01m\x1b[K/home/jetson_orin/agv_wifi_update/smart_agv/src/sllidar_ros2/sdk/src/arch/linux/net_serial.cpp:\x1b[m\x1b[K In member function \xe2\x80\x98\x1b[01m\x1b[Kvirtual void rp::arch::net::raw_serial::flush(_u32)\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[3.631181] (sllidar_ros2) StderrLine: {'line': b'\x1b[01m\x1b[K/home/jetson_orin/agv_wifi_update/smart_agv/src/sllidar_ros2/sdk/src/arch/linux/net_serial.cpp:281:30:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kunused parameter \xe2\x80\x98\x1b[01m\x1b[Kflags\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter\x07-Wunused-parameter\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[3.631366] (sllidar_ros2) StderrLine: {'line': b'  281 | void raw_serial::flush( \x1b[01;35m\x1b[K_u32 flags\x1b[m\x1b[K)\n'}
+[3.631528] (sllidar_ros2) StderrLine: {'line': b'      |                         \x1b[01;35m\x1b[K~~~~~^~~~~\x1b[m\x1b[K\n'}
+[3.631681] (sllidar_ros2) StderrLine: {'line': b'\x1b[01m\x1b[K/home/jetson_orin/agv_wifi_update/smart_agv/src/sllidar_ros2/sdk/src/arch/linux/net_serial.cpp:\x1b[m\x1b[K In member function \xe2\x80\x98\x1b[01m\x1b[Kvirtual int rp::arch::net::raw_serial::waitforsent(_u32, size_t*)\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[3.631838] (sllidar_ros2) StderrLine: {'line': b'\x1b[01m\x1b[K/home/jetson_orin/agv_wifi_update/smart_agv/src/sllidar_ros2/sdk/src/arch/linux/net_serial.cpp:286:34:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kunused parameter \xe2\x80\x98\x1b[01m\x1b[Ktimeout\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter\x07-Wunused-parameter\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[3.631995] (sllidar_ros2) StderrLine: {'line': b'  286 | int raw_serial::waitforsent(\x1b[01;35m\x1b[K_u32 timeout\x1b[m\x1b[K, size_t * returned_size)\n'}
+[3.632189] (sllidar_ros2) StderrLine: {'line': b'      |                             \x1b[01;35m\x1b[K~~~~~^~~~~~~\x1b[m\x1b[K\n'}
+[3.632340] (sllidar_ros2) StderrLine: {'line': b'\x1b[01m\x1b[K/home/jetson_orin/agv_wifi_update/smart_agv/src/sllidar_ros2/sdk/src/arch/linux/net_serial.cpp:\x1b[m\x1b[K In member function \xe2\x80\x98\x1b[01m\x1b[Kvirtual int rp::arch::net::raw_serial::waitforrecv(_u32, size_t*)\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[3.632491] (sllidar_ros2) StderrLine: {'line': b'\x1b[01m\x1b[K/home/jetson_orin/agv_wifi_update/smart_agv/src/sllidar_ros2/sdk/src/arch/linux/net_serial.cpp:292:34:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kunused parameter \xe2\x80\x98\x1b[01m\x1b[Ktimeout\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter\x07-Wunused-parameter\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[3.632677] (sllidar_ros2) StderrLine: {'line': b'  292 | int raw_serial::waitforrecv(\x1b[01;35m\x1b[K_u32 timeout\x1b[m\x1b[K, size_t * returned_size)\n'}
+[3.632862] (sllidar_ros2) StderrLine: {'line': b'      |                             \x1b[01;35m\x1b[K~~~~~^~~~~~~\x1b[m\x1b[K\n'}
+[3.634655] (sllidar_ros2) StderrLine: {'line': b'\x1b[01m\x1b[K/home/jetson_orin/agv_wifi_update/smart_agv/src/sllidar_ros2/sdk/src/arch/linux/net_serial.cpp:\x1b[m\x1b[K In member function \xe2\x80\x98\x1b[01m\x1b[Kvirtual void rp::arch::net::raw_serial::cancelOperation()\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[3.635092] (sllidar_ros2) StderrLine: {'line': b'\x1b[01m\x1b[K/home/jetson_orin/agv_wifi_update/smart_agv/src/sllidar_ros2/sdk/src/arch/linux/net_serial.cpp:427:5:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kvalue computed is not used [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-value\x07-Wunused-value\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[3.635352] (sllidar_ros2) StderrLine: {'line': b'  427 |     \x1b[01;35m\x1b[K(int)::write(_selfpipe[1], "x", 1)\x1b[m\x1b[K;\n'}
+[3.635532] (sllidar_ros2) StderrLine: {'line': b'      |     \x1b[01;35m\x1b[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[3.716331] (-) TimerEvent: {}
+[3.817653] (-) TimerEvent: {}
+[3.918551] (-) TimerEvent: {}
+[3.981060] (ds4drv) Command: {'cmd': ['/usr/bin/python3', '-W', 'ignore:setup.py install is deprecated', '-W', 'ignore:easy_install command is deprecated', 'setup.py', 'develop', '--editable', '--build-directory', '/home/jetson_orin/agv_wifi_update/smart_agv/build/ds4drv/build', '--no-deps'], 'cwd': '/home/jetson_orin/agv_wifi_update/smart_agv/build/ds4drv', 'env': {'GJS_DEBUG_TOPICS': 'JS ERROR;JS LOG', 'LESSOPEN': '| /usr/bin/lesspipe %s', 'USER': 'jetson_orin', 'XDG_SESSION_TYPE': 'x11', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/home/jetson_orin/PPI_WS/install/yesense_interface/lib:/home/jetson_orin/PPI_WS/install/yahboom_web_savmap_interfaces/lib:/home/jetson_orin/PPI_WS/install/serial/lib:/home/jetson_orin/PPI_WS/install/ds4_driver_msgs/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/aarch64-linux-gnu:/opt/ros/humble/lib', 'HOME': '/home/jetson_orin', 'OLDPWD': '/home/jetson_orin/agv_wifi_update', 'DESKTOP_SESSION': 'ubuntu', 'GIO_LAUNCHED_DESKTOP_FILE': '/usr/share/applications/terminator.desktop', 'ROS_PYTHON_VERSION': '3', 'GNOME_SHELL_SESSION_MODE': 'ubuntu', 'GTK_MODULES': 'gail:atk-bridge', 'MANAGERPID': '1841', 'SYSTEMD_EXEC_PID': '2659', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'COLORTERM': 'truecolor', 'TERMINATOR_DBUS_NAME': 'net.tenshu.Terminator23558193cd9818af7fe4d2c2f5bd9d00f', 'GIO_LAUNCHED_DESKTOP_FILE_PID': '4190', 'IM_CONFIG_PHASE': '1', 'COLCON_PREFIX_PATH': '/home/jetson_orin/agv_wifi_update/smart_agv/install:/home/jetson_orin/abu_r2_ws/install:/home/jetson_orin/abu_r1_robot/install:/home/jetson_orin/abu2026_ws/install:/home/jetson_orin/PPI_WS/install:/home/jetson_orin/yahboomcar_ws/install', 'ROS_DISTRO': 'humble', 'GTK_IM_MODULE': 'ibus', 'LOGNAME': 'jetson_orin', 'JOURNAL_STREAM': '8:46439', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'XDG_SESSION_CLASS': 'user', 'USERNAME': 'jetson_orin', 'TERM': 'xterm-256color', 'GNOME_DESKTOP_SESSION_ID': 'this-is-deprecated', 'ROS_LOCALHOST_ONLY': '0', 'WINDOWPATH': '2', 'PATH': '/opt/ros/humble/bin:/home/jetson_orin/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin', 'SESSION_MANAGER': 'local/orin3:@/tmp/.ICE-unix/2631,unix/orin3:/tmp/.ICE-unix/2631', 'INVOCATION_ID': 'd4df7d3a0c964b72878065353f4b5b4a', 'XDG_MENU_PREFIX': 'gnome-', 'XDG_RUNTIME_DIR': '/run/user/1000', 'DISPLAY': ':1', 'TERMINATOR_DBUS_PATH': '/net/tenshu/Terminator2', 'LANG': 'en_US.UTF-8', 'XDG_CURRENT_DESKTOP': 'ubuntu:GNOME', 'IBUS_DISABLE_SNOOPER': '1', 'XMODIFIERS': '@im=ibus', 'XDG_SESSION_DESKTOP': 'ubuntu', 'XAUTHORITY': '/run/user/1000/gdm/Xauthority', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:', 'SSH_AGENT_LAUNCHER': 'gnome-keyring', 'SSH_AUTH_SOCK': '/run/user/1000/keyring/ssh', 'AMENT_PREFIX_PATH': '/home/jetson_orin/agv_wifi_update/smart_agv/install/smart_agv:/home/jetson_orin/abu_r2_ws/install/r2_robot:/home/jetson_orin/abu_r1_robot/install/abu_r1_robot:/home/jetson_orin/abu2026_ws/install/abu_vision:/home/jetson_orin/abu2026_ws/install/abu_teleop_link:/home/jetson_orin/abu2026_ws/install/abu_sensor_fusion:/home/jetson_orin/abu2026_ws/install/abu_encoder:/home/jetson_orin/abu2026_ws/install/abu_can_motor:/home/jetson_orin/abu2026_ws/install/abu_arm_control:/home/jetson_orin/abu2026_ws/install/abu_msgs:/home/jetson_orin/PPI_WS/install/yesense_std_ros2:/home/jetson_orin/PPI_WS/install/yesense_interface:/home/jetson_orin/PPI_WS/install/yahboomcar_serial_comm:/home/jetson_orin/PPI_WS/install/yahboomcar_nav:/home/jetson_orin/PPI_WS/install/yahboomcar_multi:/home/jetson_orin/PPI_WS/install/yahboomcar_laser:/home/jetson_orin/PPI_WS/install/yahboomcar_description:/home/jetson_orin/PPI_WS/install/yahboomcar_ctrl:/home/jetson_orin/PPI_WS/install/yahboomcar_bringup:/home/jetson_orin/PPI_WS/install/yahboomcar_base_node:/home/jetson_orin/PPI_WS/install/yahboom_web_savmap_interfaces:/home/jetson_orin/PPI_WS/install/yahboom_app_save_map:/home/jetson_orin/PPI_WS/install/serial:/home/jetson_orin/PPI_WS/install/rplidar_ros:/home/jetson_orin/PPI_WS/install/robot_pose_publisher_ros2:/home/jetson_orin/PPI_WS/install/laserscan_to_point_publisher:/home/jetson_orin/PPI_WS/install/ds4_driver:/home/jetson_orin/PPI_WS/install/ds4_driver_msgs:/home/jetson_orin/yahboomcar_ws/install/yahboomcar_serial_comm:/opt/ros/humble', 'SHELL': '/bin/bash', 'TERMINATOR_UUID': 'urn:uuid:6aede726-788a-4719-b630-c715c50ffe8b', 'QT_ACCESSIBILITY': '1', 'GDMSESSION': 'ubuntu', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'GPG_AGENT_INFO': '/run/user/1000/gnupg/S.gpg-agent:0:1', 'GJS_DEBUG_OUTPUT': 'stderr', 'QT_IM_MODULE': 'ibus', 'PWD': '/home/jetson_orin/agv_wifi_update/smart_agv/build/ds4drv', 'LC_ALL': 'en_US.UTF-8', 'XDG_CONFIG_DIRS': '/etc/xdg/xdg-ubuntu:/etc/xdg', 'XDG_DATA_DIRS': '/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/', 'PYTHONPATH': '/home/jetson_orin/agv_wifi_update/smart_agv/build/ds4drv/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/jetson_orin/agv_wifi_update/smart_agv/install/ds4drv/lib/python3.10/site-packages:/home/jetson_orin/agv_wifi_update/smart_agv/build/smart_agv:/home/jetson_orin/agv_wifi_update/smart_agv/install/smart_agv/lib/python3.10/site-packages:/home/jetson_orin/abu_r2_ws/install/r2_robot/lib/python3.10/site-packages:/home/jetson_orin/abu_r1_robot/install/abu_r1_robot/lib/python3.10/site-packages:/home/jetson_orin/abu2026_ws/install/abu_vision/lib/python3.10/site-packages:/home/jetson_orin/abu2026_ws/build/abu_teleop_link:/home/jetson_orin/abu2026_ws/install/abu_teleop_link/lib/python3.10/site-packages:/home/jetson_orin/abu2026_ws/build/abu_sensor_fusion:/home/jetson_orin/abu2026_ws/install/abu_sensor_fusion/lib/python3.10/site-packages:/home/jetson_orin/abu2026_ws/build/abu_encoder:/home/jetson_orin/abu2026_ws/install/abu_encoder/lib/python3.10/site-packages:/home/jetson_orin/abu2026_ws/build/abu_can_motor:/home/jetson_orin/abu2026_ws/install/abu_can_motor/lib/python3.10/site-packages:/home/jetson_orin/abu2026_ws/build/abu_arm_control:/home/jetson_orin/abu2026_ws/install/abu_arm_control/lib/python3.10/site-packages:/home/jetson_orin/PPI_WS/install/yesense_interface/local/lib/python3.10/dist-packages:/home/jetson_orin/PPI_WS/install/yahboomcar_serial_comm/lib/python3.10/site-packages:/home/jetson_orin/PPI_WS/build/yahboomcar_nav:/home/jetson_orin/PPI_WS/install/yahboomcar_nav/lib/python3.10/site-packages:/home/jetson_orin/PPI_WS/build/yahboomcar_multi:/home/jetson_orin/PPI_WS/install/yahboomcar_multi/lib/python3.10/site-packages:/home/jetson_orin/PPI_WS/build/yahboomcar_laser:/home/jetson_orin/PPI_WS/install/yahboomcar_laser/lib/python3.10/site-packages:/home/jetson_orin/PPI_WS/build/yahboomcar_description:/home/jetson_orin/PPI_WS/install/yahboomcar_description/lib/python3.10/site-packages:/home/jetson_orin/PPI_WS/build/yahboomcar_ctrl:/home/jetson_orin/PPI_WS/install/yahboomcar_ctrl/lib/python3.10/site-packages:/home/jetson_orin/PPI_WS/install/yahboomcar_bringup/lib/python3.10/site-packages:/home/jetson_orin/PPI_WS/install/yahboom_web_savmap_interfaces/local/lib/python3.10/dist-packages:/home/jetson_orin/PPI_WS/build/yahboom_app_save_map:/home/jetson_orin/PPI_WS/install/yahboom_app_save_map/lib/python3.10/site-packages:/home/jetson_orin/PPI_WS/install/laserscan_to_point_publisher/lib/python3.10/site-packages:/home/jetson_orin/PPI_WS/install/ds4_driver/local/lib/python3.10/dist-packages:/home/jetson_orin/PPI_WS/install/ds4_driver_msgs/local/lib/python3.10/dist-packages:/home/jetson_orin/yahboomcar_ws/build/yahboomcar_serial_comm:/home/jetson_orin/yahboomcar_ws/install/yahboomcar_serial_comm/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages', 'COLCON': '1', 'VTE_VERSION': '6800', 'CMAKE_PREFIX_PATH': '/home/jetson_orin/abu2026_ws/install/abu_msgs:/home/jetson_orin/PPI_WS/install/yesense_std_ros2:/home/jetson_orin/PPI_WS/install/yesense_interface:/home/jetson_orin/PPI_WS/install/yahboomcar_base_node:/home/jetson_orin/PPI_WS/install/yahboom_web_savmap_interfaces:/home/jetson_orin/PPI_WS/install/serial:/home/jetson_orin/PPI_WS/install/rplidar_ros:/home/jetson_orin/PPI_WS/install/robot_pose_publisher_ros2:/home/jetson_orin/PPI_WS/install/ds4_driver:/home/jetson_orin/PPI_WS/install/ds4_driver_msgs'}, 'shell': False}
+[4.011676] (sllidar_ros2) StdoutLine: {'line': b'[ 40%] \x1b[32mBuilding CXX object CMakeFiles/sllidar_node.dir/sdk/src/dataunpacker/unpacker/handler_hqnode.cpp.o\x1b[0m\n'}
+[4.018723] (-) TimerEvent: {}
+[4.088325] (sllidar_ros2) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/home/jetson_orin/agv_wifi_update/smart_agv/src/sllidar_ros2/sdk/src/dataunpacker/dataunpacker.cpp:40\x1b[m\x1b[K:\n'}
+[4.088929] (sllidar_ros2) StderrLine: {'line': b'\x1b[01m\x1b[K/home/jetson_orin/agv_wifi_update/smart_agv/src/sllidar_ros2/sdk/src/dataunpacker/dataunpacker.h:\x1b[m\x1b[K In member function \xe2\x80\x98\x1b[01m\x1b[Kvirtual void sl::internal::LIDARSampleDataListener::onCustomSampleDataDecoded(_u8, _u32, const void*, size_t)\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[4.089382] (sllidar_ros2) StderrLine: {'line': b'\x1b[01m\x1b[K/home/jetson_orin/agv_wifi_update/smart_agv/src/sllidar_ros2/sdk/src/dataunpacker/dataunpacker.h:54:52:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kunused parameter \xe2\x80\x98\x1b[01m\x1b[KansType\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter\x07-Wunused-parameter\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[4.089571] (sllidar_ros2) StderrLine: {'line': b'   54 |         virtual void onCustomSampleDataDecoded(\x1b[01;35m\x1b[K_u8 ansType\x1b[m\x1b[K, _u32 customCode, const void* data, size_t size) {}\n'}
+[4.089739] (sllidar_ros2) StderrLine: {'line': b'      |                                                \x1b[01;35m\x1b[K~~~~^~~~~~~\x1b[m\x1b[K\n'}
+[4.090878] (sllidar_ros2) StderrLine: {'line': b'\x1b[01m\x1b[K/home/jetson_orin/agv_wifi_update/smart_agv/src/sllidar_ros2/sdk/src/dataunpacker/dataunpacker.h:54:66:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kunused parameter \xe2\x80\x98\x1b[01m\x1b[KcustomCode\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter\x07-Wunused-parameter\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[4.101136] (sllidar_ros2) StderrLine: {'line': b'   54 |         virtual void onCustomSampleDataDecoded(_u8 ansType, \x1b[01;35m\x1b[K_u32 customCode\x1b[m\x1b[K, const void* data, size_t size) {}\n'}
+[4.101635] (sllidar_ros2) StderrLine: {'line': b'      |                                                             \x1b[01;35m\x1b[K~~~~~^~~~~~~~~~\x1b[m\x1b[K\n'}
+[4.101837] (sllidar_ros2) StderrLine: {'line': b'\x1b[01m\x1b[K/home/jetson_orin/agv_wifi_update/smart_agv/src/sllidar_ros2/sdk/src/dataunpacker/dataunpacker.h:54:90:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kunused parameter \xe2\x80\x98\x1b[01m\x1b[Kdata\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter\x07-Wunused-parameter\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[4.102018] (sllidar_ros2) StderrLine: {'line': b'   54 |         virtual void onCustomSampleDataDecoded(_u8 ansType, _u32 customCode, \x1b[01;35m\x1b[Kconst void* data\x1b[m\x1b[K, size_t size) {}\n'}
+[4.102177] (sllidar_ros2) StderrLine: {'line': b'      |                                                                              \x1b[01;35m\x1b[K~~~~~~~~~~~~^~~~\x1b[m\x1b[K\n'}
+[4.102332] (sllidar_ros2) StderrLine: {'line': b'\x1b[01m\x1b[K/home/jetson_orin/agv_wifi_update/smart_agv/src/sllidar_ros2/sdk/src/dataunpacker/dataunpacker.h:54:103:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kunused parameter \xe2\x80\x98\x1b[01m\x1b[Ksize\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter\x07-Wunused-parameter\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[4.102493] (sllidar_ros2) StderrLine: {'line': b'   54 |         virtual void onCustomSampleDataDecoded(_u8 ansType, _u32 customCode, const void* data, \x1b[01;35m\x1b[Ksize_t size\x1b[m\x1b[K) {}\n'}
+[4.102641] (sllidar_ros2) StderrLine: {'line': b'      |                                                                                                \x1b[01;35m\x1b[K~~~~~~~^~~~\x1b[m\x1b[K\n'}
+[4.111443] (sllidar_ros2) StderrLine: {'line': b'\x1b[01m\x1b[K/home/jetson_orin/agv_wifi_update/smart_agv/src/sllidar_ros2/sdk/src/dataunpacker/dataunpacker.h:\x1b[m\x1b[K In member function \xe2\x80\x98\x1b[01m\x1b[Kvirtual void sl::internal::LIDARSampleDataListener::onDecodingError(int, _u8, const void*, size_t)\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[4.113264] (sllidar_ros2) StderrLine: {'line': b'\x1b[01m\x1b[K/home/jetson_orin/agv_wifi_update/smart_agv/src/sllidar_ros2/sdk/src/dataunpacker/dataunpacker.h:56:42:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kunused parameter \xe2\x80\x98\x1b[01m\x1b[KerrMsg\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter\x07-Wunused-parameter\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[4.113563] (sllidar_ros2) StderrLine: {'line': b'   56 |         virtual void onDecodingError(\x1b[01;35m\x1b[Kint errMsg\x1b[m\x1b[K, _u8 ansType, const void* payload, size_t size) {}\n'}
+[4.113746] (sllidar_ros2) StderrLine: {'line': b'      |                                      \x1b[01;35m\x1b[K~~~~^~~~~~\x1b[m\x1b[K\n'}
+[4.113909] (sllidar_ros2) StderrLine: {'line': b'\x1b[01m\x1b[K/home/jetson_orin/agv_wifi_update/smart_agv/src/sllidar_ros2/sdk/src/dataunpacker/dataunpacker.h:56:54:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kunused parameter \xe2\x80\x98\x1b[01m\x1b[KansType\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter\x07-Wunused-parameter\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[4.114075] (sllidar_ros2) StderrLine: {'line': b'   56 |         virtual void onDecodingError(int errMsg, \x1b[01;35m\x1b[K_u8 ansType\x1b[m\x1b[K, const void* payload, size_t size) {}\n'}
+[4.114262] (sllidar_ros2) StderrLine: {'line': b'      |                                                  \x1b[01;35m\x1b[K~~~~^~~~~~~\x1b[m\x1b[K\n'}
+[4.114414] (sllidar_ros2) StderrLine: {'line': b'\x1b[01m\x1b[K/home/jetson_orin/agv_wifi_update/smart_agv/src/sllidar_ros2/sdk/src/dataunpacker/dataunpacker.h:56:75:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kunused parameter \xe2\x80\x98\x1b[01m\x1b[Kpayload\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter\x07-Wunused-parameter\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[4.114569] (sllidar_ros2) StderrLine: {'line': b'   56 |         virtual void onDecodingError(int errMsg, _u8 ansType, \x1b[01;35m\x1b[Kconst void* payload\x1b[m\x1b[K, size_t size) {}\n'}
+[4.114715] (sllidar_ros2) StderrLine: {'line': b'      |                                                               \x1b[01;35m\x1b[K~~~~~~~~~~~~^~~~~~~\x1b[m\x1b[K\n'}
+[4.114858] (sllidar_ros2) StderrLine: {'line': b'\x1b[01m\x1b[K/home/jetson_orin/agv_wifi_update/smart_agv/src/sllidar_ros2/sdk/src/dataunpacker/dataunpacker.h:56:91:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kunused parameter \xe2\x80\x98\x1b[01m\x1b[Ksize\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter\x07-Wunused-parameter\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[4.115020] (sllidar_ros2) StderrLine: {'line': b'   56 |         virtual void onDecodingError(int errMsg, _u8 ansType, const void* payload, \x1b[01;35m\x1b[Ksize_t size\x1b[m\x1b[K) {}\n'}
+[4.115159] (sllidar_ros2) StderrLine: {'line': b'      |                                                                                    \x1b[01;35m\x1b[K~~~~~~~^~~~\x1b[m\x1b[K\n'}
+[4.118963] (-) TimerEvent: {}
+[4.219803] (-) TimerEvent: {}
+[4.317408] (sllidar_ros2) StdoutLine: {'line': b'[ 45%] \x1b[32mBuilding CXX object CMakeFiles/sllidar_node.dir/sdk/src/dataunpacker/unpacker/handler_normalnode.cpp.o\x1b[0m\n'}
+[4.319929] (-) TimerEvent: {}
+[4.420611] (-) TimerEvent: {}
+[4.521913] (-) TimerEvent: {}
+[4.623217] (-) TimerEvent: {}
+[4.724417] (-) TimerEvent: {}
+[4.825580] (-) TimerEvent: {}
+[4.926856] (-) TimerEvent: {}
+[5.028188] (-) TimerEvent: {}
+[5.128932] (-) TimerEvent: {}
+[5.230041] (-) TimerEvent: {}
+[5.261991] (sllidar_ros2) StdoutLine: {'line': b'[ 50%] \x1b[32mBuilding CXX object CMakeFiles/sllidar_node.dir/sdk/src/hal/thread.cpp.o\x1b[0m\n'}
+[5.330217] (-) TimerEvent: {}
+[5.430922] (-) TimerEvent: {}
+[5.469097] (sllidar_ros2) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/home/jetson_orin/agv_wifi_update/smart_agv/src/sllidar_ros2/./sdk/include/rplidar_protocol.h:36\x1b[m\x1b[K,\n'}
+[5.469707] (sllidar_ros2) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/jetson_orin/agv_wifi_update/smart_agv/src/sllidar_ros2/./sdk/include/rplidar.h:39\x1b[m\x1b[K,\n'}
+[5.470300] (sllidar_ros2) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/jetson_orin/agv_wifi_update/smart_agv/src/sllidar_ros2/./sdk/src/sdkcommon.h:49\x1b[m\x1b[K,\n'}
+[5.470507] (sllidar_ros2) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/jetson_orin/agv_wifi_update/smart_agv/src/sllidar_ros2/sdk/src/dataunpacker/unpacker/../dataunnpacker_commondef.h:41\x1b[m\x1b[K,\n'}
+[5.470678] (sllidar_ros2) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/jetson_orin/agv_wifi_update/smart_agv/src/sllidar_ros2/sdk/src/dataunpacker/unpacker/handler_capsules.cpp:39\x1b[m\x1b[K:\n'}
+[5.470831] (sllidar_ros2) StderrLine: {'line': b'\x1b[01m\x1b[K/home/jetson_orin/agv_wifi_update/smart_agv/src/sllidar_ros2/./sdk/include/sl_lidar_protocol.h:66:16:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[KISO C++ forbids zero-size array \xe2\x80\x98\x1b[01m\x1b[Kdata\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wpedantic\x07-Wpedantic\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[5.471001] (sllidar_ros2) StderrLine: {'line': b'   66 |     sl_u8 data[\x1b[01;35m\x1b[K0\x1b[m\x1b[K];\n'}
+[5.474009] (sllidar_ros2) StderrLine: {'line': b'      |                \x1b[01;35m\x1b[K^\x1b[m\x1b[K\n'}
+[5.474798] (sllidar_ros2) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/home/jetson_orin/agv_wifi_update/smart_agv/src/sllidar_ros2/./sdk/include/rplidar_cmd.h:36\x1b[m\x1b[K,\n'}
+[5.475043] (sllidar_ros2) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/jetson_orin/agv_wifi_update/smart_agv/src/sllidar_ros2/./sdk/include/rplidar.h:40\x1b[m\x1b[K,\n'}
+[5.475205] (sllidar_ros2) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/jetson_orin/agv_wifi_update/smart_agv/src/sllidar_ros2/./sdk/src/sdkcommon.h:49\x1b[m\x1b[K,\n'}
+[5.475354] (sllidar_ros2) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/jetson_orin/agv_wifi_update/smart_agv/src/sllidar_ros2/sdk/src/dataunpacker/unpacker/../dataunnpacker_commondef.h:41\x1b[m\x1b[K,\n'}
+[5.475500] (sllidar_ros2) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/jetson_orin/agv_wifi_update/smart_agv/src/sllidar_ros2/sdk/src/dataunpacker/unpacker/handler_capsules.cpp:39\x1b[m\x1b[K:\n'}
+[5.475700] (sllidar_ros2) StderrLine: {'line': b'\x1b[01m\x1b[K/home/jetson_orin/agv_wifi_update/smart_agv/src/sllidar_ros2/./sdk/include/sl_lidar_cmd.h:324:20:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[KISO C++ forbids zero-size array \xe2\x80\x98\x1b[01m\x1b[Kpayload\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wpedantic\x07-Wpedantic\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[5.475862] (sllidar_ros2) StderrLine: {'line': b'  324 |     sl_u8  payload[\x1b[01;35m\x1b[K0\x1b[m\x1b[K];\n'}
+[5.476008] (sllidar_ros2) StderrLine: {'line': b'      |                    \x1b[01;35m\x1b[K^\x1b[m\x1b[K\n'}
+[5.531095] (-) TimerEvent: {}
+[5.632019] (-) TimerEvent: {}
+[5.713337] (ds4drv) StderrLine: {'line': b'Traceback (most recent call last):\n'}
+[5.718085] (ds4drv) StderrLine: {'line': b'  File "/home/jetson_orin/agv_wifi_update/smart_agv/build/ds4drv/setup.py", line 5, in <module>\n'}
+[5.719675] (ds4drv) StderrLine: {'line': b'    readme = open("README.rst").read()\n'}
+[5.720037] (ds4drv) StderrLine: {'line': b"FileNotFoundError: [Errno 2] No such file or directory: 'README.rst'\n"}
+[5.732248] (-) TimerEvent: {}
+[5.743762] (smart_agv) Command: {'cmd': ['/usr/bin/python3', '-W', 'ignore:setup.py install is deprecated', '-W', 'ignore:easy_install command is deprecated', 'setup.py', 'develop', '--editable', '--build-directory', '/home/jetson_orin/agv_wifi_update/smart_agv/build/smart_agv/build', '--no-deps', 'symlink_data'], 'cwd': '/home/jetson_orin/agv_wifi_update/smart_agv/build/smart_agv', 'env': {'GJS_DEBUG_TOPICS': 'JS ERROR;JS LOG', 'LESSOPEN': '| /usr/bin/lesspipe %s', 'USER': 'jetson_orin', 'XDG_SESSION_TYPE': 'x11', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/home/jetson_orin/PPI_WS/install/yesense_interface/lib:/home/jetson_orin/PPI_WS/install/yahboom_web_savmap_interfaces/lib:/home/jetson_orin/PPI_WS/install/serial/lib:/home/jetson_orin/PPI_WS/install/ds4_driver_msgs/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/aarch64-linux-gnu:/opt/ros/humble/lib', 'HOME': '/home/jetson_orin', 'OLDPWD': '/home/jetson_orin/agv_wifi_update', 'DESKTOP_SESSION': 'ubuntu', 'GIO_LAUNCHED_DESKTOP_FILE': '/usr/share/applications/terminator.desktop', 'ROS_PYTHON_VERSION': '3', 'GNOME_SHELL_SESSION_MODE': 'ubuntu', 'GTK_MODULES': 'gail:atk-bridge', 'MANAGERPID': '1841', 'SYSTEMD_EXEC_PID': '2659', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'COLORTERM': 'truecolor', 'TERMINATOR_DBUS_NAME': 'net.tenshu.Terminator23558193cd9818af7fe4d2c2f5bd9d00f', 'GIO_LAUNCHED_DESKTOP_FILE_PID': '4190', 'IM_CONFIG_PHASE': '1', 'COLCON_PREFIX_PATH': '/home/jetson_orin/agv_wifi_update/smart_agv/install:/home/jetson_orin/abu_r2_ws/install:/home/jetson_orin/abu_r1_robot/install:/home/jetson_orin/abu2026_ws/install:/home/jetson_orin/PPI_WS/install:/home/jetson_orin/yahboomcar_ws/install', 'ROS_DISTRO': 'humble', 'GTK_IM_MODULE': 'ibus', 'LOGNAME': 'jetson_orin', 'JOURNAL_STREAM': '8:46439', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'XDG_SESSION_CLASS': 'user', 'USERNAME': 'jetson_orin', 'TERM': 'xterm-256color', 'GNOME_DESKTOP_SESSION_ID': 'this-is-deprecated', 'ROS_LOCALHOST_ONLY': '0', 'WINDOWPATH': '2', 'PATH': '/opt/ros/humble/bin:/home/jetson_orin/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin', 'SESSION_MANAGER': 'local/orin3:@/tmp/.ICE-unix/2631,unix/orin3:/tmp/.ICE-unix/2631', 'INVOCATION_ID': 'd4df7d3a0c964b72878065353f4b5b4a', 'XDG_MENU_PREFIX': 'gnome-', 'XDG_RUNTIME_DIR': '/run/user/1000', 'DISPLAY': ':1', 'TERMINATOR_DBUS_PATH': '/net/tenshu/Terminator2', 'LANG': 'en_US.UTF-8', 'XDG_CURRENT_DESKTOP': 'ubuntu:GNOME', 'IBUS_DISABLE_SNOOPER': '1', 'XMODIFIERS': '@im=ibus', 'XDG_SESSION_DESKTOP': 'ubuntu', 'XAUTHORITY': '/run/user/1000/gdm/Xauthority', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:', 'SSH_AGENT_LAUNCHER': 'gnome-keyring', 'SSH_AUTH_SOCK': '/run/user/1000/keyring/ssh', 'AMENT_PREFIX_PATH': '/home/jetson_orin/agv_wifi_update/smart_agv/install/smart_agv:/home/jetson_orin/abu_r2_ws/install/r2_robot:/home/jetson_orin/abu_r1_robot/install/abu_r1_robot:/home/jetson_orin/abu2026_ws/install/abu_vision:/home/jetson_orin/abu2026_ws/install/abu_teleop_link:/home/jetson_orin/abu2026_ws/install/abu_sensor_fusion:/home/jetson_orin/abu2026_ws/install/abu_encoder:/home/jetson_orin/abu2026_ws/install/abu_can_motor:/home/jetson_orin/abu2026_ws/install/abu_arm_control:/home/jetson_orin/abu2026_ws/install/abu_msgs:/home/jetson_orin/PPI_WS/install/yesense_std_ros2:/home/jetson_orin/PPI_WS/install/yesense_interface:/home/jetson_orin/PPI_WS/install/yahboomcar_serial_comm:/home/jetson_orin/PPI_WS/install/yahboomcar_nav:/home/jetson_orin/PPI_WS/install/yahboomcar_multi:/home/jetson_orin/PPI_WS/install/yahboomcar_laser:/home/jetson_orin/PPI_WS/install/yahboomcar_description:/home/jetson_orin/PPI_WS/install/yahboomcar_ctrl:/home/jetson_orin/PPI_WS/install/yahboomcar_bringup:/home/jetson_orin/PPI_WS/install/yahboomcar_base_node:/home/jetson_orin/PPI_WS/install/yahboom_web_savmap_interfaces:/home/jetson_orin/PPI_WS/install/yahboom_app_save_map:/home/jetson_orin/PPI_WS/install/serial:/home/jetson_orin/PPI_WS/install/rplidar_ros:/home/jetson_orin/PPI_WS/install/robot_pose_publisher_ros2:/home/jetson_orin/PPI_WS/install/laserscan_to_point_publisher:/home/jetson_orin/PPI_WS/install/ds4_driver:/home/jetson_orin/PPI_WS/install/ds4_driver_msgs:/home/jetson_orin/yahboomcar_ws/install/yahboomcar_serial_comm:/opt/ros/humble', 'SHELL': '/bin/bash', 'TERMINATOR_UUID': 'urn:uuid:6aede726-788a-4719-b630-c715c50ffe8b', 'QT_ACCESSIBILITY': '1', 'GDMSESSION': 'ubuntu', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'GPG_AGENT_INFO': '/run/user/1000/gnupg/S.gpg-agent:0:1', 'GJS_DEBUG_OUTPUT': 'stderr', 'QT_IM_MODULE': 'ibus', 'PWD': '/home/jetson_orin/agv_wifi_update/smart_agv/build/smart_agv', 'LC_ALL': 'en_US.UTF-8', 'XDG_CONFIG_DIRS': '/etc/xdg/xdg-ubuntu:/etc/xdg', 'XDG_DATA_DIRS': '/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/', 'PYTHONPATH': '/home/jetson_orin/agv_wifi_update/smart_agv/build/smart_agv/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/jetson_orin/agv_wifi_update/smart_agv/install/smart_agv/lib/python3.10/site-packages:/home/jetson_orin/agv_wifi_update/smart_agv/build/smart_agv:/home/jetson_orin/agv_wifi_update/smart_agv/install/smart_agv/lib/python3.10/site-packages:/home/jetson_orin/abu_r2_ws/install/r2_robot/lib/python3.10/site-packages:/home/jetson_orin/abu_r1_robot/install/abu_r1_robot/lib/python3.10/site-packages:/home/jetson_orin/abu2026_ws/install/abu_vision/lib/python3.10/site-packages:/home/jetson_orin/abu2026_ws/build/abu_teleop_link:/home/jetson_orin/abu2026_ws/install/abu_teleop_link/lib/python3.10/site-packages:/home/jetson_orin/abu2026_ws/build/abu_sensor_fusion:/home/jetson_orin/abu2026_ws/install/abu_sensor_fusion/lib/python3.10/site-packages:/home/jetson_orin/abu2026_ws/build/abu_encoder:/home/jetson_orin/abu2026_ws/install/abu_encoder/lib/python3.10/site-packages:/home/jetson_orin/abu2026_ws/build/abu_can_motor:/home/jetson_orin/abu2026_ws/install/abu_can_motor/lib/python3.10/site-packages:/home/jetson_orin/abu2026_ws/build/abu_arm_control:/home/jetson_orin/abu2026_ws/install/abu_arm_control/lib/python3.10/site-packages:/home/jetson_orin/PPI_WS/install/yesense_interface/local/lib/python3.10/dist-packages:/home/jetson_orin/PPI_WS/install/yahboomcar_serial_comm/lib/python3.10/site-packages:/home/jetson_orin/PPI_WS/build/yahboomcar_nav:/home/jetson_orin/PPI_WS/install/yahboomcar_nav/lib/python3.10/site-packages:/home/jetson_orin/PPI_WS/build/yahboomcar_multi:/home/jetson_orin/PPI_WS/install/yahboomcar_multi/lib/python3.10/site-packages:/home/jetson_orin/PPI_WS/build/yahboomcar_laser:/home/jetson_orin/PPI_WS/install/yahboomcar_laser/lib/python3.10/site-packages:/home/jetson_orin/PPI_WS/build/yahboomcar_description:/home/jetson_orin/PPI_WS/install/yahboomcar_description/lib/python3.10/site-packages:/home/jetson_orin/PPI_WS/build/yahboomcar_ctrl:/home/jetson_orin/PPI_WS/install/yahboomcar_ctrl/lib/python3.10/site-packages:/home/jetson_orin/PPI_WS/install/yahboomcar_bringup/lib/python3.10/site-packages:/home/jetson_orin/PPI_WS/install/yahboom_web_savmap_interfaces/local/lib/python3.10/dist-packages:/home/jetson_orin/PPI_WS/build/yahboom_app_save_map:/home/jetson_orin/PPI_WS/install/yahboom_app_save_map/lib/python3.10/site-packages:/home/jetson_orin/PPI_WS/install/laserscan_to_point_publisher/lib/python3.10/site-packages:/home/jetson_orin/PPI_WS/install/ds4_driver/local/lib/python3.10/dist-packages:/home/jetson_orin/PPI_WS/install/ds4_driver_msgs/local/lib/python3.10/dist-packages:/home/jetson_orin/yahboomcar_ws/build/yahboomcar_serial_comm:/home/jetson_orin/yahboomcar_ws/install/yahboomcar_serial_comm/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages', 'COLCON': '1', 'VTE_VERSION': '6800', 'CMAKE_PREFIX_PATH': '/home/jetson_orin/abu2026_ws/install/abu_msgs:/home/jetson_orin/PPI_WS/install/yesense_std_ros2:/home/jetson_orin/PPI_WS/install/yesense_interface:/home/jetson_orin/PPI_WS/install/yahboomcar_base_node:/home/jetson_orin/PPI_WS/install/yahboom_web_savmap_interfaces:/home/jetson_orin/PPI_WS/install/serial:/home/jetson_orin/PPI_WS/install/rplidar_ros:/home/jetson_orin/PPI_WS/install/robot_pose_publisher_ros2:/home/jetson_orin/PPI_WS/install/ds4_driver:/home/jetson_orin/PPI_WS/install/ds4_driver_msgs'}, 'shell': False}
+[5.821758] (ds4drv) CommandEnded: {'returncode': 1}
+[5.822935] (ds4drv) JobEnded: {'identifier': 'ds4drv', 'rc': 1}
+[5.832420] (-) TimerEvent: {}
+[5.912844] (sllidar_ros2) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/home/jetson_orin/agv_wifi_update/smart_agv/src/sllidar_ros2/./sdk/include/rplidar_protocol.h:36\x1b[m\x1b[K,\n'}
+[5.913382] (sllidar_ros2) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/jetson_orin/agv_wifi_update/smart_agv/src/sllidar_ros2/./sdk/include/rplidar.h:39\x1b[m\x1b[K,\n'}
+[5.913573] (sllidar_ros2) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/jetson_orin/agv_wifi_update/smart_agv/src/sllidar_ros2/./sdk/src/sdkcommon.h:49\x1b[m\x1b[K,\n'}
+[5.913741] (sllidar_ros2) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/jetson_orin/agv_wifi_update/smart_agv/src/sllidar_ros2/sdk/src/dataunpacker/unpacker/../dataunnpacker_commondef.h:41\x1b[m\x1b[K,\n'}
+[5.913905] (sllidar_ros2) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/jetson_orin/agv_wifi_update/smart_agv/src/sllidar_ros2/sdk/src/dataunpacker/unpacker/handler_hqnode.cpp:39\x1b[m\x1b[K:\n'}
+[5.914109] (sllidar_ros2) StderrLine: {'line': b'\x1b[01m\x1b[K/home/jetson_orin/agv_wifi_update/smart_agv/src/sllidar_ros2/./sdk/include/sl_lidar_protocol.h:66:16:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[KISO C++ forbids zero-size array \xe2\x80\x98\x1b[01m\x1b[Kdata\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wpedantic\x07-Wpedantic\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[5.914273] (sllidar_ros2) StderrLine: {'line': b'   66 |     sl_u8 data[\x1b[01;35m\x1b[K0\x1b[m\x1b[K];\n'}
+[5.914416] (sllidar_ros2) StderrLine: {'line': b'      |                \x1b[01;35m\x1b[K^\x1b[m\x1b[K\n'}
+[5.914562] (sllidar_ros2) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/home/jetson_orin/agv_wifi_update/smart_agv/src/sllidar_ros2/./sdk/include/rplidar_cmd.h:36\x1b[m\x1b[K,\n'}
+[5.914713] (sllidar_ros2) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/jetson_orin/agv_wifi_update/smart_agv/src/sllidar_ros2/./sdk/include/rplidar.h:40\x1b[m\x1b[K,\n'}
+[5.914853] (sllidar_ros2) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/jetson_orin/agv_wifi_update/smart_agv/src/sllidar_ros2/./sdk/src/sdkcommon.h:49\x1b[m\x1b[K,\n'}
+[5.915020] (sllidar_ros2) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/jetson_orin/agv_wifi_update/smart_agv/src/sllidar_ros2/sdk/src/dataunpacker/unpacker/../dataunnpacker_commondef.h:41\x1b[m\x1b[K,\n'}
+[5.915168] (sllidar_ros2) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/jetson_orin/agv_wifi_update/smart_agv/src/sllidar_ros2/sdk/src/dataunpacker/unpacker/handler_hqnode.cpp:39\x1b[m\x1b[K:\n'}
+[5.916518] (sllidar_ros2) StderrLine: {'line': b'\x1b[01m\x1b[K/home/jetson_orin/agv_wifi_update/smart_agv/src/sllidar_ros2/./sdk/include/sl_lidar_cmd.h:324:20:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[KISO C++ forbids zero-size array \xe2\x80\x98\x1b[01m\x1b[Kpayload\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wpedantic\x07-Wpedantic\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[5.916924] (sllidar_ros2) StderrLine: {'line': b'  324 |     sl_u8  payload[\x1b[01;35m\x1b[K0\x1b[m\x1b[K];\n'}
+[5.917097] (sllidar_ros2) StderrLine: {'line': b'      |                    \x1b[01;35m\x1b[K^\x1b[m\x1b[K\n'}
+[5.932595] (-) TimerEvent: {}
+[6.033526] (-) TimerEvent: {}
+[6.135663] (-) TimerEvent: {}
+[6.236342] (-) TimerEvent: {}
+[6.303644] (sllidar_ros2) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/home/jetson_orin/agv_wifi_update/smart_agv/src/sllidar_ros2/sdk/src/dataunpacker/unpacker/handler_capsules.cpp:40\x1b[m\x1b[K:\n'}
+[6.305411] (sllidar_ros2) StderrLine: {'line': b'\x1b[01m\x1b[K/home/jetson_orin/agv_wifi_update/smart_agv/src/sllidar_ros2/sdk/src/dataunpacker/unpacker/../dataunpacker.h:\x1b[m\x1b[K In member function \xe2\x80\x98\x1b[01m\x1b[Kvirtual void sl::internal::LIDARSampleDataListener::onCustomSampleDataDecoded(_u8, _u32, const void*, size_t)\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[6.306940] (sllidar_ros2) StderrLine: {'line': b'\x1b[01m\x1b[K/home/jetson_orin/agv_wifi_update/smart_agv/src/sllidar_ros2/sdk/src/dataunpacker/unpacker/../dataunpacker.h:54:52:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kunused parameter \xe2\x80\x98\x1b[01m\x1b[KansType\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter\x07-Wunused-parameter\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[6.307200] (sllidar_ros2) StderrLine: {'line': b'   54 |         virtual void onCustomSampleDataDecoded(\x1b[01;35m\x1b[K_u8 ansType\x1b[m\x1b[K, _u32 customCode, const void* data, size_t size) {}\n'}
+[6.307378] (sllidar_ros2) StderrLine: {'line': b'      |                                                \x1b[01;35m\x1b[K~~~~^~~~~~~\x1b[m\x1b[K\n'}
+[6.307538] (sllidar_ros2) StderrLine: {'line': b'\x1b[01m\x1b[K/home/jetson_orin/agv_wifi_update/smart_agv/src/sllidar_ros2/sdk/src/dataunpacker/unpacker/../dataunpacker.h:54:66:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kunused parameter \xe2\x80\x98\x1b[01m\x1b[KcustomCode\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter\x07-Wunused-parameter\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[6.307700] (sllidar_ros2) StderrLine: {'line': b'   54 |         virtual void onCustomSampleDataDecoded(_u8 ansType, \x1b[01;35m\x1b[K_u32 customCode\x1b[m\x1b[K, const void* data, size_t size) {}\n'}
+[6.307849] (sllidar_ros2) StderrLine: {'line': b'      |                                                             \x1b[01;35m\x1b[K~~~~~^~~~~~~~~~\x1b[m\x1b[K\n'}
+[6.308039] (sllidar_ros2) StderrLine: {'line': b'\x1b[01m\x1b[K/home/jetson_orin/agv_wifi_update/smart_agv/src/sllidar_ros2/sdk/src/dataunpacker/unpacker/../dataunpacker.h:54:90:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kunused parameter \xe2\x80\x98\x1b[01m\x1b[Kdata\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter\x07-Wunused-parameter\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[6.308187] (sllidar_ros2) StderrLine: {'line': b'   54 |         virtual void onCustomSampleDataDecoded(_u8 ansType, _u32 customCode, \x1b[01;35m\x1b[Kconst void* data\x1b[m\x1b[K, size_t size) {}\n'}
+[6.308326] (sllidar_ros2) StderrLine: {'line': b'      |                                                                              \x1b[01;35m\x1b[K~~~~~~~~~~~~^~~~\x1b[m\x1b[K\n'}
+[6.308512] (sllidar_ros2) StderrLine: {'line': b'\x1b[01m\x1b[K/home/jetson_orin/agv_wifi_update/smart_agv/src/sllidar_ros2/sdk/src/dataunpacker/unpacker/../dataunpacker.h:54:103:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kunused parameter \xe2\x80\x98\x1b[01m\x1b[Ksize\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter\x07-Wunused-parameter\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[6.308695] (sllidar_ros2) StderrLine: {'line': b'   54 |         virtual void onCustomSampleDataDecoded(_u8 ansType, _u32 customCode, const void* data, \x1b[01;35m\x1b[Ksize_t size\x1b[m\x1b[K) {}\n'}
+[6.313777] (sllidar_ros2) StderrLine: {'line': b'      |                                                                                                \x1b[01;35m\x1b[K~~~~~~~^~~~\x1b[m\x1b[K\n'}
+[6.313994] (sllidar_ros2) StderrLine: {'line': b'\x1b[01m\x1b[K/home/jetson_orin/agv_wifi_update/smart_agv/src/sllidar_ros2/sdk/src/dataunpacker/unpacker/../dataunpacker.h:\x1b[m\x1b[K In member function \xe2\x80\x98\x1b[01m\x1b[Kvirtual void sl::internal::LIDARSampleDataListener::onDecodingError(int, _u8, const void*, size_t)\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[6.314166] (sllidar_ros2) StderrLine: {'line': b'\x1b[01m\x1b[K/home/jetson_orin/agv_wifi_update/smart_agv/src/sllidar_ros2/sdk/src/dataunpacker/unpacker/../dataunpacker.h:56:42:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kunused parameter \xe2\x80\x98\x1b[01m\x1b[KerrMsg\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter\x07-Wunused-parameter\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[6.314360] (sllidar_ros2) StderrLine: {'line': b'   56 |         virtual void onDecodingError(\x1b[01;35m\x1b[Kint errMsg\x1b[m\x1b[K, _u8 ansType, const void* payload, size_t size) {}\n'}
+[6.314554] (sllidar_ros2) StderrLine: {'line': b'      |                                      \x1b[01;35m\x1b[K~~~~^~~~~~\x1b[m\x1b[K\n'}
+[6.314707] (sllidar_ros2) StderrLine: {'line': b'\x1b[01m\x1b[K/home/jetson_orin/agv_wifi_update/smart_agv/src/sllidar_ros2/sdk/src/dataunpacker/unpacker/../dataunpacker.h:56:54:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kunused parameter \xe2\x80\x98\x1b[01m\x1b[KansType\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter\x07-Wunused-parameter\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[6.314867] (sllidar_ros2) StderrLine: {'line': b'   56 |         virtual void onDecodingError(int errMsg, \x1b[01;35m\x1b[K_u8 ansType\x1b[m\x1b[K, const void* payload, size_t size) {}\n'}
+[6.315017] (sllidar_ros2) StderrLine: {'line': b'      |                                                  \x1b[01;35m\x1b[K~~~~^~~~~~~\x1b[m\x1b[K\n'}
+[6.315163] (sllidar_ros2) StderrLine: {'line': b'\x1b[01m\x1b[K/home/jetson_orin/agv_wifi_update/smart_agv/src/sllidar_ros2/sdk/src/dataunpacker/unpacker/../dataunpacker.h:56:75:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kunused parameter \xe2\x80\x98\x1b[01m\x1b[Kpayload\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter\x07-Wunused-parameter\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[6.315311] (sllidar_ros2) StderrLine: {'line': b'   56 |         virtual void onDecodingError(int errMsg, _u8 ansType, \x1b[01;35m\x1b[Kconst void* payload\x1b[m\x1b[K, size_t size) {}\n'}
+[6.315456] (sllidar_ros2) StderrLine: {'line': b'      |                                                               \x1b[01;35m\x1b[K~~~~~~~~~~~~^~~~~~~\x1b[m\x1b[K\n'}
+[6.315602] (sllidar_ros2) StderrLine: {'line': b'\x1b[01m\x1b[K/home/jetson_orin/agv_wifi_update/smart_agv/src/sllidar_ros2/sdk/src/dataunpacker/unpacker/../dataunpacker.h:56:91:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kunused parameter \xe2\x80\x98\x1b[01m\x1b[Ksize\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter\x07-Wunused-parameter\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[6.315753] (sllidar_ros2) StderrLine: {'line': b'   56 |         virtual void onDecodingError(int errMsg, _u8 ansType, const void* payload, \x1b[01;35m\x1b[Ksize_t size\x1b[m\x1b[K) {}\n'}
+[6.315928] (sllidar_ros2) StderrLine: {'line': b'      |                                                                                    \x1b[01;35m\x1b[K~~~~~~~^~~~\x1b[m\x1b[K\n'}
+[6.332447] (sllidar_ros2) StderrLine: {'line': b'\x1b[01m\x1b[K/home/jetson_orin/agv_wifi_update/smart_agv/src/sllidar_ros2/sdk/src/dataunpacker/unpacker/handler_capsules.cpp:\x1b[m\x1b[K In member function \xe2\x80\x98\x1b[01m\x1b[Kvoid sl::internal::unpacker::UnpackerHandler_DenseCapsuleNode::_onScanNodeDenseCapsuleData(rplidar_response_dense_capsule_measurement_nodes_t&, sl::internal::LIDARSampleDataUnpackerInner*)\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[6.334124] (sllidar_ros2) StderrLine: {'line': b'\x1b[01m\x1b[K/home/jetson_orin/agv_wifi_update/smart_agv/src/sllidar_ros2/sdk/src/dataunpacker/unpacker/handler_capsules.cpp:763:30:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Ktype qualifiers ignored on cast result type [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wignored-qualifiers\x07-Wignored-qualifiers\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[6.334944] (sllidar_ros2) StderrLine: {'line': b'  763 |             const int dist = \x1b[01;35m\x1b[Kstatic_cast<const int>(_cached_previous_dense_capsuledata.cabins[pos].distance)\x1b[m\x1b[K;\n'}
+[6.335603] (sllidar_ros2) StderrLine: {'line': b'      |                              \x1b[01;35m\x1b[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[6.336421] (-) TimerEvent: {}
+[6.361739] (sllidar_ros2) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/home/jetson_orin/agv_wifi_update/smart_agv/src/sllidar_ros2/./sdk/include/rplidar_protocol.h:36\x1b[m\x1b[K,\n'}
+[6.362276] (sllidar_ros2) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/jetson_orin/agv_wifi_update/smart_agv/src/sllidar_ros2/./sdk/include/rplidar.h:39\x1b[m\x1b[K,\n'}
+[6.362489] (sllidar_ros2) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/jetson_orin/agv_wifi_update/smart_agv/src/sllidar_ros2/./sdk/src/sdkcommon.h:49\x1b[m\x1b[K,\n'}
+[6.362681] (sllidar_ros2) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/jetson_orin/agv_wifi_update/smart_agv/src/sllidar_ros2/sdk/src/dataunpacker/unpacker/../dataunnpacker_commondef.h:41\x1b[m\x1b[K,\n'}
+[6.362895] (sllidar_ros2) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/jetson_orin/agv_wifi_update/smart_agv/src/sllidar_ros2/sdk/src/dataunpacker/unpacker/handler_normalnode.cpp:39\x1b[m\x1b[K:\n'}
+[6.363051] (sllidar_ros2) StderrLine: {'line': b'\x1b[01m\x1b[K/home/jetson_orin/agv_wifi_update/smart_agv/src/sllidar_ros2/./sdk/include/sl_lidar_protocol.h:66:16:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[KISO C++ forbids zero-size array \xe2\x80\x98\x1b[01m\x1b[Kdata\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wpedantic\x07-Wpedantic\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[6.363241] (sllidar_ros2) StderrLine: {'line': b'   66 |     sl_u8 data[\x1b[01;35m\x1b[K0\x1b[m\x1b[K];\n'}
+[6.363398] (sllidar_ros2) StderrLine: {'line': b'      |                \x1b[01;35m\x1b[K^\x1b[m\x1b[K\n'}
+[6.369550] (sllidar_ros2) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/home/jetson_orin/agv_wifi_update/smart_agv/src/sllidar_ros2/./sdk/include/rplidar_cmd.h:36\x1b[m\x1b[K,\n'}
+[6.370998] (sllidar_ros2) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/jetson_orin/agv_wifi_update/smart_agv/src/sllidar_ros2/./sdk/include/rplidar.h:40\x1b[m\x1b[K,\n'}
+[6.371203] (sllidar_ros2) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/jetson_orin/agv_wifi_update/smart_agv/src/sllidar_ros2/./sdk/src/sdkcommon.h:49\x1b[m\x1b[K,\n'}
+[6.371366] (sllidar_ros2) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/jetson_orin/agv_wifi_update/smart_agv/src/sllidar_ros2/sdk/src/dataunpacker/unpacker/../dataunnpacker_commondef.h:41\x1b[m\x1b[K,\n'}
+[6.371525] (sllidar_ros2) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/jetson_orin/agv_wifi_update/smart_agv/src/sllidar_ros2/sdk/src/dataunpacker/unpacker/handler_normalnode.cpp:39\x1b[m\x1b[K:\n'}
+[6.371727] (sllidar_ros2) StderrLine: {'line': b'\x1b[01m\x1b[K/home/jetson_orin/agv_wifi_update/smart_agv/src/sllidar_ros2/./sdk/include/sl_lidar_cmd.h:324:20:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[KISO C++ forbids zero-size array \xe2\x80\x98\x1b[01m\x1b[Kpayload\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wpedantic\x07-Wpedantic\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[6.371894] (sllidar_ros2) StderrLine: {'line': b'  324 |     sl_u8  payload[\x1b[01;35m\x1b[K0\x1b[m\x1b[K];\n'}
+[6.372040] (sllidar_ros2) StderrLine: {'line': b'      |                    \x1b[01;35m\x1b[K^\x1b[m\x1b[K\n'}
+[6.436648] (-) TimerEvent: {}
+[6.499820] (smart_agv_lidar) JobEnded: {'identifier': 'smart_agv_lidar', 'rc': 'SIGINT'}
+[6.538955] (-) TimerEvent: {}
+[6.639898] (-) TimerEvent: {}
+[6.673393] (sllidar_ros2) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/home/jetson_orin/agv_wifi_update/smart_agv/src/sllidar_ros2/sdk/src/dataunpacker/unpacker/handler_hqnode.cpp:40\x1b[m\x1b[K:\n'}
+[6.674147] (sllidar_ros2) StderrLine: {'line': b'\x1b[01m\x1b[K/home/jetson_orin/agv_wifi_update/smart_agv/src/sllidar_ros2/sdk/src/dataunpacker/unpacker/../dataunpacker.h:\x1b[m\x1b[K In member function \xe2\x80\x98\x1b[01m\x1b[Kvirtual void sl::internal::LIDARSampleDataListener::onCustomSampleDataDecoded(_u8, _u32, const void*, size_t)\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[6.674365] (sllidar_ros2) StderrLine: {'line': b'\x1b[01m\x1b[K/home/jetson_orin/agv_wifi_update/smart_agv/src/sllidar_ros2/sdk/src/dataunpacker/unpacker/../dataunpacker.h:54:52:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kunused parameter \xe2\x80\x98\x1b[01m\x1b[KansType\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter\x07-Wunused-parameter\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[6.674553] (sllidar_ros2) StderrLine: {'line': b'   54 |         virtual void onCustomSampleDataDecoded(\x1b[01;35m\x1b[K_u8 ansType\x1b[m\x1b[K, _u32 customCode, const void* data, size_t size) {}\n'}
+[6.674717] (sllidar_ros2) StderrLine: {'line': b'      |                                                \x1b[01;35m\x1b[K~~~~^~~~~~~\x1b[m\x1b[K\n'}
+[6.674865] (sllidar_ros2) StderrLine: {'line': b'\x1b[01m\x1b[K/home/jetson_orin/agv_wifi_update/smart_agv/src/sllidar_ros2/sdk/src/dataunpacker/unpacker/../dataunpacker.h:54:66:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kunused parameter \xe2\x80\x98\x1b[01m\x1b[KcustomCode\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter\x07-Wunused-parameter\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[6.675018] (sllidar_ros2) StderrLine: {'line': b'   54 |         virtual void onCustomSampleDataDecoded(_u8 ansType, \x1b[01;35m\x1b[K_u32 customCode\x1b[m\x1b[K, const void* data, size_t size) {}\n'}
+[6.675212] (sllidar_ros2) StderrLine: {'line': b'      |                                                             \x1b[01;35m\x1b[K~~~~~^~~~~~~~~~\x1b[m\x1b[K\n'}
+[6.675362] (sllidar_ros2) StderrLine: {'line': b'\x1b[01m\x1b[K/home/jetson_orin/agv_wifi_update/smart_agv/src/sllidar_ros2/sdk/src/dataunpacker/unpacker/../dataunpacker.h:54:90:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kunused parameter \xe2\x80\x98\x1b[01m\x1b[Kdata\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter\x07-Wunused-parameter\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[6.675521] (sllidar_ros2) StderrLine: {'line': b'   54 |         virtual void onCustomSampleDataDecoded(_u8 ansType, _u32 customCode, \x1b[01;35m\x1b[Kconst void* data\x1b[m\x1b[K, size_t size) {}\n'}
+[6.675669] (sllidar_ros2) StderrLine: {'line': b'      |                                                                              \x1b[01;35m\x1b[K~~~~~~~~~~~~^~~~\x1b[m\x1b[K\n'}
+[6.675851] (sllidar_ros2) StderrLine: {'line': b'\x1b[01m\x1b[K/home/jetson_orin/agv_wifi_update/smart_agv/src/sllidar_ros2/sdk/src/dataunpacker/unpacker/../dataunpacker.h:54:103:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kunused parameter \xe2\x80\x98\x1b[01m\x1b[Ksize\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter\x07-Wunused-parameter\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[6.676047] (sllidar_ros2) StderrLine: {'line': b'   54 |         virtual void onCustomSampleDataDecoded(_u8 ansType, _u32 customCode, const void* data, \x1b[01;35m\x1b[Ksize_t size\x1b[m\x1b[K) {}\n'}
+[6.676213] (sllidar_ros2) StderrLine: {'line': b'      |                                                                                                \x1b[01;35m\x1b[K~~~~~~~^~~~\x1b[m\x1b[K\n'}
+[6.676357] (sllidar_ros2) StderrLine: {'line': b'\x1b[01m\x1b[K/home/jetson_orin/agv_wifi_update/smart_agv/src/sllidar_ros2/sdk/src/dataunpacker/unpacker/../dataunpacker.h:\x1b[m\x1b[K In member function \xe2\x80\x98\x1b[01m\x1b[Kvirtual void sl::internal::LIDARSampleDataListener::onDecodingError(int, _u8, const void*, size_t)\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[6.676511] (sllidar_ros2) StderrLine: {'line': b'\x1b[01m\x1b[K/home/jetson_orin/agv_wifi_update/smart_agv/src/sllidar_ros2/sdk/src/dataunpacker/unpacker/../dataunpacker.h:56:42:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kunused parameter \xe2\x80\x98\x1b[01m\x1b[KerrMsg\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter\x07-Wunused-parameter\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[6.676664] (sllidar_ros2) StderrLine: {'line': b'   56 |         virtual void onDecodingError(\x1b[01;35m\x1b[Kint errMsg\x1b[m\x1b[K, _u8 ansType, const void* payload, size_t size) {}\n'}
+[6.676896] (sllidar_ros2) StderrLine: {'line': b'      |                                      \x1b[01;35m\x1b[K~~~~^~~~~~\x1b[m\x1b[K\n'}
+[6.677042] (sllidar_ros2) StderrLine: {'line': b'\x1b[01m\x1b[K/home/jetson_orin/agv_wifi_update/smart_agv/src/sllidar_ros2/sdk/src/dataunpacker/unpacker/../dataunpacker.h:56:54:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kunused parameter \xe2\x80\x98\x1b[01m\x1b[KansType\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter\x07-Wunused-parameter\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[6.677191] (sllidar_ros2) StderrLine: {'line': b'   56 |         virtual void onDecodingError(int errMsg, \x1b[01;35m\x1b[K_u8 ansType\x1b[m\x1b[K, const void* payload, size_t size) {}\n'}
+[6.677333] (sllidar_ros2) StderrLine: {'line': b'      |                                                  \x1b[01;35m\x1b[K~~~~^~~~~~~\x1b[m\x1b[K\n'}
+[6.677474] (sllidar_ros2) StderrLine: {'line': b'\x1b[01m\x1b[K/home/jetson_orin/agv_wifi_update/smart_agv/src/sllidar_ros2/sdk/src/dataunpacker/unpacker/../dataunpacker.h:56:75:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kunused parameter \xe2\x80\x98\x1b[01m\x1b[Kpayload\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter\x07-Wunused-parameter\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[6.677618] (sllidar_ros2) StderrLine: {'line': b'   56 |         virtual void onDecodingError(int errMsg, _u8 ansType, \x1b[01;35m\x1b[Kconst void* payload\x1b[m\x1b[K, size_t size) {}\n'}
+[6.680544] (sllidar_ros2) StderrLine: {'line': b'      |                                                               \x1b[01;35m\x1b[K~~~~~~~~~~~~^~~~~~~\x1b[m\x1b[K\n'}
+[6.681143] (sllidar_ros2) StderrLine: {'line': b'\x1b[01m\x1b[K/home/jetson_orin/agv_wifi_update/smart_agv/src/sllidar_ros2/sdk/src/dataunpacker/unpacker/../dataunpacker.h:56:91:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kunused parameter \xe2\x80\x98\x1b[01m\x1b[Ksize\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter\x07-Wunused-parameter\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[6.681910] (sllidar_ros2) StderrLine: {'line': b'   56 |         virtual void onDecodingError(int errMsg, _u8 ansType, const void* payload, \x1b[01;35m\x1b[Ksize_t size\x1b[m\x1b[K) {}\n'}
+[6.682633] (sllidar_ros2) StderrLine: {'line': b'      |                                                                                    \x1b[01;35m\x1b[K~~~~~~~^~~~\x1b[m\x1b[K\n'}
+[6.740084] (-) TimerEvent: {}
+[6.841019] (-) TimerEvent: {}
+[6.944934] (-) TimerEvent: {}
+[6.970156] (sllidar_ros2) StdoutLine: {'line': b'[ 55%] \x1b[32mBuilding CXX object CMakeFiles/sllidar_node.dir/sdk/src/rplidar_driver.cpp.o\x1b[0m\n'}
+[7.045084] (-) TimerEvent: {}
+[7.050219] (sllidar_ros2) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/home/jetson_orin/agv_wifi_update/smart_agv/src/sllidar_ros2/./sdk/include/rplidar_protocol.h:36\x1b[m\x1b[K,\n'}
+[7.050712] (sllidar_ros2) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/jetson_orin/agv_wifi_update/smart_agv/src/sllidar_ros2/./sdk/include/rplidar.h:39\x1b[m\x1b[K,\n'}
+[7.050950] (sllidar_ros2) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/jetson_orin/agv_wifi_update/smart_agv/src/sllidar_ros2/./sdk/src/sdkcommon.h:49\x1b[m\x1b[K,\n'}
+[7.051287] (sllidar_ros2) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/jetson_orin/agv_wifi_update/smart_agv/src/sllidar_ros2/sdk/src/hal/thread.cpp:35\x1b[m\x1b[K:\n'}
+[7.051472] (sllidar_ros2) StderrLine: {'line': b'\x1b[01m\x1b[K/home/jetson_orin/agv_wifi_update/smart_agv/src/sllidar_ros2/./sdk/include/sl_lidar_protocol.h:66:16:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[KISO C++ forbids zero-size array \xe2\x80\x98\x1b[01m\x1b[Kdata\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wpedantic\x07-Wpedantic\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[7.051655] (sllidar_ros2) StderrLine: {'line': b'   66 |     sl_u8 data[\x1b[01;35m\x1b[K0\x1b[m\x1b[K];\n'}
+[7.051820] (sllidar_ros2) StderrLine: {'line': b'      |                \x1b[01;35m\x1b[K^\x1b[m\x1b[K\n'}
+[7.052165] (sllidar_ros2) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/home/jetson_orin/agv_wifi_update/smart_agv/src/sllidar_ros2/./sdk/include/rplidar_cmd.h:36\x1b[m\x1b[K,\n'}
+[7.053989] (sllidar_ros2) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/jetson_orin/agv_wifi_update/smart_agv/src/sllidar_ros2/./sdk/include/rplidar.h:40\x1b[m\x1b[K,\n'}
+[7.054282] (sllidar_ros2) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/jetson_orin/agv_wifi_update/smart_agv/src/sllidar_ros2/./sdk/src/sdkcommon.h:49\x1b[m\x1b[K,\n'}
+[7.054465] (sllidar_ros2) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/jetson_orin/agv_wifi_update/smart_agv/src/sllidar_ros2/sdk/src/hal/thread.cpp:35\x1b[m\x1b[K:\n'}
+[7.054663] (sllidar_ros2) StderrLine: {'line': b'\x1b[01m\x1b[K/home/jetson_orin/agv_wifi_update/smart_agv/src/sllidar_ros2/./sdk/include/sl_lidar_cmd.h:324:20:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[KISO C++ forbids zero-size array \xe2\x80\x98\x1b[01m\x1b[Kpayload\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wpedantic\x07-Wpedantic\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[7.054843] (sllidar_ros2) StderrLine: {'line': b'  324 |     sl_u8  payload[\x1b[01;35m\x1b[K0\x1b[m\x1b[K];\n'}
+[7.054999] (sllidar_ros2) StderrLine: {'line': b'      |                    \x1b[01;35m\x1b[K^\x1b[m\x1b[K\n'}
+[7.093246] (sllidar_ros2) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/home/jetson_orin/agv_wifi_update/smart_agv/src/sllidar_ros2/sdk/src/dataunpacker/unpacker/handler_normalnode.cpp:40\x1b[m\x1b[K:\n'}
+[7.093949] (sllidar_ros2) StderrLine: {'line': b'\x1b[01m\x1b[K/home/jetson_orin/agv_wifi_update/smart_agv/src/sllidar_ros2/sdk/src/dataunpacker/unpacker/../dataunpacker.h:\x1b[m\x1b[K In member function \xe2\x80\x98\x1b[01m\x1b[Kvirtual void sl::internal::LIDARSampleDataListener::onCustomSampleDataDecoded(_u8, _u32, const void*, size_t)\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[7.094175] (sllidar_ros2) StderrLine: {'line': b'\x1b[01m\x1b[K/home/jetson_orin/agv_wifi_update/smart_agv/src/sllidar_ros2/sdk/src/dataunpacker/unpacker/../dataunpacker.h:54:52:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kunused parameter \xe2\x80\x98\x1b[01m\x1b[KansType\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter\x07-Wunused-parameter\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[7.094422] (sllidar_ros2) StderrLine: {'line': b'   54 |         virtual void onCustomSampleDataDecoded(\x1b[01;35m\x1b[K_u8 ansType\x1b[m\x1b[K, _u32 customCode, const void* data, size_t size) {}\n'}
+[7.094601] (sllidar_ros2) StderrLine: {'line': b'      |                                                \x1b[01;35m\x1b[K~~~~^~~~~~~\x1b[m\x1b[K\n'}
+[7.094765] (sllidar_ros2) StderrLine: {'line': b'\x1b[01m\x1b[K/home/jetson_orin/agv_wifi_update/smart_agv/src/sllidar_ros2/sdk/src/dataunpacker/unpacker/../dataunpacker.h:54:66:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kunused parameter \xe2\x80\x98\x1b[01m\x1b[KcustomCode\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter\x07-Wunused-parameter\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[7.096346] (sllidar_ros2) StderrLine: {'line': b'   54 |         virtual void onCustomSampleDataDecoded(_u8 ansType, \x1b[01;35m\x1b[K_u32 customCode\x1b[m\x1b[K, const void* data, size_t size) {}\n'}
+[7.096680] (sllidar_ros2) StderrLine: {'line': b'      |                                                             \x1b[01;35m\x1b[K~~~~~^~~~~~~~~~\x1b[m\x1b[K\n'}
+[7.096895] (sllidar_ros2) StderrLine: {'line': b'\x1b[01m\x1b[K/home/jetson_orin/agv_wifi_update/smart_agv/src/sllidar_ros2/sdk/src/dataunpacker/unpacker/../dataunpacker.h:54:90:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kunused parameter \xe2\x80\x98\x1b[01m\x1b[Kdata\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter\x07-Wunused-parameter\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[7.097076] (sllidar_ros2) StderrLine: {'line': b'   54 |         virtual void onCustomSampleDataDecoded(_u8 ansType, _u32 customCode, \x1b[01;35m\x1b[Kconst void* data\x1b[m\x1b[K, size_t size) {}\n'}
+[7.097234] (sllidar_ros2) StderrLine: {'line': b'      |                                                                              \x1b[01;35m\x1b[K~~~~~~~~~~~~^~~~\x1b[m\x1b[K\n'}
+[7.097906] (sllidar_ros2) StderrLine: {'line': b'\x1b[01m\x1b[K/home/jetson_orin/agv_wifi_update/smart_agv/src/sllidar_ros2/sdk/src/dataunpacker/unpacker/../dataunpacker.h:54:103:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kunused parameter \xe2\x80\x98\x1b[01m\x1b[Ksize\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter\x07-Wunused-parameter\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[7.098118] (sllidar_ros2) StderrLine: {'line': b'   54 |         virtual void onCustomSampleDataDecoded(_u8 ansType, _u32 customCode, const void* data, \x1b[01;35m\x1b[Ksize_t size\x1b[m\x1b[K) {}\n'}
+[7.098337] (sllidar_ros2) StderrLine: {'line': b'      |                                                                                                \x1b[01;35m\x1b[K~~~~~~~^~~~\x1b[m\x1b[K\n'}
+[7.098498] (sllidar_ros2) StderrLine: {'line': b'\x1b[01m\x1b[K/home/jetson_orin/agv_wifi_update/smart_agv/src/sllidar_ros2/sdk/src/dataunpacker/unpacker/../dataunpacker.h:\x1b[m\x1b[K In member function \xe2\x80\x98\x1b[01m\x1b[Kvirtual void sl::internal::LIDARSampleDataListener::onDecodingError(int, _u8, const void*, size_t)\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[7.098660] (sllidar_ros2) StderrLine: {'line': b'\x1b[01m\x1b[K/home/jetson_orin/agv_wifi_update/smart_agv/src/sllidar_ros2/sdk/src/dataunpacker/unpacker/../dataunpacker.h:56:42:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kunused parameter \xe2\x80\x98\x1b[01m\x1b[KerrMsg\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter\x07-Wunused-parameter\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[7.098875] (sllidar_ros2) StderrLine: {'line': b'   56 |         virtual void onDecodingError(\x1b[01;35m\x1b[Kint errMsg\x1b[m\x1b[K, _u8 ansType, const void* payload, size_t size) {}\n'}
+[7.099034] (sllidar_ros2) StderrLine: {'line': b'      |                                      \x1b[01;35m\x1b[K~~~~^~~~~~\x1b[m\x1b[K\n'}
+[7.099185] (sllidar_ros2) StderrLine: {'line': b'\x1b[01m\x1b[K/home/jetson_orin/agv_wifi_update/smart_agv/src/sllidar_ros2/sdk/src/dataunpacker/unpacker/../dataunpacker.h:56:54:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kunused parameter \xe2\x80\x98\x1b[01m\x1b[KansType\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter\x07-Wunused-parameter\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[7.099367] (sllidar_ros2) StderrLine: {'line': b'   56 |         virtual void onDecodingError(int errMsg, \x1b[01;35m\x1b[K_u8 ansType\x1b[m\x1b[K, const void* payload, size_t size) {}\n'}
+[7.099522] (sllidar_ros2) StderrLine: {'line': b'      |                                                  \x1b[01;35m\x1b[K~~~~^~~~~~~\x1b[m\x1b[K\n'}
+[7.099671] (sllidar_ros2) StderrLine: {'line': b'\x1b[01m\x1b[K/home/jetson_orin/agv_wifi_update/smart_agv/src/sllidar_ros2/sdk/src/dataunpacker/unpacker/../dataunpacker.h:56:75:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kunused parameter \xe2\x80\x98\x1b[01m\x1b[Kpayload\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter\x07-Wunused-parameter\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[7.099826] (sllidar_ros2) StderrLine: {'line': b'   56 |         virtual void onDecodingError(int errMsg, _u8 ansType, \x1b[01;35m\x1b[Kconst void* payload\x1b[m\x1b[K, size_t size) {}\n'}
+[7.099971] (sllidar_ros2) StderrLine: {'line': b'      |                                                               \x1b[01;35m\x1b[K~~~~~~~~~~~~^~~~~~~\x1b[m\x1b[K\n'}
+[7.100118] (sllidar_ros2) StderrLine: {'line': b'\x1b[01m\x1b[K/home/jetson_orin/agv_wifi_update/smart_agv/src/sllidar_ros2/sdk/src/dataunpacker/unpacker/../dataunpacker.h:56:91:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kunused parameter \xe2\x80\x98\x1b[01m\x1b[Ksize\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter\x07-Wunused-parameter\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[7.100272] (sllidar_ros2) StderrLine: {'line': b'   56 |         virtual void onDecodingError(int errMsg, _u8 ansType, const void* payload, \x1b[01;35m\x1b[Ksize_t size\x1b[m\x1b[K) {}\n'}
+[7.100420] (sllidar_ros2) StderrLine: {'line': b'      |                                                                                    \x1b[01;35m\x1b[K~~~~~~~^~~~\x1b[m\x1b[K\n'}
+[7.145280] (-) TimerEvent: {}
+[7.189181] (sllidar_ros2) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/home/jetson_orin/agv_wifi_update/smart_agv/src/sllidar_ros2/sdk/src/hal/thread.cpp:43\x1b[m\x1b[K:\n'}
+[7.189695] (sllidar_ros2) StderrLine: {'line': b'\x1b[01m\x1b[K/home/jetson_orin/agv_wifi_update/smart_agv/src/sllidar_ros2/./sdk/src/arch/linux/thread.hpp:\x1b[m\x1b[K In static member function \xe2\x80\x98\x1b[01m\x1b[Kstatic rp::hal::Thread rp::hal::Thread::create(thread_proc_t, void*)\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[7.189905] (sllidar_ros2) StderrLine: {'line': b'\x1b[01m\x1b[K/home/jetson_orin/agv_wifi_update/smart_agv/src/sllidar_ros2/./sdk/src/arch/linux/thread.hpp:52:57:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kcast between incompatible function types from \xe2\x80\x98\x1b[01m\x1b[Kthread_proc_t\x1b[m\x1b[K\xe2\x80\x99 {aka \xe2\x80\x98\x1b[01m\x1b[Klong unsigned int (*)(void*)\x1b[m\x1b[K\xe2\x80\x99} to \xe2\x80\x98\x1b[01m\x1b[Kvoid* (*)(void*)\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wcast-function-type\x07-Wcast-function-type\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[7.190099] (sllidar_ros2) StderrLine: {'line': b'   52 |     pthread_create((pthread_t *)&newborn._handle, NULL, \x1b[01;35m\x1b[K(void * (*)(void *))proc\x1b[m\x1b[K, data);\n'}
+[7.190322] (sllidar_ros2) StderrLine: {'line': b'      |                                                         \x1b[01;35m\x1b[K^~~~~~~~~~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[7.190487] (sllidar_ros2) StderrLine: {'line': b'\x1b[01m\x1b[K/home/jetson_orin/agv_wifi_update/smart_agv/src/sllidar_ros2/./sdk/src/arch/linux/thread.hpp:\x1b[m\x1b[K In member function \xe2\x80\x98\x1b[01m\x1b[Ku_result rp::hal::Thread::join(long unsigned int)\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[7.190651] (sllidar_ros2) StderrLine: {'line': b'\x1b[01m\x1b[K/home/jetson_orin/agv_wifi_update/smart_agv/src/sllidar_ros2/./sdk/src/arch/linux/thread.hpp:176:37:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kunused parameter \xe2\x80\x98\x1b[01m\x1b[Ktimeout\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter\x07-Wunused-parameter\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[7.190849] (sllidar_ros2) StderrLine: {'line': b'  176 | u_result Thread::join(\x1b[01;35m\x1b[Kunsigned long timeout\x1b[m\x1b[K)\n'}
+[7.191006] (sllidar_ros2) StderrLine: {'line': b'      |                       \x1b[01;35m\x1b[K~~~~~~~~~~~~~~^~~~~~~\x1b[m\x1b[K\n'}
+[7.213778] (sllidar_ros2) StdoutLine: {'line': b'[ 60%] \x1b[32mBuilding CXX object CMakeFiles/sllidar_node.dir/sdk/src/sl_async_transceiver.cpp.o\x1b[0m\n'}
+[7.245469] (-) TimerEvent: {}
+[7.346518] (-) TimerEvent: {}
+[7.446877] (smart_agv) StdoutLine: {'line': b'running develop\n'}
+[7.447492] (-) TimerEvent: {}
+[7.533659] (sllidar_ros2) StdoutLine: {'line': b'[ 65%] \x1b[32mBuilding CXX object CMakeFiles/sllidar_node.dir/sdk/src/sl_crc.cpp.o\x1b[0m\n'}
+[7.547694] (-) TimerEvent: {}
+[7.583860] (sllidar_ros2) StdoutLine: {'line': b'[ 70%] \x1b[32mBuilding CXX object CMakeFiles/sllidar_node.dir/sdk/src/sl_lidar_driver.cpp.o\x1b[0m\n'}
+[7.647926] (-) TimerEvent: {}
+[7.685613] (sllidar_ros2) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/home/jetson_orin/agv_wifi_update/smart_agv/src/sllidar_ros2/./sdk/include/sl_lidar_cmd.h:41\x1b[m\x1b[K,\n'}
+[7.686128] (sllidar_ros2) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/jetson_orin/agv_wifi_update/smart_agv/src/sllidar_ros2/./sdk/include/sl_crc.h:36\x1b[m\x1b[K,\n'}
+[7.686331] (sllidar_ros2) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/jetson_orin/agv_wifi_update/smart_agv/src/sllidar_ros2/sdk/src/sl_crc.cpp:33\x1b[m\x1b[K:\n'}
+[7.686507] (sllidar_ros2) StderrLine: {'line': b'\x1b[01m\x1b[K/home/jetson_orin/agv_wifi_update/smart_agv/src/sllidar_ros2/./sdk/include/sl_lidar_protocol.h:66:16:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[KISO C++ forbids zero-size array \xe2\x80\x98\x1b[01m\x1b[Kdata\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wpedantic\x07-Wpedantic\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[7.686693] (sllidar_ros2) StderrLine: {'line': b'   66 |     sl_u8 data[\x1b[01;35m\x1b[K0\x1b[m\x1b[K];\n'}
+[7.686859] (sllidar_ros2) StderrLine: {'line': b'      |                \x1b[01;35m\x1b[K^\x1b[m\x1b[K\n'}
+[7.688436] (sllidar_ros2) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/home/jetson_orin/agv_wifi_update/smart_agv/src/sllidar_ros2/./sdk/include/sl_crc.h:36\x1b[m\x1b[K,\n'}
+[7.688878] (sllidar_ros2) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/jetson_orin/agv_wifi_update/smart_agv/src/sllidar_ros2/sdk/src/sl_crc.cpp:33\x1b[m\x1b[K:\n'}
+[7.689233] (sllidar_ros2) StderrLine: {'line': b'\x1b[01m\x1b[K/home/jetson_orin/agv_wifi_update/smart_agv/src/sllidar_ros2/./sdk/include/sl_lidar_cmd.h:324:20:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[KISO C++ forbids zero-size array \xe2\x80\x98\x1b[01m\x1b[Kpayload\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wpedantic\x07-Wpedantic\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[7.689583] (sllidar_ros2) StderrLine: {'line': b'  324 |     sl_u8  payload[\x1b[01;35m\x1b[K0\x1b[m\x1b[K];\n'}
+[7.689805] (sllidar_ros2) StderrLine: {'line': b'      |                    \x1b[01;35m\x1b[K^\x1b[m\x1b[K\n'}
+[7.748098] (-) TimerEvent: {}
+[7.817597] (sllidar_ros2) StdoutLine: {'line': b'[ 75%] \x1b[32mBuilding CXX object CMakeFiles/sllidar_node.dir/sdk/src/sl_lidarprotocol_codec.cpp.o\x1b[0m\n'}
+[7.848270] (-) TimerEvent: {}
+[7.949379] (-) TimerEvent: {}
+[8.050144] (-) TimerEvent: {}
+[8.150869] (-) TimerEvent: {}
+[8.251658] (-) TimerEvent: {}
+[8.352418] (-) TimerEvent: {}
+[8.414069] (sllidar_ros2) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/home/jetson_orin/agv_wifi_update/smart_agv/src/sllidar_ros2/./sdk/include/rplidar_protocol.h:36\x1b[m\x1b[K,\n'}
+[8.414983] (sllidar_ros2) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/jetson_orin/agv_wifi_update/smart_agv/src/sllidar_ros2/./sdk/include/rplidar.h:39\x1b[m\x1b[K,\n'}
+[8.415213] (sllidar_ros2) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/jetson_orin/agv_wifi_update/smart_agv/src/sllidar_ros2/sdk/src/sdkcommon.h:49\x1b[m\x1b[K,\n'}
+[8.415393] (sllidar_ros2) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/jetson_orin/agv_wifi_update/smart_agv/src/sllidar_ros2/sdk/src/rplidar_driver.cpp:33\x1b[m\x1b[K:\n'}
+[8.415562] (sllidar_ros2) StderrLine: {'line': b'\x1b[01m\x1b[K/home/jetson_orin/agv_wifi_update/smart_agv/src/sllidar_ros2/./sdk/include/sl_lidar_protocol.h:66:16:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[KISO C++ forbids zero-size array \xe2\x80\x98\x1b[01m\x1b[Kdata\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wpedantic\x07-Wpedantic\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[8.415739] (sllidar_ros2) StderrLine: {'line': b'   66 |     sl_u8 data[\x1b[01;35m\x1b[K0\x1b[m\x1b[K];\n'}
+[8.415894] (sllidar_ros2) StderrLine: {'line': b'      |                \x1b[01;35m\x1b[K^\x1b[m\x1b[K\n'}
+[8.416461] (sllidar_ros2) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/home/jetson_orin/agv_wifi_update/smart_agv/src/sllidar_ros2/./sdk/include/rplidar_cmd.h:36\x1b[m\x1b[K,\n'}
+[8.416748] (sllidar_ros2) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/jetson_orin/agv_wifi_update/smart_agv/src/sllidar_ros2/./sdk/include/rplidar.h:40\x1b[m\x1b[K,\n'}
+[8.416930] (sllidar_ros2) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/jetson_orin/agv_wifi_update/smart_agv/src/sllidar_ros2/sdk/src/sdkcommon.h:49\x1b[m\x1b[K,\n'}
+[8.417090] (sllidar_ros2) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/jetson_orin/agv_wifi_update/smart_agv/src/sllidar_ros2/sdk/src/rplidar_driver.cpp:33\x1b[m\x1b[K:\n'}
+[8.417243] (sllidar_ros2) StderrLine: {'line': b'\x1b[01m\x1b[K/home/jetson_orin/agv_wifi_update/smart_agv/src/sllidar_ros2/./sdk/include/sl_lidar_cmd.h:324:20:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[KISO C++ forbids zero-size array \xe2\x80\x98\x1b[01m\x1b[Kpayload\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wpedantic\x07-Wpedantic\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[8.417411] (sllidar_ros2) StderrLine: {'line': b'  324 |     sl_u8  payload[\x1b[01;35m\x1b[K0\x1b[m\x1b[K];\n'}
+[8.417562] (sllidar_ros2) StderrLine: {'line': b'      |                    \x1b[01;35m\x1b[K^\x1b[m\x1b[K\n'}
+[8.452614] (-) TimerEvent: {}
+[8.553380] (-) TimerEvent: {}
+[8.660263] (-) TimerEvent: {}
+[8.661332] (sllidar_ros2) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/home/jetson_orin/agv_wifi_update/smart_agv/src/sllidar_ros2/./sdk/include/rplidar_protocol.h:36\x1b[m\x1b[K,\n'}
+[8.661820] (sllidar_ros2) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/jetson_orin/agv_wifi_update/smart_agv/src/sllidar_ros2/./sdk/include/rplidar.h:39\x1b[m\x1b[K,\n'}
+[8.662089] (sllidar_ros2) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/jetson_orin/agv_wifi_update/smart_agv/src/sllidar_ros2/sdk/src/sdkcommon.h:49\x1b[m\x1b[K,\n'}
+[8.662275] (sllidar_ros2) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/jetson_orin/agv_wifi_update/smart_agv/src/sllidar_ros2/sdk/src/sl_async_transceiver.cpp:35\x1b[m\x1b[K:\n'}
+[8.662505] (sllidar_ros2) StderrLine: {'line': b'\x1b[01m\x1b[K/home/jetson_orin/agv_wifi_update/smart_agv/src/sllidar_ros2/./sdk/include/sl_lidar_protocol.h:66:16:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[KISO C++ forbids zero-size array \xe2\x80\x98\x1b[01m\x1b[Kdata\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wpedantic\x07-Wpedantic\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[8.662691] (sllidar_ros2) StderrLine: {'line': b'   66 |     sl_u8 data[\x1b[01;35m\x1b[K0\x1b[m\x1b[K];\n'}
+[8.662855] (sllidar_ros2) StderrLine: {'line': b'      |                \x1b[01;35m\x1b[K^\x1b[m\x1b[K\n'}
+[8.683859] (sllidar_ros2) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/home/jetson_orin/agv_wifi_update/smart_agv/src/sllidar_ros2/./sdk/include/rplidar_cmd.h:36\x1b[m\x1b[K,\n'}
+[8.684415] (sllidar_ros2) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/jetson_orin/agv_wifi_update/smart_agv/src/sllidar_ros2/./sdk/include/rplidar.h:40\x1b[m\x1b[K,\n'}
+[8.684621] (sllidar_ros2) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/jetson_orin/agv_wifi_update/smart_agv/src/sllidar_ros2/sdk/src/sdkcommon.h:49\x1b[m\x1b[K,\n'}
+[8.684860] (sllidar_ros2) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/jetson_orin/agv_wifi_update/smart_agv/src/sllidar_ros2/sdk/src/sl_async_transceiver.cpp:35\x1b[m\x1b[K:\n'}
+[8.685038] (sllidar_ros2) StderrLine: {'line': b'\x1b[01m\x1b[K/home/jetson_orin/agv_wifi_update/smart_agv/src/sllidar_ros2/./sdk/include/sl_lidar_cmd.h:324:20:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[KISO C++ forbids zero-size array \xe2\x80\x98\x1b[01m\x1b[Kpayload\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wpedantic\x07-Wpedantic\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[8.685269] (sllidar_ros2) StderrLine: {'line': b'  324 |     sl_u8  payload[\x1b[01;35m\x1b[K0\x1b[m\x1b[K];\n'}
+[8.686124] (sllidar_ros2) StderrLine: {'line': b'      |                    \x1b[01;35m\x1b[K^\x1b[m\x1b[K\n'}
+[8.730057] (smart_agv) StdoutLine: {'line': b'running egg_info\n'}
+[8.730807] (smart_agv) StdoutLine: {'line': b'writing smart_agv.egg-info/PKG-INFO\n'}
+[8.731652] (smart_agv) StdoutLine: {'line': b'writing dependency_links to smart_agv.egg-info/dependency_links.txt\n'}
+[8.732339] (smart_agv) StdoutLine: {'line': b'writing entry points to smart_agv.egg-info/entry_points.txt\n'}
+[8.732699] (smart_agv) StdoutLine: {'line': b'writing requirements to smart_agv.egg-info/requires.txt\n'}
+[8.733031] (smart_agv) StdoutLine: {'line': b'writing top-level names to smart_agv.egg-info/top_level.txt\n'}
+[8.739940] (smart_agv) StdoutLine: {'line': b"reading manifest file 'smart_agv.egg-info/SOURCES.txt'\n"}
+[8.742230] (smart_agv) StdoutLine: {'line': b"writing manifest file 'smart_agv.egg-info/SOURCES.txt'\n"}
+[8.750472] (smart_agv) StdoutLine: {'line': b'running build_ext\n'}
+[8.751153] (smart_agv) StdoutLine: {'line': b'Creating /home/jetson_orin/agv_wifi_update/smart_agv/install/smart_agv/lib/python3.10/site-packages/smart-agv.egg-link (link to .)\n'}
+[8.760427] (-) TimerEvent: {}
+[8.762760] (smart_agv) StdoutLine: {'line': b'Installing can_setup script to /home/jetson_orin/agv_wifi_update/smart_agv/install/smart_agv/lib/smart_agv\n'}
+[8.763334] (smart_agv) StdoutLine: {'line': b'Installing ps4_controller script to /home/jetson_orin/agv_wifi_update/smart_agv/install/smart_agv/lib/smart_agv\n'}
+[8.766825] (smart_agv) StdoutLine: {'line': b'Installing test script to /home/jetson_orin/agv_wifi_update/smart_agv/install/smart_agv/lib/smart_agv\n'}
+[8.767293] (smart_agv) StdoutLine: {'line': b'Installing vesc_control script to /home/jetson_orin/agv_wifi_update/smart_agv/install/smart_agv/lib/smart_agv\n'}
+[8.767505] (smart_agv) StdoutLine: {'line': b'Installing vesc_diff_drive script to /home/jetson_orin/agv_wifi_update/smart_agv/install/smart_agv/lib/smart_agv\n'}
+[8.767683] (smart_agv) StdoutLine: {'line': b'Installing web_control script to /home/jetson_orin/agv_wifi_update/smart_agv/install/smart_agv/lib/smart_agv\n'}
+[8.767894] (smart_agv) StdoutLine: {'line': b'\n'}
+[8.768061] (smart_agv) StdoutLine: {'line': b'Installed /home/jetson_orin/agv_wifi_update/smart_agv/build/smart_agv\n'}
+[8.768225] (smart_agv) StdoutLine: {'line': b'running symlink_data\n'}
+[8.860620] (-) TimerEvent: {}
+[8.926188] (sllidar_ros2) StderrLine: {'line': b'\x1b[01m\x1b[K/home/jetson_orin/agv_wifi_update/smart_agv/src/sllidar_ros2/sdk/src/rplidar_driver.cpp:\x1b[m\x1b[K In member function \xe2\x80\x98\x1b[01m\x1b[Ku_result rp::standalone::rplidar::RPlidarDriver::connect(const char*, _u32, _u32)\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[8.926763] (sllidar_ros2) StderrLine: {'line': b'\x1b[01m\x1b[K/home/jetson_orin/agv_wifi_update/smart_agv/src/sllidar_ros2/sdk/src/rplidar_driver.cpp:67:77:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kunused parameter \xe2\x80\x98\x1b[01m\x1b[Kflag\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter\x07-Wunused-parameter\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[8.927003] (sllidar_ros2) StderrLine: {'line': b'   67 |     u_result RPlidarDriver::connect(const char *path, _u32 portOrBaud, \x1b[01;35m\x1b[K_u32 flag\x1b[m\x1b[K)\n'}
+[8.927186] (sllidar_ros2) StderrLine: {'line': b'      |                                                                        \x1b[01;35m\x1b[K~~~~~^~~~\x1b[m\x1b[K\n'}
+[8.927509] (sllidar_ros2) StderrLine: {'line': b'\x1b[01m\x1b[K/home/jetson_orin/agv_wifi_update/smart_agv/src/sllidar_ros2/sdk/src/rplidar_driver.cpp:\x1b[m\x1b[K In member function \xe2\x80\x98\x1b[01m\x1b[Ku_result rp::standalone::rplidar::RPlidarDriver::reset(_u32)\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[8.927729] (sllidar_ros2) StderrLine: {'line': b'\x1b[01m\x1b[K/home/jetson_orin/agv_wifi_update/smart_agv/src/sllidar_ros2/sdk/src/rplidar_driver.cpp:101:40:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kunused parameter \xe2\x80\x98\x1b[01m\x1b[Ktimeout\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter\x07-Wunused-parameter\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[8.927906] (sllidar_ros2) StderrLine: {'line': b'  101 |     u_result RPlidarDriver::reset(\x1b[01;35m\x1b[K_u32 timeout\x1b[m\x1b[K)\n'}
+[8.928066] (sllidar_ros2) StderrLine: {'line': b'      |                                   \x1b[01;35m\x1b[K~~~~~^~~~~~~\x1b[m\x1b[K\n'}
+[8.939111] (sllidar_ros2) StderrLine: {'line': b'\x1b[01m\x1b[K/home/jetson_orin/agv_wifi_update/smart_agv/src/sllidar_ros2/sdk/src/rplidar_driver.cpp:\x1b[m\x1b[K In member function \xe2\x80\x98\x1b[01m\x1b[Ku_result rp::standalone::rplidar::RPlidarDriver::getScanDataWithInterval(rplidar_response_measurement_node_t*, size_t&)\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[8.939662] (sllidar_ros2) StderrLine: {'line': b'\x1b[01m\x1b[K/home/jetson_orin/agv_wifi_update/smart_agv/src/sllidar_ros2/sdk/src/rplidar_driver.cpp:180:91:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kunused parameter \xe2\x80\x98\x1b[01m\x1b[Knodebuffer\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter\x07-Wunused-parameter\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[8.939890] (sllidar_ros2) StderrLine: {'line': b'  180 |     u_result RPlidarDriver::getScanDataWithInterval(\x1b[01;35m\x1b[Krplidar_response_measurement_node_t * nodebuffer\x1b[m\x1b[K, size_t & count)\n'}
+[8.940070] (sllidar_ros2) StderrLine: {'line': b'      |                                                     \x1b[01;35m\x1b[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~\x1b[m\x1b[K\n'}
+[8.940234] (sllidar_ros2) StderrLine: {'line': b'\x1b[01m\x1b[K/home/jetson_orin/agv_wifi_update/smart_agv/src/sllidar_ros2/sdk/src/rplidar_driver.cpp:180:112:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kunused parameter \xe2\x80\x98\x1b[01m\x1b[Kcount\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter\x07-Wunused-parameter\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[8.940498] (sllidar_ros2) StderrLine: {'line': b'  180 |     u_result RPlidarDriver::getScanDataWithInterval(rplidar_response_measurement_node_t * nodebuffer, \x1b[01;35m\x1b[Ksize_t & count\x1b[m\x1b[K)\n'}
+[8.940664] (sllidar_ros2) StderrLine: {'line': b'      |                                                                                                       \x1b[01;35m\x1b[K~~~~~~~~~^~~~~\x1b[m\x1b[K\n'}
+[8.960861] (-) TimerEvent: {}
+[9.021944] (sllidar_ros2) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/home/jetson_orin/agv_wifi_update/smart_agv/src/sllidar_ros2/sdk/src/sl_async_transceiver.cpp:44\x1b[m\x1b[K:\n'}
+[9.022493] (sllidar_ros2) StderrLine: {'line': b'\x1b[01m\x1b[K/home/jetson_orin/agv_wifi_update/smart_agv/src/sllidar_ros2/sdk/src/sl_async_transceiver.h:\x1b[m\x1b[K In member function \xe2\x80\x98\x1b[01m\x1b[Kvirtual void sl::internal::IAsyncProtocolCodec::onChannelError(u_result)\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[9.022701] (sllidar_ros2) StderrLine: {'line': b'\x1b[01m\x1b[K/home/jetson_orin/agv_wifi_update/smart_agv/src/sllidar_ros2/sdk/src/sl_async_transceiver.h:90:48:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kunused parameter \xe2\x80\x98\x1b[01m\x1b[KerrCode\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter\x07-Wunused-parameter\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[9.022886] (sllidar_ros2) StderrLine: {'line': b'   90 |         virtual void   onChannelError(\x1b[01;35m\x1b[Ku_result errCode\x1b[m\x1b[K) {}\n'}
+[9.023053] (sllidar_ros2) StderrLine: {'line': b'      |                                       \x1b[01;35m\x1b[K~~~~~~~~~^~~~~~~\x1b[m\x1b[K\n'}
+[9.029018] (smart_agv) JobEnded: {'identifier': 'smart_agv', 'rc': 'SIGINT'}
+[9.061044] (-) TimerEvent: {}
+[9.161827] (-) TimerEvent: {}
+[9.264338] (-) TimerEvent: {}
+[9.272613] (sllidar_ros2) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/home/jetson_orin/agv_wifi_update/smart_agv/src/sllidar_ros2/./sdk/include/rplidar_protocol.h:36\x1b[m\x1b[K,\n'}
+[9.273230] (sllidar_ros2) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/jetson_orin/agv_wifi_update/smart_agv/src/sllidar_ros2/./sdk/include/rplidar.h:39\x1b[m\x1b[K,\n'}
+[9.273439] (sllidar_ros2) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/jetson_orin/agv_wifi_update/smart_agv/src/sllidar_ros2/sdk/src/sdkcommon.h:49\x1b[m\x1b[K,\n'}
+[9.273650] (sllidar_ros2) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/jetson_orin/agv_wifi_update/smart_agv/src/sllidar_ros2/sdk/src/sl_lidar_driver.cpp:33\x1b[m\x1b[K:\n'}
+[9.273812] (sllidar_ros2) StderrLine: {'line': b'\x1b[01m\x1b[K/home/jetson_orin/agv_wifi_update/smart_agv/src/sllidar_ros2/./sdk/include/sl_lidar_protocol.h:66:16:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[KISO C++ forbids zero-size array \xe2\x80\x98\x1b[01m\x1b[Kdata\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wpedantic\x07-Wpedantic\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[9.273981] (sllidar_ros2) StderrLine: {'line': b'   66 |     sl_u8 data[\x1b[01;35m\x1b[K0\x1b[m\x1b[K];\n'}
+[9.274132] (sllidar_ros2) StderrLine: {'line': b'      |                \x1b[01;35m\x1b[K^\x1b[m\x1b[K\n'}
+[9.275293] (sllidar_ros2) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/home/jetson_orin/agv_wifi_update/smart_agv/src/sllidar_ros2/./sdk/include/rplidar_cmd.h:36\x1b[m\x1b[K,\n'}
+[9.275656] (sllidar_ros2) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/jetson_orin/agv_wifi_update/smart_agv/src/sllidar_ros2/./sdk/include/rplidar.h:40\x1b[m\x1b[K,\n'}
+[9.275837] (sllidar_ros2) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/jetson_orin/agv_wifi_update/smart_agv/src/sllidar_ros2/sdk/src/sdkcommon.h:49\x1b[m\x1b[K,\n'}
+[9.275997] (sllidar_ros2) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/jetson_orin/agv_wifi_update/smart_agv/src/sllidar_ros2/sdk/src/sl_lidar_driver.cpp:33\x1b[m\x1b[K:\n'}
+[9.276188] (sllidar_ros2) StderrLine: {'line': b'\x1b[01m\x1b[K/home/jetson_orin/agv_wifi_update/smart_agv/src/sllidar_ros2/./sdk/include/sl_lidar_cmd.h:324:20:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[KISO C++ forbids zero-size array \xe2\x80\x98\x1b[01m\x1b[Kpayload\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wpedantic\x07-Wpedantic\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[9.276354] (sllidar_ros2) StderrLine: {'line': b'  324 |     sl_u8  payload[\x1b[01;35m\x1b[K0\x1b[m\x1b[K];\n'}
+[9.276506] (sllidar_ros2) StderrLine: {'line': b'      |                    \x1b[01;35m\x1b[K^\x1b[m\x1b[K\n'}
+[9.364558] (-) TimerEvent: {}
+[9.388742] (sllidar_ros2) StdoutLine: {'line': b'[ 80%] \x1b[32mBuilding CXX object CMakeFiles/sllidar_node.dir/sdk/src/sl_serial_channel.cpp.o\x1b[0m\n'}
+[9.400437] (sllidar_ros2) StdoutLine: {'line': b'[ 85%] \x1b[32mBuilding CXX object CMakeFiles/sllidar_node.dir/sdk/src/sl_tcp_channel.cpp.o\x1b[0m\n'}
+[9.419251] (sllidar_ros2) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/home/jetson_orin/agv_wifi_update/smart_agv/src/sllidar_ros2/./sdk/include/rplidar_protocol.h:36\x1b[m\x1b[K,\n'}
+[9.419863] (sllidar_ros2) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/jetson_orin/agv_wifi_update/smart_agv/src/sllidar_ros2/./sdk/include/rplidar.h:39\x1b[m\x1b[K,\n'}
+[9.420077] (sllidar_ros2) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/jetson_orin/agv_wifi_update/smart_agv/src/sllidar_ros2/sdk/src/sdkcommon.h:49\x1b[m\x1b[K,\n'}
+[9.420253] (sllidar_ros2) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/jetson_orin/agv_wifi_update/smart_agv/src/sllidar_ros2/sdk/src/sl_lidarprotocol_codec.cpp:35\x1b[m\x1b[K:\n'}
+[9.421499] (sllidar_ros2) StderrLine: {'line': b'\x1b[01m\x1b[K/home/jetson_orin/agv_wifi_update/smart_agv/src/sllidar_ros2/./sdk/include/sl_lidar_protocol.h:66:16:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[KISO C++ forbids zero-size array \xe2\x80\x98\x1b[01m\x1b[Kdata\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wpedantic\x07-Wpedantic\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[9.421797] (sllidar_ros2) StderrLine: {'line': b'   66 |     sl_u8 data[\x1b[01;35m\x1b[K0\x1b[m\x1b[K];\n'}
+[9.421976] (sllidar_ros2) StderrLine: {'line': b'      |                \x1b[01;35m\x1b[K^\x1b[m\x1b[K\n'}
+[9.422363] (sllidar_ros2) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/home/jetson_orin/agv_wifi_update/smart_agv/src/sllidar_ros2/./sdk/include/rplidar_cmd.h:36\x1b[m\x1b[K,\n'}
+[9.422561] (sllidar_ros2) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/jetson_orin/agv_wifi_update/smart_agv/src/sllidar_ros2/./sdk/include/rplidar.h:40\x1b[m\x1b[K,\n'}
+[9.422724] (sllidar_ros2) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/jetson_orin/agv_wifi_update/smart_agv/src/sllidar_ros2/sdk/src/sdkcommon.h:49\x1b[m\x1b[K,\n'}
+[9.422877] (sllidar_ros2) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/jetson_orin/agv_wifi_update/smart_agv/src/sllidar_ros2/sdk/src/sl_lidarprotocol_codec.cpp:35\x1b[m\x1b[K:\n'}
+[9.423028] (sllidar_ros2) StderrLine: {'line': b'\x1b[01m\x1b[K/home/jetson_orin/agv_wifi_update/smart_agv/src/sllidar_ros2/./sdk/include/sl_lidar_cmd.h:324:20:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[KISO C++ forbids zero-size array \xe2\x80\x98\x1b[01m\x1b[Kpayload\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wpedantic\x07-Wpedantic\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[9.423186] (sllidar_ros2) StderrLine: {'line': b'  324 |     sl_u8  payload[\x1b[01;35m\x1b[K0\x1b[m\x1b[K];\n'}
+[9.423331] (sllidar_ros2) StderrLine: {'line': b'      |                    \x1b[01;35m\x1b[K^\x1b[m\x1b[K\n'}
+[9.464791] (-) TimerEvent: {}
+[9.565603] (-) TimerEvent: {}
+[9.666452] (-) TimerEvent: {}
+[9.767248] (-) TimerEvent: {}
+[9.786528] (sllidar_ros2) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/home/jetson_orin/agv_wifi_update/smart_agv/src/sllidar_ros2/sdk/src/sl_lidar_driver.cpp:50\x1b[m\x1b[K:\n'}
+[9.787250] (sllidar_ros2) StderrLine: {'line': b'\x1b[01m\x1b[K/home/jetson_orin/agv_wifi_update/smart_agv/src/sllidar_ros2/sdk/src/dataunpacker/dataunpacker.h:\x1b[m\x1b[K In member function \xe2\x80\x98\x1b[01m\x1b[Kvirtual void sl::internal::LIDARSampleDataListener::onCustomSampleDataDecoded(_u8, _u32, const void*, size_t)\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[9.787675] (sllidar_ros2) StderrLine: {'line': b'\x1b[01m\x1b[K/home/jetson_orin/agv_wifi_update/smart_agv/src/sllidar_ros2/sdk/src/dataunpacker/dataunpacker.h:54:52:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kunused parameter \xe2\x80\x98\x1b[01m\x1b[KansType\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter\x07-Wunused-parameter\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[9.787911] (sllidar_ros2) StderrLine: {'line': b'   54 |         virtual void onCustomSampleDataDecoded(\x1b[01;35m\x1b[K_u8 ansType\x1b[m\x1b[K, _u32 customCode, const void* data, size_t size) {}\n'}
+[9.788132] (sllidar_ros2) StderrLine: {'line': b'      |                                                \x1b[01;35m\x1b[K~~~~^~~~~~~\x1b[m\x1b[K\n'}
+[9.788301] (sllidar_ros2) StderrLine: {'line': b'\x1b[01m\x1b[K/home/jetson_orin/agv_wifi_update/smart_agv/src/sllidar_ros2/sdk/src/dataunpacker/dataunpacker.h:54:66:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kunused parameter \xe2\x80\x98\x1b[01m\x1b[KcustomCode\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter\x07-Wunused-parameter\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[9.788470] (sllidar_ros2) StderrLine: {'line': b'   54 |         virtual void onCustomSampleDataDecoded(_u8 ansType, \x1b[01;35m\x1b[K_u32 customCode\x1b[m\x1b[K, const void* data, size_t size) {}\n'}
+[9.788625] (sllidar_ros2) StderrLine: {'line': b'      |                                                             \x1b[01;35m\x1b[K~~~~~^~~~~~~~~~\x1b[m\x1b[K\n'}
+[9.788809] (sllidar_ros2) StderrLine: {'line': b'\x1b[01m\x1b[K/home/jetson_orin/agv_wifi_update/smart_agv/src/sllidar_ros2/sdk/src/dataunpacker/dataunpacker.h:54:90:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kunused parameter \xe2\x80\x98\x1b[01m\x1b[Kdata\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter\x07-Wunused-parameter\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[9.788978] (sllidar_ros2) StderrLine: {'line': b'   54 |         virtual void onCustomSampleDataDecoded(_u8 ansType, _u32 customCode, \x1b[01;35m\x1b[Kconst void* data\x1b[m\x1b[K, size_t size) {}\n'}
+[9.789125] (sllidar_ros2) StderrLine: {'line': b'      |                                                                              \x1b[01;35m\x1b[K~~~~~~~~~~~~^~~~\x1b[m\x1b[K\n'}
+[9.789276] (sllidar_ros2) StderrLine: {'line': b'\x1b[01m\x1b[K/home/jetson_orin/agv_wifi_update/smart_agv/src/sllidar_ros2/sdk/src/dataunpacker/dataunpacker.h:54:103:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kunused parameter \xe2\x80\x98\x1b[01m\x1b[Ksize\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter\x07-Wunused-parameter\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[9.789431] (sllidar_ros2) StderrLine: {'line': b'   54 |         virtual void onCustomSampleDataDecoded(_u8 ansType, _u32 customCode, const void* data, \x1b[01;35m\x1b[Ksize_t size\x1b[m\x1b[K) {}\n'}
+[9.789577] (sllidar_ros2) StderrLine: {'line': b'      |                                                                                                \x1b[01;35m\x1b[K~~~~~~~^~~~\x1b[m\x1b[K\n'}
+[9.789721] (sllidar_ros2) StderrLine: {'line': b'\x1b[01m\x1b[K/home/jetson_orin/agv_wifi_update/smart_agv/src/sllidar_ros2/sdk/src/dataunpacker/dataunpacker.h:\x1b[m\x1b[K In member function \xe2\x80\x98\x1b[01m\x1b[Kvirtual void sl::internal::LIDARSampleDataListener::onDecodingError(int, _u8, const void*, size_t)\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[9.789931] (sllidar_ros2) StderrLine: {'line': b'\x1b[01m\x1b[K/home/jetson_orin/agv_wifi_update/smart_agv/src/sllidar_ros2/sdk/src/dataunpacker/dataunpacker.h:56:42:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kunused parameter \xe2\x80\x98\x1b[01m\x1b[KerrMsg\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter\x07-Wunused-parameter\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[9.790107] (sllidar_ros2) StderrLine: {'line': b'   56 |         virtual void onDecodingError(\x1b[01;35m\x1b[Kint errMsg\x1b[m\x1b[K, _u8 ansType, const void* payload, size_t size) {}\n'}
+[9.790255] (sllidar_ros2) StderrLine: {'line': b'      |                                      \x1b[01;35m\x1b[K~~~~^~~~~~\x1b[m\x1b[K\n'}
+[9.790399] (sllidar_ros2) StderrLine: {'line': b'\x1b[01m\x1b[K/home/jetson_orin/agv_wifi_update/smart_agv/src/sllidar_ros2/sdk/src/dataunpacker/dataunpacker.h:56:54:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kunused parameter \xe2\x80\x98\x1b[01m\x1b[KansType\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter\x07-Wunused-parameter\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[9.790556] (sllidar_ros2) StderrLine: {'line': b'   56 |         virtual void onDecodingError(int errMsg, \x1b[01;35m\x1b[K_u8 ansType\x1b[m\x1b[K, const void* payload, size_t size) {}\n'}
+[9.790699] (sllidar_ros2) StderrLine: {'line': b'      |                                                  \x1b[01;35m\x1b[K~~~~^~~~~~~\x1b[m\x1b[K\n'}
+[9.790841] (sllidar_ros2) StderrLine: {'line': b'\x1b[01m\x1b[K/home/jetson_orin/agv_wifi_update/smart_agv/src/sllidar_ros2/sdk/src/dataunpacker/dataunpacker.h:56:75:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kunused parameter \xe2\x80\x98\x1b[01m\x1b[Kpayload\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter\x07-Wunused-parameter\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[9.790990] (sllidar_ros2) StderrLine: {'line': b'   56 |         virtual void onDecodingError(int errMsg, _u8 ansType, \x1b[01;35m\x1b[Kconst void* payload\x1b[m\x1b[K, size_t size) {}\n'}
+[9.791134] (sllidar_ros2) StderrLine: {'line': b'      |                                                               \x1b[01;35m\x1b[K~~~~~~~~~~~~^~~~~~~\x1b[m\x1b[K\n'}
+[9.791275] (sllidar_ros2) StderrLine: {'line': b'\x1b[01m\x1b[K/home/jetson_orin/agv_wifi_update/smart_agv/src/sllidar_ros2/sdk/src/dataunpacker/dataunpacker.h:56:91:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kunused parameter \xe2\x80\x98\x1b[01m\x1b[Ksize\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter\x07-Wunused-parameter\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[9.791423] (sllidar_ros2) StderrLine: {'line': b'   56 |         virtual void onDecodingError(int errMsg, _u8 ansType, const void* payload, \x1b[01;35m\x1b[Ksize_t size\x1b[m\x1b[K) {}\n'}
+[9.791594] (sllidar_ros2) StderrLine: {'line': b'      |                                                                                    \x1b[01;35m\x1b[K~~~~~~~^~~~\x1b[m\x1b[K\n'}
+[9.827998] (sllidar_ros2) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/home/jetson_orin/agv_wifi_update/smart_agv/src/sllidar_ros2/sdk/src/sl_lidar_driver.cpp:51\x1b[m\x1b[K:\n'}
+[9.828558] (sllidar_ros2) StderrLine: {'line': b'\x1b[01m\x1b[K/home/jetson_orin/agv_wifi_update/smart_agv/src/sllidar_ros2/sdk/src/sl_async_transceiver.h:\x1b[m\x1b[K In member function \xe2\x80\x98\x1b[01m\x1b[Kvirtual void sl::internal::IAsyncProtocolCodec::onChannelError(u_result)\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[9.828797] (sllidar_ros2) StderrLine: {'line': b'\x1b[01m\x1b[K/home/jetson_orin/agv_wifi_update/smart_agv/src/sllidar_ros2/sdk/src/sl_async_transceiver.h:90:48:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kunused parameter \xe2\x80\x98\x1b[01m\x1b[KerrCode\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter\x07-Wunused-parameter\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[9.829043] (sllidar_ros2) StderrLine: {'line': b'   90 |         virtual void   onChannelError(\x1b[01;35m\x1b[Ku_result errCode\x1b[m\x1b[K) {}\n'}
+[9.829203] (sllidar_ros2) StderrLine: {'line': b'      |                                       \x1b[01;35m\x1b[K~~~~~~~~~^~~~~~~\x1b[m\x1b[K\n'}
+[9.867428] (-) TimerEvent: {}
+[9.968228] (-) TimerEvent: {}
+[10.002617] (sllidar_ros2) StderrLine: {'line': b'\x1b[01m\x1b[K/home/jetson_orin/agv_wifi_update/smart_agv/src/sllidar_ros2/sdk/src/sl_lidar_driver.cpp:\x1b[m\x1b[K In member function \xe2\x80\x98\x1b[01m\x1b[Kvirtual sl_result sl::SlamtecLidarDriver::reset(sl_u32)\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[10.003184] (sllidar_ros2) StderrLine: {'line': b'\x1b[01m\x1b[K/home/jetson_orin/agv_wifi_update/smart_agv/src/sllidar_ros2/sdk/src/sl_lidar_driver.cpp:511:32:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kunused parameter \xe2\x80\x98\x1b[01m\x1b[KtimeoutInMs\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter\x07-Wunused-parameter\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[10.003404] (sllidar_ros2) StderrLine: {'line': b'  511 |         sl_result reset(\x1b[01;35m\x1b[Ksl_u32 timeoutInMs = DEFAULT_TIMEOUT\x1b[m\x1b[K)\n'}
+[10.003581] (sllidar_ros2) StderrLine: {'line': b'      |                         \x1b[01;35m\x1b[K~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[10.029793] (sllidar_ros2) StderrLine: {'line': b'\x1b[01m\x1b[K/home/jetson_orin/agv_wifi_update/smart_agv/src/sllidar_ros2/sdk/src/sl_lidar_driver.cpp:\x1b[m\x1b[K In member function \xe2\x80\x98\x1b[01m\x1b[Kvirtual sl_result sl::SlamtecLidarDriver::startScan(bool, bool, sl_u32, sl::LidarScanMode*)\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[10.030410] (sllidar_ros2) StderrLine: {'line': b'\x1b[01m\x1b[K/home/jetson_orin/agv_wifi_update/smart_agv/src/sllidar_ros2/sdk/src/sl_lidar_driver.cpp:586:69:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kunused parameter \xe2\x80\x98\x1b[01m\x1b[Koptions\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter\x07-Wunused-parameter\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[10.030627] (sllidar_ros2) StderrLine: {'line': b'  586 |         sl_result startScan(bool force, bool useTypicalScan, \x1b[01;35m\x1b[Ksl_u32 options = 0\x1b[m\x1b[K, LidarScanMode* outUsedScanMode = nullptr)\n'}
+[10.030826] (sllidar_ros2) StderrLine: {'line': b'      |                                                              \x1b[01;35m\x1b[K~~~~~~~^~~~~~~~~~~\x1b[m\x1b[K\n'}
+[10.034576] (sllidar_ros2) StderrLine: {'line': b'\x1b[01m\x1b[K/home/jetson_orin/agv_wifi_update/smart_agv/src/sllidar_ros2/sdk/src/sl_lidar_driver.cpp:\x1b[m\x1b[K In member function \xe2\x80\x98\x1b[01m\x1b[Kvirtual sl_result sl::SlamtecLidarDriver::stop(sl_u32)\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[10.035064] (sllidar_ros2) StderrLine: {'line': b'\x1b[01m\x1b[K/home/jetson_orin/agv_wifi_update/smart_agv/src/sllidar_ros2/sdk/src/sl_lidar_driver.cpp:763:31:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kunused parameter \xe2\x80\x98\x1b[01m\x1b[Ktimeout\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter\x07-Wunused-parameter\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[10.035273] (sllidar_ros2) StderrLine: {'line': b'  763 |         sl_result stop(\x1b[01;35m\x1b[Ksl_u32 timeout = DEFAULT_TIMEOUT\x1b[m\x1b[K)\n'}
+[10.035441] (sllidar_ros2) StderrLine: {'line': b'      |                        \x1b[01;35m\x1b[K~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[10.039706] (sllidar_ros2) StderrLine: {'line': b'\x1b[01m\x1b[K/home/jetson_orin/agv_wifi_update/smart_agv/src/sllidar_ros2/sdk/src/sl_lidar_driver.cpp:\x1b[m\x1b[K In member function \xe2\x80\x98\x1b[01m\x1b[Kvirtual sl_result sl::SlamtecLidarDriver::getFrequency(const sl::LidarScanMode&, const sl_lidar_response_measurement_node_hq_t*, size_t, float&)\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[10.040280] (sllidar_ros2) StderrLine: {'line': b'\x1b[01m\x1b[K/home/jetson_orin/agv_wifi_update/smart_agv/src/sllidar_ros2/sdk/src/sl_lidar_driver.cpp:880:110:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kunused parameter \xe2\x80\x98\x1b[01m\x1b[Knodes\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter\x07-Wunused-parameter\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[10.040558] (sllidar_ros2) StderrLine: {'line': b'  880 |         sl_result getFrequency(const LidarScanMode& scanMode, \x1b[01;35m\x1b[Kconst sl_lidar_response_measurement_node_hq_t* nodes\x1b[m\x1b[K, size_t count, float& frequency)\n'}
+[10.040806] (sllidar_ros2) StderrLine: {'line': b'      |                                                               \x1b[01;35m\x1b[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~\x1b[m\x1b[K\n'}
+[10.045558] (sllidar_ros2) StderrLine: {'line': b'\x1b[01m\x1b[K/home/jetson_orin/agv_wifi_update/smart_agv/src/sllidar_ros2/sdk/src/sl_lidar_driver.cpp:\x1b[m\x1b[K In member function \xe2\x80\x98\x1b[01m\x1b[Kvirtual sl_result sl::SlamtecLidarDriver::getMotorInfo(sl::LidarMotorInfo&, sl_u32)\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[10.046049] (sllidar_ros2) StderrLine: {'line': b'\x1b[01m\x1b[K/home/jetson_orin/agv_wifi_update/smart_agv/src/sllidar_ros2/sdk/src/sl_lidar_driver.cpp:1023:66:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kunused parameter \xe2\x80\x98\x1b[01m\x1b[KtimeoutInMs\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter\x07-Wunused-parameter\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[10.046269] (sllidar_ros2) StderrLine: {'line': b' 1023 |         sl_result getMotorInfo(LidarMotorInfo &motorInfo, \x1b[01;35m\x1b[Ksl_u32 timeoutInMs\x1b[m\x1b[K)\n'}
+[10.046446] (sllidar_ros2) StderrLine: {'line': b'      |                                                           \x1b[01;35m\x1b[K~~~~~~~^~~~~~~~~~~\x1b[m\x1b[K\n'}
+[10.048652] (sllidar_ros2) StderrLine: {'line': b'\x1b[01m\x1b[K/home/jetson_orin/agv_wifi_update/smart_agv/src/sllidar_ros2/sdk/src/sl_lidar_driver.cpp:\x1b[m\x1b[K In member function \xe2\x80\x98\x1b[01m\x1b[Ku_result sl::SlamtecLidarDriver::getScanModeCount(sl_u16&, sl_u32)\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[10.049182] (sllidar_ros2) StderrLine: {'line': b'\x1b[01m\x1b[K/home/jetson_orin/agv_wifi_update/smart_agv/src/sllidar_ros2/sdk/src/sl_lidar_driver.cpp:1199:61:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kunused parameter \xe2\x80\x98\x1b[01m\x1b[KtimeoutInMs\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter\x07-Wunused-parameter\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[10.049376] (sllidar_ros2) StderrLine: {'line': b' 1199 |         u_result getScanModeCount(sl_u16& modeCount, \x1b[01;35m\x1b[Ksl_u32 timeoutInMs = DEFAULT_TIMEOUT\x1b[m\x1b[K)\n'}
+[10.049535] (sllidar_ros2) StderrLine: {'line': b'      |                                                      \x1b[01;35m\x1b[K~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[10.068397] (-) TimerEvent: {}
+[10.169648] (-) TimerEvent: {}
+[10.190433] (sllidar_ros2) StderrLine: {'line': b'/home/jetson_orin/agv_wifi_update/smart_agv/src/sllidar_ros2/sdk/src/sl_lidar_driver.cpp: In instantiation of \xe2\x80\x98\x1b[01m\x1b[Kvoid sl::RawSampleNodeHolder<T>::pushNode(_u64, const T*) [with T = sl_lidar_response_measurement_node_hq_t; _u64 = long unsigned int]\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[10.191038] (sllidar_ros2) StderrLine: {'line': b'\x1b[01m\x1b[K/home/jetson_orin/agv_wifi_update/smart_agv/src/sllidar_ros2/sdk/src/sl_lidar_driver.cpp:1648:42:\x1b[m\x1b[K   required from here\n'}
+[10.191246] (sllidar_ros2) StderrLine: {'line': b'\x1b[01m\x1b[K/home/jetson_orin/agv_wifi_update/smart_agv/src/sllidar_ros2/sdk/src/sl_lidar_driver.cpp:202:28:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kunused parameter \xe2\x80\x98\x1b[01m\x1b[Ktimestamp_uS\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter\x07-Wunused-parameter\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[10.191457] (sllidar_ros2) StderrLine: {'line': b'  202 |         void pushNode(\x1b[01;35m\x1b[K_u64 timestamp_uS\x1b[m\x1b[K, const T* node)\n'}
+[10.191619] (sllidar_ros2) StderrLine: {'line': b'      |                       \x1b[01;35m\x1b[K~~~~~^~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[10.267690] (sllidar_ros2) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/home/jetson_orin/agv_wifi_update/smart_agv/src/sllidar_ros2/./sdk/include/sl_lidar_cmd.h:41\x1b[m\x1b[K,\n'}
+[10.268824] (sllidar_ros2) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/jetson_orin/agv_wifi_update/smart_agv/src/sllidar_ros2/./sdk/include/sl_lidar_driver.h:54\x1b[m\x1b[K,\n'}
+[10.269087] (sllidar_ros2) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/jetson_orin/agv_wifi_update/smart_agv/src/sllidar_ros2/sdk/src/sl_serial_channel.cpp:33\x1b[m\x1b[K:\n'}
+[10.269262] (sllidar_ros2) StderrLine: {'line': b'\x1b[01m\x1b[K/home/jetson_orin/agv_wifi_update/smart_agv/src/sllidar_ros2/./sdk/include/sl_lidar_protocol.h:66:16:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[KISO C++ forbids zero-size array \xe2\x80\x98\x1b[01m\x1b[Kdata\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wpedantic\x07-Wpedantic\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[10.269459] (sllidar_ros2) StderrLine: {'line': b'   66 |     sl_u8 data[\x1b[01;35m\x1b[K0\x1b[m\x1b[K];\n'}
+[10.269608] (-) TimerEvent: {}
+[10.270895] (sllidar_ros2) StderrLine: {'line': b'      |                \x1b[01;35m\x1b[K^\x1b[m\x1b[K\n'}
+[10.271222] (sllidar_ros2) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/home/jetson_orin/agv_wifi_update/smart_agv/src/sllidar_ros2/./sdk/include/sl_lidar_driver.h:54\x1b[m\x1b[K,\n'}
+[10.271398] (sllidar_ros2) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/jetson_orin/agv_wifi_update/smart_agv/src/sllidar_ros2/sdk/src/sl_serial_channel.cpp:33\x1b[m\x1b[K:\n'}
+[10.271551] (sllidar_ros2) StderrLine: {'line': b'\x1b[01m\x1b[K/home/jetson_orin/agv_wifi_update/smart_agv/src/sllidar_ros2/./sdk/include/sl_lidar_cmd.h:324:20:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[KISO C++ forbids zero-size array \xe2\x80\x98\x1b[01m\x1b[Kpayload\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wpedantic\x07-Wpedantic\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[10.271708] (sllidar_ros2) StderrLine: {'line': b'  324 |     sl_u8  payload[\x1b[01;35m\x1b[K0\x1b[m\x1b[K];\n'}
+[10.271859] (sllidar_ros2) StderrLine: {'line': b'      |                    \x1b[01;35m\x1b[K^\x1b[m\x1b[K\n'}
+[10.350725] (sllidar_ros2) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/home/jetson_orin/agv_wifi_update/smart_agv/src/sllidar_ros2/sdk/src/sl_lidarprotocol_codec.cpp:49\x1b[m\x1b[K:\n'}
+[10.351286] (sllidar_ros2) StderrLine: {'line': b'\x1b[01m\x1b[K/home/jetson_orin/agv_wifi_update/smart_agv/src/sllidar_ros2/sdk/src/sl_async_transceiver.h:\x1b[m\x1b[K In member function \xe2\x80\x98\x1b[01m\x1b[Kvirtual void sl::internal::IAsyncProtocolCodec::onChannelError(u_result)\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[10.351572] (sllidar_ros2) StderrLine: {'line': b'\x1b[01m\x1b[K/home/jetson_orin/agv_wifi_update/smart_agv/src/sllidar_ros2/sdk/src/sl_async_transceiver.h:90:48:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kunused parameter \xe2\x80\x98\x1b[01m\x1b[KerrCode\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter\x07-Wunused-parameter\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[10.351754] (sllidar_ros2) StderrLine: {'line': b'   90 |         virtual void   onChannelError(\x1b[01;35m\x1b[Ku_result errCode\x1b[m\x1b[K) {}\n'}
+[10.351912] (sllidar_ros2) StderrLine: {'line': b'      |                                       \x1b[01;35m\x1b[K~~~~~~~~~^~~~~~~\x1b[m\x1b[K\n'}
+[10.369866] (-) TimerEvent: {}
+[10.450577] (sllidar_ros2) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/home/jetson_orin/agv_wifi_update/smart_agv/src/sllidar_ros2/./sdk/include/sl_lidar_cmd.h:41\x1b[m\x1b[K,\n'}
+[10.451141] (sllidar_ros2) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/jetson_orin/agv_wifi_update/smart_agv/src/sllidar_ros2/./sdk/include/sl_lidar_driver.h:54\x1b[m\x1b[K,\n'}
+[10.451847] (sllidar_ros2) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/jetson_orin/agv_wifi_update/smart_agv/src/sllidar_ros2/sdk/src/sl_tcp_channel.cpp:33\x1b[m\x1b[K:\n'}
+[10.452060] (sllidar_ros2) StderrLine: {'line': b'\x1b[01m\x1b[K/home/jetson_orin/agv_wifi_update/smart_agv/src/sllidar_ros2/./sdk/include/sl_lidar_protocol.h:66:16:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[KISO C++ forbids zero-size array \xe2\x80\x98\x1b[01m\x1b[Kdata\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wpedantic\x07-Wpedantic\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[10.452244] (sllidar_ros2) StderrLine: {'line': b'   66 |     sl_u8 data[\x1b[01;35m\x1b[K0\x1b[m\x1b[K];\n'}
+[10.452399] (sllidar_ros2) StderrLine: {'line': b'      |                \x1b[01;35m\x1b[K^\x1b[m\x1b[K\n'}
+[10.452583] (sllidar_ros2) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/home/jetson_orin/agv_wifi_update/smart_agv/src/sllidar_ros2/./sdk/include/sl_lidar_driver.h:54\x1b[m\x1b[K,\n'}
+[10.452801] (sllidar_ros2) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/jetson_orin/agv_wifi_update/smart_agv/src/sllidar_ros2/sdk/src/sl_tcp_channel.cpp:33\x1b[m\x1b[K:\n'}
+[10.452965] (sllidar_ros2) StderrLine: {'line': b'\x1b[01m\x1b[K/home/jetson_orin/agv_wifi_update/smart_agv/src/sllidar_ros2/./sdk/include/sl_lidar_cmd.h:324:20:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[KISO C++ forbids zero-size array \xe2\x80\x98\x1b[01m\x1b[Kpayload\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wpedantic\x07-Wpedantic\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[10.453126] (sllidar_ros2) StderrLine: {'line': b'  324 |     sl_u8  payload[\x1b[01;35m\x1b[K0\x1b[m\x1b[K];\n'}
+[10.453272] (sllidar_ros2) StderrLine: {'line': b'      |                    \x1b[01;35m\x1b[K^\x1b[m\x1b[K\n'}
+[10.464179] (sllidar_ros2) StderrLine: {'line': b'\x1b[01m\x1b[K/home/jetson_orin/agv_wifi_update/smart_agv/src/sllidar_ros2/sdk/src/sl_tcp_channel.cpp:\x1b[m\x1b[K In member function \xe2\x80\x98\x1b[01m\x1b[Kvoid sl::TcpChannel::setStatus(_u32)\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[10.464775] (sllidar_ros2) StderrLine: {'line': b'\x1b[01m\x1b[K/home/jetson_orin/agv_wifi_update/smart_agv/src/sllidar_ros2/sdk/src/sl_tcp_channel.cpp:109:29:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kunused parameter \xe2\x80\x98\x1b[01m\x1b[Kflag\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter\x07-Wunused-parameter\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[10.465055] (sllidar_ros2) StderrLine: {'line': b'  109 |         void setStatus(\x1b[01;35m\x1b[K_u32 flag\x1b[m\x1b[K){}\n'}
+[10.466467] (sllidar_ros2) StderrLine: {'line': b'      |                        \x1b[01;35m\x1b[K~~~~~^~~~\x1b[m\x1b[K\n'}
+[10.470001] (-) TimerEvent: {}
+[10.571153] (-) TimerEvent: {}
+[10.578348] (sllidar_ros2) StdoutLine: {'line': b'[ 90%] \x1b[32mBuilding CXX object CMakeFiles/sllidar_node.dir/sdk/src/sl_udp_channel.cpp.o\x1b[0m\n'}
+[10.671385] (-) TimerEvent: {}
+[10.685450] (sllidar_ros2) StderrLine: {'line': b'\x1b[01m\x1b[K/home/jetson_orin/agv_wifi_update/smart_agv/src/sllidar_ros2/sdk/src/sl_lidar_driver.cpp:\x1b[m\x1b[K At global scope:\n'}
+[10.686000] (sllidar_ros2) StderrLine: {'line': b'\x1b[01m\x1b[K/home/jetson_orin/agv_wifi_update/smart_agv/src/sllidar_ros2/sdk/src/sl_lidar_driver.cpp:83:17:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kvoid sl::convert(const sl_lidar_response_measurement_node_hq_t&, sl_lidar_response_measurement_node_t&)\x1b[m\x1b[K\xe2\x80\x99 defined but not used [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-function\x07-Wunused-function\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[10.686278] (sllidar_ros2) StderrLine: {'line': b'   83 |     static void \x1b[01;35m\x1b[Kconvert\x1b[m\x1b[K(const sl_lidar_response_measurement_node_hq_t& from, sl_lidar_response_measurement_node_t& to)\n'}
+[10.686456] (sllidar_ros2) StderrLine: {'line': b'      |                 \x1b[01;35m\x1b[K^~~~~~~\x1b[m\x1b[K\n'}
+[10.687198] (sllidar_ros2) StderrLine: {'line': b'\x1b[01m\x1b[K/home/jetson_orin/agv_wifi_update/smart_agv/src/sllidar_ros2/sdk/src/sl_lidar_driver.cpp:75:17:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kvoid sl::convert(const sl_lidar_response_measurement_node_t&, sl_lidar_response_measurement_node_hq_t&)\x1b[m\x1b[K\xe2\x80\x99 defined but not used [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-function\x07-Wunused-function\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[10.687433] (sllidar_ros2) StderrLine: {'line': b'   75 |     static void \x1b[01;35m\x1b[Kconvert\x1b[m\x1b[K(const sl_lidar_response_measurement_node_t& from, sl_lidar_response_measurement_node_hq_t& to)\n'}
+[10.687601] (sllidar_ros2) StderrLine: {'line': b'      |                 \x1b[01;35m\x1b[K^~~~~~~\x1b[m\x1b[K\n'}
+[10.687753] (sllidar_ros2) StderrLine: {'line': b'\x1b[01m\x1b[K/home/jetson_orin/agv_wifi_update/smart_agv/src/sllidar_ros2/sdk/src/sl_lidar_driver.cpp:70:17:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kvoid sl::printDeprecationWarn(const char*, const char*)\x1b[m\x1b[K\xe2\x80\x99 defined but not used [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-function\x07-Wunused-function\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[10.687949] (sllidar_ros2) StderrLine: {'line': b'   70 |     static void \x1b[01;35m\x1b[KprintDeprecationWarn\x1b[m\x1b[K(const char* fn, const char* replacement)\n'}
+[10.688099] (sllidar_ros2) StderrLine: {'line': b'      |                 \x1b[01;35m\x1b[K^~~~~~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[10.771569] (-) TimerEvent: {}
+[10.872380] (-) TimerEvent: {}
+[10.973187] (-) TimerEvent: {}
+[11.073974] (-) TimerEvent: {}
+[11.174803] (-) TimerEvent: {}
+[11.235170] (sllidar_ros2) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/home/jetson_orin/agv_wifi_update/smart_agv/src/sllidar_ros2/./sdk/include/sl_lidar_cmd.h:41\x1b[m\x1b[K,\n'}
+[11.235739] (sllidar_ros2) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/jetson_orin/agv_wifi_update/smart_agv/src/sllidar_ros2/./sdk/include/sl_lidar_driver.h:54\x1b[m\x1b[K,\n'}
+[11.235940] (sllidar_ros2) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/jetson_orin/agv_wifi_update/smart_agv/src/sllidar_ros2/sdk/src/sl_udp_channel.cpp:33\x1b[m\x1b[K:\n'}
+[11.254139] (sllidar_ros2) StderrLine: {'line': b'\x1b[01m\x1b[K/home/jetson_orin/agv_wifi_update/smart_agv/src/sllidar_ros2/./sdk/include/sl_lidar_protocol.h:66:16:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[KISO C++ forbids zero-size array \xe2\x80\x98\x1b[01m\x1b[Kdata\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wpedantic\x07-Wpedantic\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[11.254438] (sllidar_ros2) StderrLine: {'line': b'   66 |     sl_u8 data[\x1b[01;35m\x1b[K0\x1b[m\x1b[K];\n'}
+[11.254624] (sllidar_ros2) StderrLine: {'line': b'      |                \x1b[01;35m\x1b[K^\x1b[m\x1b[K\n'}
+[11.254785] (sllidar_ros2) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/home/jetson_orin/agv_wifi_update/smart_agv/src/sllidar_ros2/./sdk/include/sl_lidar_driver.h:54\x1b[m\x1b[K,\n'}
+[11.254942] (sllidar_ros2) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/jetson_orin/agv_wifi_update/smart_agv/src/sllidar_ros2/sdk/src/sl_udp_channel.cpp:33\x1b[m\x1b[K:\n'}
+[11.256450] (sllidar_ros2) StderrLine: {'line': b'\x1b[01m\x1b[K/home/jetson_orin/agv_wifi_update/smart_agv/src/sllidar_ros2/./sdk/include/sl_lidar_cmd.h:324:20:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[KISO C++ forbids zero-size array \xe2\x80\x98\x1b[01m\x1b[Kpayload\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wpedantic\x07-Wpedantic\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[11.256748] (sllidar_ros2) StderrLine: {'line': b'  324 |     sl_u8  payload[\x1b[01;35m\x1b[K0\x1b[m\x1b[K];\n'}
+[11.256923] (sllidar_ros2) StderrLine: {'line': b'      |                    \x1b[01;35m\x1b[K^\x1b[m\x1b[K\n'}
+[11.257068] (sllidar_ros2) StderrLine: {'line': b'\x1b[01m\x1b[K/home/jetson_orin/agv_wifi_update/smart_agv/src/sllidar_ros2/sdk/src/sl_udp_channel.cpp:\x1b[m\x1b[K In member function \xe2\x80\x98\x1b[01m\x1b[Kvoid sl::UdpChannel::setStatus(_u32)\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[11.257215] (sllidar_ros2) StderrLine: {'line': b'\x1b[01m\x1b[K/home/jetson_orin/agv_wifi_update/smart_agv/src/sllidar_ros2/sdk/src/sl_udp_channel.cpp:112:29:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kunused parameter \xe2\x80\x98\x1b[01m\x1b[Kflag\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter\x07-Wunused-parameter\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[11.257408] (sllidar_ros2) StderrLine: {'line': b'  112 |         void setStatus(\x1b[01;35m\x1b[K_u32 flag\x1b[m\x1b[K){}\n'}
+[11.257564] (sllidar_ros2) StderrLine: {'line': b'      |                        \x1b[01;35m\x1b[K~~~~~^~~~\x1b[m\x1b[K\n'}
+[11.275015] (-) TimerEvent: {}
+[11.375808] (-) TimerEvent: {}
+[11.476528] (-) TimerEvent: {}
+[11.577354] (-) TimerEvent: {}
+[11.678088] (-) TimerEvent: {}
+[11.778788] (-) TimerEvent: {}
+[11.879541] (-) TimerEvent: {}
+[11.980248] (-) TimerEvent: {}
+[12.081002] (-) TimerEvent: {}
+[12.181764] (-) TimerEvent: {}
+[12.276390] (sllidar_ros2) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/home/jetson_orin/agv_wifi_update/smart_agv/src/sllidar_ros2/./sdk/include/sl_lidar_cmd.h:41\x1b[m\x1b[K,\n'}
+[12.276983] (sllidar_ros2) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/jetson_orin/agv_wifi_update/smart_agv/src/sllidar_ros2/./sdk/include/sl_lidar_driver.h:54\x1b[m\x1b[K,\n'}
+[12.277307] (sllidar_ros2) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/jetson_orin/agv_wifi_update/smart_agv/src/sllidar_ros2/./sdk/include/sl_lidar.h:36\x1b[m\x1b[K,\n'}
+[12.277715] (sllidar_ros2) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/jetson_orin/agv_wifi_update/smart_agv/src/sllidar_ros2/src/sllidar_node.cpp:38\x1b[m\x1b[K:\n'}
+[12.277987] (sllidar_ros2) StderrLine: {'line': b'\x1b[01m\x1b[K/home/jetson_orin/agv_wifi_update/smart_agv/src/sllidar_ros2/./sdk/include/sl_lidar_protocol.h:66:16:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[KISO C++ forbids zero-size array \xe2\x80\x98\x1b[01m\x1b[Kdata\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wpedantic\x07-Wpedantic\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[12.278330] (sllidar_ros2) StderrLine: {'line': b'   66 |     sl_u8 data[\x1b[01;35m\x1b[K0\x1b[m\x1b[K];\n'}
+[12.278585] (sllidar_ros2) StderrLine: {'line': b'      |                \x1b[01;35m\x1b[K^\x1b[m\x1b[K\n'}
+[12.278769] (sllidar_ros2) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/home/jetson_orin/agv_wifi_update/smart_agv/src/sllidar_ros2/./sdk/include/sl_lidar_driver.h:54\x1b[m\x1b[K,\n'}
+[12.278922] (sllidar_ros2) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/jetson_orin/agv_wifi_update/smart_agv/src/sllidar_ros2/./sdk/include/sl_lidar.h:36\x1b[m\x1b[K,\n'}
+[12.279067] (sllidar_ros2) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/jetson_orin/agv_wifi_update/smart_agv/src/sllidar_ros2/src/sllidar_node.cpp:38\x1b[m\x1b[K:\n'}
+[12.279651] (sllidar_ros2) StderrLine: {'line': b'\x1b[01m\x1b[K/home/jetson_orin/agv_wifi_update/smart_agv/src/sllidar_ros2/./sdk/include/sl_lidar_cmd.h:324:20:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[KISO C++ forbids zero-size array \xe2\x80\x98\x1b[01m\x1b[Kpayload\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wpedantic\x07-Wpedantic\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[12.279907] (sllidar_ros2) StderrLine: {'line': b'  324 |     sl_u8  payload[\x1b[01;35m\x1b[K0\x1b[m\x1b[K];\n'}
+[12.280097] (sllidar_ros2) StderrLine: {'line': b'      |                    \x1b[01;35m\x1b[K^\x1b[m\x1b[K\n'}
+[12.281853] (-) TimerEvent: {}
+[12.382441] (-) TimerEvent: {}
+[12.483245] (-) TimerEvent: {}
+[12.584055] (-) TimerEvent: {}
+[12.684866] (-) TimerEvent: {}
+[12.785597] (-) TimerEvent: {}
+[12.886393] (-) TimerEvent: {}
+[12.987114] (-) TimerEvent: {}
+[13.087872] (-) TimerEvent: {}
+[13.188653] (-) TimerEvent: {}
+[13.289407] (-) TimerEvent: {}
+[13.390155] (-) TimerEvent: {}
+[13.490921] (-) TimerEvent: {}
+[13.591885] (-) TimerEvent: {}
+[13.692630] (-) TimerEvent: {}
+[13.793452] (-) TimerEvent: {}
+[13.894246] (-) TimerEvent: {}
+[13.994991] (-) TimerEvent: {}
+[14.095719] (-) TimerEvent: {}
+[14.196446] (-) TimerEvent: {}
+[14.297335] (-) TimerEvent: {}
+[14.398324] (-) TimerEvent: {}
+[14.499070] (-) TimerEvent: {}
+[14.599794] (-) TimerEvent: {}
+[14.700867] (-) TimerEvent: {}
+[14.801612] (-) TimerEvent: {}
+[14.902570] (-) TimerEvent: {}
+[15.004195] (-) TimerEvent: {}
+[15.105761] (-) TimerEvent: {}
+[15.206497] (-) TimerEvent: {}
+[15.307199] (-) TimerEvent: {}
+[15.407919] (-) TimerEvent: {}
+[15.508645] (-) TimerEvent: {}
+[15.609375] (-) TimerEvent: {}
+[15.710596] (-) TimerEvent: {}
+[15.811336] (-) TimerEvent: {}
+[15.912046] (-) TimerEvent: {}
+[16.012783] (-) TimerEvent: {}
+[16.113490] (-) TimerEvent: {}
+[16.214207] (-) TimerEvent: {}
+[16.314923] (-) TimerEvent: {}
+[16.415659] (-) TimerEvent: {}
+[16.516376] (-) TimerEvent: {}
+[16.617165] (-) TimerEvent: {}
+[16.718043] (-) TimerEvent: {}
+[16.818736] (-) TimerEvent: {}
+[16.921525] (-) TimerEvent: {}
+[17.022298] (-) TimerEvent: {}
+[17.123012] (-) TimerEvent: {}
+[17.223704] (-) TimerEvent: {}
+[17.324437] (-) TimerEvent: {}
+[17.425182] (-) TimerEvent: {}
+[17.526018] (-) TimerEvent: {}
+[17.626780] (-) TimerEvent: {}
+[17.727474] (-) TimerEvent: {}
+[17.828211] (-) TimerEvent: {}
+[17.929039] (-) TimerEvent: {}
+[18.030275] (-) TimerEvent: {}
+[18.131087] (-) TimerEvent: {}
+[18.231875] (-) TimerEvent: {}
+[18.332684] (-) TimerEvent: {}
+[18.433420] (-) TimerEvent: {}
+[18.534130] (-) TimerEvent: {}
+[18.634906] (-) TimerEvent: {}
+[18.735595] (-) TimerEvent: {}
+[18.836292] (-) TimerEvent: {}
+[18.937044] (-) TimerEvent: {}
+[19.037768] (-) TimerEvent: {}
+[19.138522] (-) TimerEvent: {}
+[19.239322] (-) TimerEvent: {}
+[19.317778] (sllidar_ros2) StdoutLine: {'line': b'[ 95%] \x1b[32m\x1b[1mLinking CXX executable sllidar_node\x1b[0m\n'}
+[19.339496] (-) TimerEvent: {}
+[19.440241] (-) TimerEvent: {}
+[19.541190] (-) TimerEvent: {}
+[19.642010] (-) TimerEvent: {}
+[19.742777] (-) TimerEvent: {}
+[19.843690] (-) TimerEvent: {}
+[19.944535] (-) TimerEvent: {}
+[20.007218] (sllidar_ros2) StdoutLine: {'line': b'[ 95%] Built target sllidar_node\n'}
+[20.044742] (-) TimerEvent: {}
+[20.145780] (-) TimerEvent: {}
+[20.246655] (-) TimerEvent: {}
+[20.347494] (-) TimerEvent: {}
+[20.448563] (-) TimerEvent: {}
+[20.549454] (-) TimerEvent: {}
+[20.652367] (-) TimerEvent: {}
+[20.753368] (-) TimerEvent: {}
+[20.854220] (-) TimerEvent: {}
+[20.955214] (-) TimerEvent: {}
+[21.056051] (-) TimerEvent: {}
+[21.156920] (-) TimerEvent: {}
+[21.257700] (-) TimerEvent: {}
+[21.358493] (-) TimerEvent: {}
+[21.459327] (-) TimerEvent: {}
+[21.560066] (-) TimerEvent: {}
+[21.661271] (-) TimerEvent: {}
+[21.763479] (-) TimerEvent: {}
+[21.864430] (-) TimerEvent: {}
+[21.965521] (-) TimerEvent: {}
+[22.066321] (-) TimerEvent: {}
+[22.167047] (-) TimerEvent: {}
+[22.267915] (-) TimerEvent: {}
+[22.368787] (-) TimerEvent: {}
+[22.469640] (-) TimerEvent: {}
+[22.570488] (-) TimerEvent: {}
+[22.671321] (-) TimerEvent: {}
+[22.772174] (-) TimerEvent: {}
+[22.873060] (-) TimerEvent: {}
+[22.973924] (-) TimerEvent: {}
+[23.074742] (-) TimerEvent: {}
+[23.175433] (-) TimerEvent: {}
+[23.276148] (-) TimerEvent: {}
+[23.376876] (-) TimerEvent: {}
+[23.478427] (-) TimerEvent: {}
+[23.580239] (-) TimerEvent: {}
+[23.680967] (-) TimerEvent: {}
+[23.781653] (-) TimerEvent: {}
+[23.882344] (-) TimerEvent: {}
+[23.983076] (-) TimerEvent: {}
+[24.083763] (-) TimerEvent: {}
+[24.184768] (-) TimerEvent: {}
+[24.285568] (-) TimerEvent: {}
+[24.386382] (-) TimerEvent: {}
+[24.487227] (-) TimerEvent: {}
+[24.588074] (-) TimerEvent: {}
+[24.689199] (-) TimerEvent: {}
+[24.790484] (-) TimerEvent: {}
+[24.891344] (-) TimerEvent: {}
+[24.992035] (-) TimerEvent: {}
+[25.092795] (-) TimerEvent: {}
+[25.193685] (-) TimerEvent: {}
+[25.294549] (-) TimerEvent: {}
+[25.395301] (-) TimerEvent: {}
+[25.496094] (-) TimerEvent: {}
+[25.597062] (-) TimerEvent: {}
+[25.665262] (sllidar_ros2) StdoutLine: {'line': b'[100%] \x1b[32m\x1b[1mLinking CXX executable sllidar_client\x1b[0m\n'}
+[25.697205] (-) TimerEvent: {}
+[25.797955] (-) TimerEvent: {}
+[25.898812] (-) TimerEvent: {}
+[25.999675] (-) TimerEvent: {}
+[26.100554] (-) TimerEvent: {}
+[26.201478] (-) TimerEvent: {}
+[26.302338] (-) TimerEvent: {}
+[26.403146] (-) TimerEvent: {}
+[26.504007] (-) TimerEvent: {}
+[26.579450] (sllidar_ros2) StdoutLine: {'line': b'[100%] Built target sllidar_client\n'}
+[26.604182] (-) TimerEvent: {}
+[26.606578] (sllidar_ros2) JobEnded: {'identifier': 'sllidar_ros2', 'rc': 'SIGINT'}
+[26.618271] (-) EventReactorShutdown: {}

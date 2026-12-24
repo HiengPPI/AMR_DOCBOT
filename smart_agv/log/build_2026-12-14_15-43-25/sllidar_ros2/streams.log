@@ -1,0 +1,53 @@
+[0.838s] Invoking command in '/home/jetson_orin/agv_wifi_update/smart_agv/build/sllidar_ros2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/jetson_orin/abu_r2_ws/install/r2_robot:/home/jetson_orin/abu_r1_robot/install/abu_r1_robot:/home/jetson_orin/abu2026_ws/install/abu_vision:/home/jetson_orin/abu2026_ws/install/abu_teleop_link:/home/jetson_orin/abu2026_ws/install/abu_sensor_fusion:/home/jetson_orin/abu2026_ws/install/abu_encoder:/home/jetson_orin/abu2026_ws/install/abu_can_motor:/home/jetson_orin/abu2026_ws/install/abu_arm_control:/home/jetson_orin/PPI_WS/install/yahboomcar_serial_comm:/home/jetson_orin/PPI_WS/install/yahboomcar_nav:/home/jetson_orin/PPI_WS/install/yahboomcar_multi:/home/jetson_orin/PPI_WS/install/yahboomcar_laser:/home/jetson_orin/PPI_WS/install/yahboomcar_description:/home/jetson_orin/PPI_WS/install/yahboomcar_ctrl:/home/jetson_orin/PPI_WS/install/yahboomcar_bringup:/home/jetson_orin/PPI_WS/install/yahboom_app_save_map:/home/jetson_orin/PPI_WS/install/laserscan_to_point_publisher:/home/jetson_orin/yahboomcar_ws/install/yahboomcar_serial_comm:/opt/ros/humble /usr/bin/cmake --build /home/jetson_orin/agv_wifi_update/smart_agv/build/sllidar_ros2 -- -j6 -l6
+[1.668s] [35m[1mConsolidate compiler generated dependencies of target sllidar_client[0m
+[1.670s] [35m[1mConsolidate compiler generated dependencies of target sllidar_node[0m
+[1.670s] [ 65%] Built target sllidar_client
+[1.671s] [100%] Built target sllidar_node
+[2.484s] Invoked command in '/home/jetson_orin/agv_wifi_update/smart_agv/build/sllidar_ros2' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/jetson_orin/abu_r2_ws/install/r2_robot:/home/jetson_orin/abu_r1_robot/install/abu_r1_robot:/home/jetson_orin/abu2026_ws/install/abu_vision:/home/jetson_orin/abu2026_ws/install/abu_teleop_link:/home/jetson_orin/abu2026_ws/install/abu_sensor_fusion:/home/jetson_orin/abu2026_ws/install/abu_encoder:/home/jetson_orin/abu2026_ws/install/abu_can_motor:/home/jetson_orin/abu2026_ws/install/abu_arm_control:/home/jetson_orin/PPI_WS/install/yahboomcar_serial_comm:/home/jetson_orin/PPI_WS/install/yahboomcar_nav:/home/jetson_orin/PPI_WS/install/yahboomcar_multi:/home/jetson_orin/PPI_WS/install/yahboomcar_laser:/home/jetson_orin/PPI_WS/install/yahboomcar_description:/home/jetson_orin/PPI_WS/install/yahboomcar_ctrl:/home/jetson_orin/PPI_WS/install/yahboomcar_bringup:/home/jetson_orin/PPI_WS/install/yahboom_app_save_map:/home/jetson_orin/PPI_WS/install/laserscan_to_point_publisher:/home/jetson_orin/yahboomcar_ws/install/yahboomcar_serial_comm:/opt/ros/humble /usr/bin/cmake --build /home/jetson_orin/agv_wifi_update/smart_agv/build/sllidar_ros2 -- -j6 -l6
+[2.508s] Invoking command in '/home/jetson_orin/agv_wifi_update/smart_agv/build/sllidar_ros2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/jetson_orin/abu_r2_ws/install/r2_robot:/home/jetson_orin/abu_r1_robot/install/abu_r1_robot:/home/jetson_orin/abu2026_ws/install/abu_vision:/home/jetson_orin/abu2026_ws/install/abu_teleop_link:/home/jetson_orin/abu2026_ws/install/abu_sensor_fusion:/home/jetson_orin/abu2026_ws/install/abu_encoder:/home/jetson_orin/abu2026_ws/install/abu_can_motor:/home/jetson_orin/abu2026_ws/install/abu_arm_control:/home/jetson_orin/PPI_WS/install/yahboomcar_serial_comm:/home/jetson_orin/PPI_WS/install/yahboomcar_nav:/home/jetson_orin/PPI_WS/install/yahboomcar_multi:/home/jetson_orin/PPI_WS/install/yahboomcar_laser:/home/jetson_orin/PPI_WS/install/yahboomcar_description:/home/jetson_orin/PPI_WS/install/yahboomcar_ctrl:/home/jetson_orin/PPI_WS/install/yahboomcar_bringup:/home/jetson_orin/PPI_WS/install/yahboom_app_save_map:/home/jetson_orin/PPI_WS/install/laserscan_to_point_publisher:/home/jetson_orin/yahboomcar_ws/install/yahboomcar_serial_comm:/opt/ros/humble /usr/bin/cmake --install /home/jetson_orin/agv_wifi_update/smart_agv/build/sllidar_ros2
+[2.527s] -- Install configuration: ""
+[2.532s] -- Execute custom install script
+[2.540s] -- Symlinking: /home/jetson_orin/agv_wifi_update/smart_agv/install/sllidar_ros2/share/sllidar_ros2/launch/sllidar_a1_launch.py
+[2.559s] -- Symlinking: /home/jetson_orin/agv_wifi_update/smart_agv/install/sllidar_ros2/share/sllidar_ros2/launch/sllidar_a2m12_launch .py
+[2.579s] -- Symlinking: /home/jetson_orin/agv_wifi_update/smart_agv/install/sllidar_ros2/share/sllidar_ros2/launch/sllidar_a2m7_launch.py
+[2.598s] -- Symlinking: /home/jetson_orin/agv_wifi_update/smart_agv/install/sllidar_ros2/share/sllidar_ros2/launch/sllidar_a2m8_launch.py
+[2.623s] -- Symlinking: /home/jetson_orin/agv_wifi_update/smart_agv/install/sllidar_ros2/share/sllidar_ros2/launch/sllidar_a3_launch.py
+[2.646s] -- Symlinking: /home/jetson_orin/agv_wifi_update/smart_agv/install/sllidar_ros2/share/sllidar_ros2/launch/sllidar_c1_launch.py
+[2.664s] -- Symlinking: /home/jetson_orin/agv_wifi_update/smart_agv/install/sllidar_ros2/share/sllidar_ros2/launch/sllidar_s1_launch.py
+[2.685s] -- Symlinking: /home/jetson_orin/agv_wifi_update/smart_agv/install/sllidar_ros2/share/sllidar_ros2/launch/sllidar_s1_tcp_launch.py
+[2.705s] -- Symlinking: /home/jetson_orin/agv_wifi_update/smart_agv/install/sllidar_ros2/share/sllidar_ros2/launch/sllidar_s2_launch.py
+[2.726s] -- Symlinking: /home/jetson_orin/agv_wifi_update/smart_agv/install/sllidar_ros2/share/sllidar_ros2/launch/sllidar_s2e_launch.py
+[2.745s] -- Symlinking: /home/jetson_orin/agv_wifi_update/smart_agv/install/sllidar_ros2/share/sllidar_ros2/launch/sllidar_s3_launch.py
+[2.765s] -- Symlinking: /home/jetson_orin/agv_wifi_update/smart_agv/install/sllidar_ros2/share/sllidar_ros2/launch/sllidar_t1_launch.py
+[2.785s] -- Symlinking: /home/jetson_orin/agv_wifi_update/smart_agv/install/sllidar_ros2/share/sllidar_ros2/launch/view_sllidar_a1_launch.py
+[2.807s] -- Symlinking: /home/jetson_orin/agv_wifi_update/smart_agv/install/sllidar_ros2/share/sllidar_ros2/launch/view_sllidar_a2m12_launch.py
+[2.825s] -- Symlinking: /home/jetson_orin/agv_wifi_update/smart_agv/install/sllidar_ros2/share/sllidar_ros2/launch/view_sllidar_a2m7_launch.py
+[2.844s] -- Symlinking: /home/jetson_orin/agv_wifi_update/smart_agv/install/sllidar_ros2/share/sllidar_ros2/launch/view_sllidar_a2m8_launch.py
+[2.865s] -- Symlinking: /home/jetson_orin/agv_wifi_update/smart_agv/install/sllidar_ros2/share/sllidar_ros2/launch/view_sllidar_a3_launch.py
+[2.885s] -- Symlinking: /home/jetson_orin/agv_wifi_update/smart_agv/install/sllidar_ros2/share/sllidar_ros2/launch/view_sllidar_c1_launch.py
+[2.906s] -- Symlinking: /home/jetson_orin/agv_wifi_update/smart_agv/install/sllidar_ros2/share/sllidar_ros2/launch/view_sllidar_s1_launch.py
+[2.925s] -- Symlinking: /home/jetson_orin/agv_wifi_update/smart_agv/install/sllidar_ros2/share/sllidar_ros2/launch/view_sllidar_s1_tcp_launch.py
+[2.945s] -- Symlinking: /home/jetson_orin/agv_wifi_update/smart_agv/install/sllidar_ros2/share/sllidar_ros2/launch/view_sllidar_s2_launch.py
+[2.966s] -- Symlinking: /home/jetson_orin/agv_wifi_update/smart_agv/install/sllidar_ros2/share/sllidar_ros2/launch/view_sllidar_s2e_launch.py
+[2.985s] -- Symlinking: /home/jetson_orin/agv_wifi_update/smart_agv/install/sllidar_ros2/share/sllidar_ros2/launch/view_sllidar_s3_launch.py
+[3.004s] -- Symlinking: /home/jetson_orin/agv_wifi_update/smart_agv/install/sllidar_ros2/share/sllidar_ros2/launch/view_sllidar_t1_launch.py
+[3.030s] -- Symlinking: /home/jetson_orin/agv_wifi_update/smart_agv/install/sllidar_ros2/share/sllidar_ros2/rviz/sllidar_ros2.rviz
+[3.058s] -- Symlinking: /home/jetson_orin/agv_wifi_update/smart_agv/install/sllidar_ros2/lib/sllidar_ros2/sllidar_node
+[3.078s] -- Symlinking: /home/jetson_orin/agv_wifi_update/smart_agv/install/sllidar_ros2/lib/sllidar_ros2/sllidar_client
+[3.106s] -- Symlinking: /home/jetson_orin/agv_wifi_update/smart_agv/install/sllidar_ros2/share/ament_index/resource_index/package_run_dependencies/sllidar_ros2
+[3.130s] -- Symlinking: /home/jetson_orin/agv_wifi_update/smart_agv/install/sllidar_ros2/share/ament_index/resource_index/parent_prefix_path/sllidar_ros2
+[3.151s] -- Symlinking: /home/jetson_orin/agv_wifi_update/smart_agv/install/sllidar_ros2/share/sllidar_ros2/environment/ament_prefix_path.sh
+[3.172s] -- Symlinking: /home/jetson_orin/agv_wifi_update/smart_agv/install/sllidar_ros2/share/sllidar_ros2/environment/ament_prefix_path.dsv
+[3.198s] -- Symlinking: /home/jetson_orin/agv_wifi_update/smart_agv/install/sllidar_ros2/share/sllidar_ros2/environment/path.sh
+[3.226s] -- Symlinking: /home/jetson_orin/agv_wifi_update/smart_agv/install/sllidar_ros2/share/sllidar_ros2/environment/path.dsv
+[3.254s] -- Symlinking: /home/jetson_orin/agv_wifi_update/smart_agv/install/sllidar_ros2/share/sllidar_ros2/local_setup.bash
+[3.279s] -- Symlinking: /home/jetson_orin/agv_wifi_update/smart_agv/install/sllidar_ros2/share/sllidar_ros2/local_setup.sh
+[3.305s] -- Symlinking: /home/jetson_orin/agv_wifi_update/smart_agv/install/sllidar_ros2/share/sllidar_ros2/local_setup.zsh
+[3.327s] -- Symlinking: /home/jetson_orin/agv_wifi_update/smart_agv/install/sllidar_ros2/share/sllidar_ros2/local_setup.dsv
+[3.350s] -- Symlinking: /home/jetson_orin/agv_wifi_update/smart_agv/install/sllidar_ros2/share/sllidar_ros2/package.dsv
+[3.375s] -- Symlinking: /home/jetson_orin/agv_wifi_update/smart_agv/install/sllidar_ros2/share/ament_index/resource_index/packages/sllidar_ros2
+[3.396s] -- Symlinking: /home/jetson_orin/agv_wifi_update/smart_agv/install/sllidar_ros2/share/sllidar_ros2/cmake/ament_cmake_export_dependencies-extras.cmake
+[3.416s] -- Symlinking: /home/jetson_orin/agv_wifi_update/smart_agv/install/sllidar_ros2/share/sllidar_ros2/cmake/ament_cmake_export_include_directories-extras.cmake
+[3.437s] -- Symlinking: /home/jetson_orin/agv_wifi_update/smart_agv/install/sllidar_ros2/share/sllidar_ros2/cmake/sllidar_ros2Config.cmake
+[3.465s] -- Symlinking: /home/jetson_orin/agv_wifi_update/smart_agv/install/sllidar_ros2/share/sllidar_ros2/cmake/sllidar_ros2Config-version.cmake
+[3.485s] -- Symlinking: /home/jetson_orin/agv_wifi_update/smart_agv/install/sllidar_ros2/share/sllidar_ros2/package.xml

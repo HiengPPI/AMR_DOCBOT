@@ -1,0 +1,91 @@
+# Smart AGV measurement sheet for the RViz model
+# Replace null with a number. Use millimeters and degrees, without unit suffixes.
+# Keep null for unknown values. Use 0 only for a measured zero.
+# Chassis and drive measurements supplied by owner. Verify sensor defaults from agv_tf.py.
+# This worksheet does not change ROS settings.
+
+# TOP VIEW   +X forward, +Y left as seen by the robot
+#
+#                         FRONT (+X)
+#                  +-------------------+  ^
+#                  |         L         |  |
+#                  |                   |  | front_overhang_mm
+#       left  [W]--|---------I---------|--[W] right   drive axle
+#                  |                   |  | rear_overhang_mm
+#                  +-------------------+  v
+#                  <---- width_mm ----->
+#              <----- wheel_separation_mm -->  tire center to tire center
+#
+# SIDE VIEW   +Z up, front to the right
+#
+#                  I      +--L--+    L = LiDAR scan center
+#        +----------------+-----+    I = IMU sensor center
+#        |                      |    O = base_link, assumed on floor
+#        +--------( W )---------+    W = drive wheel
+#        ^         ( )               Measure clearance to chassis underside.
+# floor _v__________O________________
+#
+# Use O directly below the midpoint of the drive axle for all positions.
+# X is negative behind O. Y is negative to the right. Z is height above floor.
+# Drawings show example placements only. Measure with the robot on level ground.
+
+chassis:
+  front_overhang_mm: 250  # Axle to front body edge, positive distance
+  rear_overhang_mm: 250   # Axle to rear body edge, positive distance
+  length_mm: 500          # Cross-check with front + rear overhang
+  width_mm: 480           # Body only, exclude wheels
+  height_mm: 200          # Underside to top of body, exclude sensors
+  ground_clearance_mm: 100  # Confirmed floor to chassis underside
+  overall_width_mm: 480   # Widest point including wheels and guards
+  # Previous overall estimate of 200 mm conflicts with the confirmed clearance.
+  # Chassis top is 300 mm above floor before any protruding sensors.
+  overall_height_mm: null  # Floor to highest point including sensors
+
+drive:
+  wheel_diameter_mm: 150   # Outside tire diameter
+  wheel_width_mm: 60     # Width across tire
+  wheel_separation_mm: 365 # Between left and right tire centers
+
+# Both swivel pivots are on the chassis centerline. Measure X from the drive axle.
+casters:
+  - name: caster_front
+    pivot_x_mm: 170       # Enter a positive value
+    pivot_y_mm: 0
+    wheel_diameter_mm: 70
+    wheel_width_mm: 40
+    trail_mm: null         # Horizontal distance from swivel axis to wheel axle
+  - name: caster_rear
+    pivot_x_mm: -170       # Enter a negative value
+    pivot_y_mm: 0
+    wheel_diameter_mm: 70
+    wheel_width_mm: 40
+    trail_mm: null         # Horizontal distance from swivel axis to wheel axle
+
+# Verify sensor positions against O, especially if the old base_link was higher.
+# Roll about X, pitch about Y, yaw about Z. Positive yaw turns forward to left.
+lidar:
+  x_mm: 170                # Directly above front caster pivot
+  y_mm: 0
+  z_mm: 326                # Estimated scan plane, 300 mm deck + 26 mm
+  roll_deg: 0
+  pitch_deg: 0
+  yaw_deg: 180
+  diameter_mm: null
+  height_mm: null
+  scan_plane_above_sensor_bottom_mm: 26  # Estimated midpoint of 52 mm housing
+
+imu:
+  x_mm: 0
+  y_mm: 0
+  z_mm: 309                # Roof at 300 mm + half the estimated IMU height
+  roll_deg: 0              # Verify all three angles after mounting
+  pitch_deg: 0
+  yaw_deg: 0
+  length_mm: null          # Along sensor X
+  width_mm: null           # Along sensor Y
+  height_mm: 18            # Estimated housing height
+  # If angles are unknown, set them to null and describe the printed arrows.
+  # Choose from forward, backward, left, right, up, down.
+  x_arrow_points: null
+  y_arrow_points: null
+  z_arrow_points: null

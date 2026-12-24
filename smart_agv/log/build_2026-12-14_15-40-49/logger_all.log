@@ -1,0 +1,199 @@
+[0.352s] DEBUG:colcon:Command line arguments: ['/usr/bin/colcon', 'build', '--symlink-install']
+[0.352s] DEBUG:colcon:Parsed command line arguments: Namespace(log_base=None, log_level=None, verb_name='build', build_base='build', install_base='install', merge_install=False, symlink_install=True, test_result_base=None, continue_on_error=False, executor='parallel', parallel_workers=6, event_handlers=None, ignore_user_meta=False, metas=['./colcon.meta'], base_paths=['.'], packages_ignore=None, packages_ignore_regex=None, paths=None, packages_up_to=None, packages_up_to_regex=None, packages_above=None, packages_above_and_dependencies=None, packages_above_depth=None, packages_select_by_dep=None, packages_skip_by_dep=None, packages_skip_up_to=None, packages_select_build_failed=False, packages_skip_build_finished=False, packages_select_test_failures=False, packages_skip_test_passed=False, packages_select=None, packages_skip=None, packages_select_regex=None, packages_skip_regex=None, packages_start=None, packages_end=None, allow_overriding=[], cmake_args=None, cmake_target=None, cmake_target_skip_unavailable=False, cmake_clean_cache=False, cmake_clean_first=False, cmake_force_configure=False, ament_cmake_args=None, catkin_cmake_args=None, catkin_skip_building_tests=False, mixin_files=None, mixin=None, verb_parser=<colcon_mixin.mixin.mixin_argument.MixinArgumentDecorator object at 0xffff9fe8a3b0>, verb_extension=<colcon_core.verb.build.BuildVerb object at 0xffff9fe442e0>, main=<bound method BuildVerb.main of <colcon_core.verb.build.BuildVerb object at 0xffff9fe442e0>>, mixin_verb=('build',))
+[0.875s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) check parameters
+[0.875s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) check parameters
+[0.876s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) check parameters
+[0.876s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) check parameters
+[0.876s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) discover
+[0.876s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) discover
+[0.877s] INFO:colcon.colcon_core.package_discovery:Crawling recursively for packages in '/home/jetson_orin/agv_wifi_update/smart_agv'
+[0.877s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ignore', 'ignore_ament_install']
+[0.878s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore'
+[0.878s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore_ament_install'
+[0.878s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_pkg']
+[0.878s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_pkg'
+[0.879s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_meta']
+[0.879s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_meta'
+[0.879s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ros']
+[0.879s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ros'
+[0.951s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['cmake', 'python']
+[0.952s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'cmake'
+[0.952s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python'
+[0.952s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['python_setup_py']
+[0.953s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python_setup_py'
+[0.953s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extensions ['ignore', 'ignore_ament_install']
+[0.954s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extension 'ignore'
+[0.954s] Level 1:colcon.colcon_core.package_identification:_identify(build) ignored
+[0.954s] Level 1:colcon.colcon_core.package_identification:_identify(ds4drv) by extensions ['ignore', 'ignore_ament_install']
+[0.955s] Level 1:colcon.colcon_core.package_identification:_identify(ds4drv) by extension 'ignore'
+[0.955s] Level 1:colcon.colcon_core.package_identification:_identify(ds4drv) by extension 'ignore_ament_install'
+[0.955s] Level 1:colcon.colcon_core.package_identification:_identify(ds4drv) by extensions ['colcon_pkg']
+[0.955s] Level 1:colcon.colcon_core.package_identification:_identify(ds4drv) by extension 'colcon_pkg'
+[0.956s] Level 1:colcon.colcon_core.package_identification:_identify(ds4drv) by extensions ['colcon_meta']
+[0.956s] Level 1:colcon.colcon_core.package_identification:_identify(ds4drv) by extension 'colcon_meta'
+[0.956s] Level 1:colcon.colcon_core.package_identification:_identify(ds4drv) by extensions ['ros']
+[0.956s] Level 1:colcon.colcon_core.package_identification:_identify(ds4drv) by extension 'ros'
+[0.957s] Level 1:colcon.colcon_core.package_identification:_identify(ds4drv) by extensions ['cmake', 'python']
+[0.957s] Level 1:colcon.colcon_core.package_identification:_identify(ds4drv) by extension 'cmake'
+[0.957s] Level 1:colcon.colcon_core.package_identification:_identify(ds4drv) by extension 'python'
+[0.958s] DEBUG:colcon.colcon_core.package_identification:Python package in 'ds4drv' passes arguments to the setup() function which requires a different identification extension than 'python'
+[0.958s] Level 1:colcon.colcon_core.package_identification:_identify(ds4drv) by extensions ['python_setup_py']
+[0.958s] Level 1:colcon.colcon_core.package_identification:_identify(ds4drv) by extension 'python_setup_py'
+[1.894s] DEBUG:colcon.colcon_core.package_identification:Package 'ds4drv' with type 'python' and name 'ds4drv'
+[1.894s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extensions ['ignore', 'ignore_ament_install']
+[1.895s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extension 'ignore'
+[1.895s] Level 1:colcon.colcon_core.package_identification:_identify(install) ignored
+[1.895s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extensions ['ignore', 'ignore_ament_install']
+[1.896s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extension 'ignore'
+[1.896s] Level 1:colcon.colcon_core.package_identification:_identify(log) ignored
+[1.896s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ignore', 'ignore_ament_install']
+[1.896s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore'
+[1.897s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore_ament_install'
+[1.897s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_pkg']
+[1.897s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_pkg'
+[1.897s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_meta']
+[1.897s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_meta'
+[1.897s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ros']
+[1.897s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ros'
+[1.897s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['cmake', 'python']
+[1.897s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'cmake'
+[1.898s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python'
+[1.898s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['python_setup_py']
+[1.898s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python_setup_py'
+[1.898s] Level 1:colcon.colcon_core.package_identification:_identify(src/sllidar_ros2) by extensions ['ignore', 'ignore_ament_install']
+[1.898s] Level 1:colcon.colcon_core.package_identification:_identify(src/sllidar_ros2) by extension 'ignore'
+[1.898s] Level 1:colcon.colcon_core.package_identification:_identify(src/sllidar_ros2) by extension 'ignore_ament_install'
+[1.899s] Level 1:colcon.colcon_core.package_identification:_identify(src/sllidar_ros2) by extensions ['colcon_pkg']
+[1.899s] Level 1:colcon.colcon_core.package_identification:_identify(src/sllidar_ros2) by extension 'colcon_pkg'
+[1.899s] Level 1:colcon.colcon_core.package_identification:_identify(src/sllidar_ros2) by extensions ['colcon_meta']
+[1.899s] Level 1:colcon.colcon_core.package_identification:_identify(src/sllidar_ros2) by extension 'colcon_meta'
+[1.899s] Level 1:colcon.colcon_core.package_identification:_identify(src/sllidar_ros2) by extensions ['ros']
+[1.899s] Level 1:colcon.colcon_core.package_identification:_identify(src/sllidar_ros2) by extension 'ros'
+[1.906s] DEBUG:colcon.colcon_core.package_identification:Package 'src/sllidar_ros2' with type 'ros.ament_cmake' and name 'sllidar_ros2'
+[1.907s] Level 1:colcon.colcon_core.package_identification:_identify(src/smart_agv) by extensions ['ignore', 'ignore_ament_install']
+[1.907s] Level 1:colcon.colcon_core.package_identification:_identify(src/smart_agv) by extension 'ignore'
+[1.908s] Level 1:colcon.colcon_core.package_identification:_identify(src/smart_agv) by extension 'ignore_ament_install'
+[1.908s] Level 1:colcon.colcon_core.package_identification:_identify(src/smart_agv) by extensions ['colcon_pkg']
+[1.908s] Level 1:colcon.colcon_core.package_identification:_identify(src/smart_agv) by extension 'colcon_pkg'
+[1.908s] Level 1:colcon.colcon_core.package_identification:_identify(src/smart_agv) by extensions ['colcon_meta']
+[1.909s] Level 1:colcon.colcon_core.package_identification:_identify(src/smart_agv) by extension 'colcon_meta'
+[1.909s] Level 1:colcon.colcon_core.package_identification:_identify(src/smart_agv) by extensions ['ros']
+[1.909s] Level 1:colcon.colcon_core.package_identification:_identify(src/smart_agv) by extension 'ros'
+[1.911s] DEBUG:colcon.colcon_core.package_identification:Package 'src/smart_agv' with type 'ros.ament_python' and name 'smart_agv'
+[1.912s] Level 1:colcon.colcon_core.package_identification:_identify(src/smart_agv_lidar) by extensions ['ignore', 'ignore_ament_install']
+[1.912s] Level 1:colcon.colcon_core.package_identification:_identify(src/smart_agv_lidar) by extension 'ignore'
+[1.913s] Level 1:colcon.colcon_core.package_identification:_identify(src/smart_agv_lidar) by extension 'ignore_ament_install'
+[1.913s] Level 1:colcon.colcon_core.package_identification:_identify(src/smart_agv_lidar) by extensions ['colcon_pkg']
+[1.913s] Level 1:colcon.colcon_core.package_identification:_identify(src/smart_agv_lidar) by extension 'colcon_pkg'
+[1.914s] Level 1:colcon.colcon_core.package_identification:_identify(src/smart_agv_lidar) by extensions ['colcon_meta']
+[1.914s] Level 1:colcon.colcon_core.package_identification:_identify(src/smart_agv_lidar) by extension 'colcon_meta'
+[1.914s] Level 1:colcon.colcon_core.package_identification:_identify(src/smart_agv_lidar) by extensions ['ros']
+[1.914s] Level 1:colcon.colcon_core.package_identification:_identify(src/smart_agv_lidar) by extension 'ros'
+[1.916s] DEBUG:colcon.colcon_core.package_identification:Package 'src/smart_agv_lidar' with type 'ros.ament_python' and name 'smart_agv_lidar'
+[1.916s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) using defaults
+[1.917s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) discover
+[1.917s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) using defaults
+[1.917s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) discover
+[1.917s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) using defaults
+[1.986s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) check parameters
+[1.987s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) discover
+[1.994s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 1 installed packages in /home/jetson_orin/agv_wifi_update/smart_agv/install
+[1.995s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 1 installed packages in /home/jetson_orin/abu_r2_ws/install
+[1.997s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 1 installed packages in /home/jetson_orin/abu_r1_robot/install
+[1.998s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 7 installed packages in /home/jetson_orin/abu2026_ws/install
+[2.001s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 18 installed packages in /home/jetson_orin/PPI_WS/install
+[2.002s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 1 installed packages in /home/jetson_orin/yahboomcar_ws/install
+[2.006s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 317 installed packages in /opt/ros/humble
+[2.009s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) using defaults
+[2.118s] Level 5:colcon.colcon_core.verb:set package 'ds4drv' build argument 'cmake_args' from command line to 'None'
+[2.119s] Level 5:colcon.colcon_core.verb:set package 'ds4drv' build argument 'cmake_target' from command line to 'None'
+[2.119s] Level 5:colcon.colcon_core.verb:set package 'ds4drv' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[2.119s] Level 5:colcon.colcon_core.verb:set package 'ds4drv' build argument 'cmake_clean_cache' from command line to 'False'
+[2.119s] Level 5:colcon.colcon_core.verb:set package 'ds4drv' build argument 'cmake_clean_first' from command line to 'False'
+[2.119s] Level 5:colcon.colcon_core.verb:set package 'ds4drv' build argument 'cmake_force_configure' from command line to 'False'
+[2.119s] Level 5:colcon.colcon_core.verb:set package 'ds4drv' build argument 'ament_cmake_args' from command line to 'None'
+[2.119s] Level 5:colcon.colcon_core.verb:set package 'ds4drv' build argument 'catkin_cmake_args' from command line to 'None'
+[2.119s] Level 5:colcon.colcon_core.verb:set package 'ds4drv' build argument 'catkin_skip_building_tests' from command line to 'False'
+[2.119s] DEBUG:colcon.colcon_core.verb:Building package 'ds4drv' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/jetson_orin/agv_wifi_update/smart_agv/build/ds4drv', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/jetson_orin/agv_wifi_update/smart_agv/install/ds4drv', 'merge_install': False, 'path': '/home/jetson_orin/agv_wifi_update/smart_agv/ds4drv', 'symlink_install': True, 'test_result_base': None}
+[2.120s] Level 5:colcon.colcon_core.verb:set package 'sllidar_ros2' build argument 'cmake_args' from command line to 'None'
+[2.120s] Level 5:colcon.colcon_core.verb:set package 'sllidar_ros2' build argument 'cmake_target' from command line to 'None'
+[2.121s] Level 5:colcon.colcon_core.verb:set package 'sllidar_ros2' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[2.121s] Level 5:colcon.colcon_core.verb:set package 'sllidar_ros2' build argument 'cmake_clean_cache' from command line to 'False'
+[2.121s] Level 5:colcon.colcon_core.verb:set package 'sllidar_ros2' build argument 'cmake_clean_first' from command line to 'False'
+[2.121s] Level 5:colcon.colcon_core.verb:set package 'sllidar_ros2' build argument 'cmake_force_configure' from command line to 'False'
+[2.121s] Level 5:colcon.colcon_core.verb:set package 'sllidar_ros2' build argument 'ament_cmake_args' from command line to 'None'
+[2.121s] Level 5:colcon.colcon_core.verb:set package 'sllidar_ros2' build argument 'catkin_cmake_args' from command line to 'None'
+[2.121s] Level 5:colcon.colcon_core.verb:set package 'sllidar_ros2' build argument 'catkin_skip_building_tests' from command line to 'False'
+[2.121s] DEBUG:colcon.colcon_core.verb:Building package 'sllidar_ros2' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/jetson_orin/agv_wifi_update/smart_agv/build/sllidar_ros2', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/jetson_orin/agv_wifi_update/smart_agv/install/sllidar_ros2', 'merge_install': False, 'path': '/home/jetson_orin/agv_wifi_update/smart_agv/src/sllidar_ros2', 'symlink_install': True, 'test_result_base': None}
+[2.122s] Level 5:colcon.colcon_core.verb:set package 'smart_agv' build argument 'cmake_args' from command line to 'None'
+[2.122s] Level 5:colcon.colcon_core.verb:set package 'smart_agv' build argument 'cmake_target' from command line to 'None'
+[2.122s] Level 5:colcon.colcon_core.verb:set package 'smart_agv' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[2.122s] Level 5:colcon.colcon_core.verb:set package 'smart_agv' build argument 'cmake_clean_cache' from command line to 'False'
+[2.122s] Level 5:colcon.colcon_core.verb:set package 'smart_agv' build argument 'cmake_clean_first' from command line to 'False'
+[2.122s] Level 5:colcon.colcon_core.verb:set package 'smart_agv' build argument 'cmake_force_configure' from command line to 'False'
+[2.122s] Level 5:colcon.colcon_core.verb:set package 'smart_agv' build argument 'ament_cmake_args' from command line to 'None'
+[2.122s] Level 5:colcon.colcon_core.verb:set package 'smart_agv' build argument 'catkin_cmake_args' from command line to 'None'
+[2.122s] Level 5:colcon.colcon_core.verb:set package 'smart_agv' build argument 'catkin_skip_building_tests' from command line to 'False'
+[2.123s] DEBUG:colcon.colcon_core.verb:Building package 'smart_agv' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/jetson_orin/agv_wifi_update/smart_agv/build/smart_agv', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/jetson_orin/agv_wifi_update/smart_agv/install/smart_agv', 'merge_install': False, 'path': '/home/jetson_orin/agv_wifi_update/smart_agv/src/smart_agv', 'symlink_install': True, 'test_result_base': None}
+[2.123s] Level 5:colcon.colcon_core.verb:set package 'smart_agv_lidar' build argument 'cmake_args' from command line to 'None'
+[2.123s] Level 5:colcon.colcon_core.verb:set package 'smart_agv_lidar' build argument 'cmake_target' from command line to 'None'
+[2.123s] Level 5:colcon.colcon_core.verb:set package 'smart_agv_lidar' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[2.123s] Level 5:colcon.colcon_core.verb:set package 'smart_agv_lidar' build argument 'cmake_clean_cache' from command line to 'False'
+[2.123s] Level 5:colcon.colcon_core.verb:set package 'smart_agv_lidar' build argument 'cmake_clean_first' from command line to 'False'
+[2.124s] Level 5:colcon.colcon_core.verb:set package 'smart_agv_lidar' build argument 'cmake_force_configure' from command line to 'False'
+[2.124s] Level 5:colcon.colcon_core.verb:set package 'smart_agv_lidar' build argument 'ament_cmake_args' from command line to 'None'
+[2.124s] Level 5:colcon.colcon_core.verb:set package 'smart_agv_lidar' build argument 'catkin_cmake_args' from command line to 'None'
+[2.124s] Level 5:colcon.colcon_core.verb:set package 'smart_agv_lidar' build argument 'catkin_skip_building_tests' from command line to 'False'
+[2.124s] DEBUG:colcon.colcon_core.verb:Building package 'smart_agv_lidar' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/jetson_orin/agv_wifi_update/smart_agv/build/smart_agv_lidar', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/jetson_orin/agv_wifi_update/smart_agv/install/smart_agv_lidar', 'merge_install': False, 'path': '/home/jetson_orin/agv_wifi_update/smart_agv/src/smart_agv_lidar', 'symlink_install': True, 'test_result_base': None}
+[2.125s] INFO:colcon.colcon_core.executor:Executing jobs using 'parallel' executor
+[2.127s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete
+[2.128s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/home/jetson_orin/agv_wifi_update/smart_agv/ds4drv'
+[2.140s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_core.shell.bat': Not used on non-Windows systems
+[2.141s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[2.141s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[2.168s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/jetson_orin/agv_wifi_update/smart_agv/src/sllidar_ros2' with build type 'ament_cmake'
+[2.168s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/jetson_orin/agv_wifi_update/smart_agv/src/sllidar_ros2'
+[2.169s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[2.169s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[2.189s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/home/jetson_orin/agv_wifi_update/smart_agv/src/smart_agv' with build type 'ament_python'
+[2.191s] Level 1:colcon.colcon_core.shell:create_environment_hook('smart_agv', 'ament_prefix_path')
+[2.192s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/jetson_orin/agv_wifi_update/smart_agv/install/smart_agv/share/smart_agv/hook/ament_prefix_path.ps1'
+[2.195s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/jetson_orin/agv_wifi_update/smart_agv/install/smart_agv/share/smart_agv/hook/ament_prefix_path.dsv'
+[2.196s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/jetson_orin/agv_wifi_update/smart_agv/install/smart_agv/share/smart_agv/hook/ament_prefix_path.sh'
+[2.199s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[2.199s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[2.246s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/home/jetson_orin/agv_wifi_update/smart_agv/src/smart_agv_lidar' with build type 'ament_python'
+[2.247s] Level 1:colcon.colcon_core.shell:create_environment_hook('smart_agv_lidar', 'ament_prefix_path')
+[2.248s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/jetson_orin/agv_wifi_update/smart_agv/install/smart_agv_lidar/share/smart_agv_lidar/hook/ament_prefix_path.ps1'
+[2.249s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/jetson_orin/agv_wifi_update/smart_agv/install/smart_agv_lidar/share/smart_agv_lidar/hook/ament_prefix_path.dsv'
+[2.251s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/jetson_orin/agv_wifi_update/smart_agv/install/smart_agv_lidar/share/smart_agv_lidar/hook/ament_prefix_path.sh'
+[2.253s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[2.253s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[3.272s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/jetson_orin/agv_wifi_update/smart_agv/build/sllidar_ros2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/jetson_orin/agv_wifi_update/smart_agv/install/smart_agv:/home/jetson_orin/abu_r2_ws/install/r2_robot:/home/jetson_orin/abu_r1_robot/install/abu_r1_robot:/home/jetson_orin/abu2026_ws/install/abu_vision:/home/jetson_orin/abu2026_ws/install/abu_teleop_link:/home/jetson_orin/abu2026_ws/install/abu_sensor_fusion:/home/jetson_orin/abu2026_ws/install/abu_encoder:/home/jetson_orin/abu2026_ws/install/abu_can_motor:/home/jetson_orin/abu2026_ws/install/abu_arm_control:/home/jetson_orin/PPI_WS/install/yahboomcar_serial_comm:/home/jetson_orin/PPI_WS/install/yahboomcar_nav:/home/jetson_orin/PPI_WS/install/yahboomcar_multi:/home/jetson_orin/PPI_WS/install/yahboomcar_laser:/home/jetson_orin/PPI_WS/install/yahboomcar_description:/home/jetson_orin/PPI_WS/install/yahboomcar_ctrl:/home/jetson_orin/PPI_WS/install/yahboomcar_bringup:/home/jetson_orin/PPI_WS/install/yahboom_app_save_map:/home/jetson_orin/PPI_WS/install/laserscan_to_point_publisher:/home/jetson_orin/yahboomcar_ws/install/yahboomcar_serial_comm:/opt/ros/humble /usr/bin/cmake --build /home/jetson_orin/agv_wifi_update/smart_agv/build/sllidar_ros2 -- -j6 -l6
+[4.536s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/home/jetson_orin/agv_wifi_update/smart_agv/src/smart_agv'
+[4.537s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[4.537s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[6.025s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/home/jetson_orin/agv_wifi_update/smart_agv/src/smart_agv_lidar'
+[6.026s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[6.026s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[6.116s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/jetson_orin/agv_wifi_update/smart_agv/build/ds4drv': PYTHONPATH=/home/jetson_orin/agv_wifi_update/smart_agv/build/ds4drv/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/jetson_orin/agv_wifi_update/smart_agv/install/ds4drv/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/jetson_orin/agv_wifi_update/smart_agv/build/ds4drv/build --no-deps
+[7.887s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/jetson_orin/agv_wifi_update/smart_agv/build/smart_agv': PYTHONPATH=/home/jetson_orin/agv_wifi_update/smart_agv/build/smart_agv/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/jetson_orin/agv_wifi_update/smart_agv/install/smart_agv/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/jetson_orin/agv_wifi_update/smart_agv/build/smart_agv/build --no-deps symlink_data
+[7.956s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/jetson_orin/agv_wifi_update/smart_agv/build/ds4drv' returned '1': PYTHONPATH=/home/jetson_orin/agv_wifi_update/smart_agv/build/ds4drv/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/jetson_orin/agv_wifi_update/smart_agv/install/ds4drv/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/jetson_orin/agv_wifi_update/smart_agv/build/ds4drv/build --no-deps
+[28.750s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:closing loop
+[28.751s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:loop closed
+[28.751s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete finished with '1'
+[28.751s] DEBUG:colcon.colcon_core.event_reactor:joining thread
+[28.774s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.terminal_notifier': Not used on non-Darwin systems
+[28.774s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.win32': Not used on non-Windows systems
+[28.775s] INFO:colcon.colcon_notification.desktop_notification:Sending desktop notification using 'notify2'
+[28.825s] DEBUG:colcon.colcon_core.event_reactor:joined thread
+[28.826s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/jetson_orin/agv_wifi_update/smart_agv/install/local_setup.ps1'
+[28.830s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/jetson_orin/agv_wifi_update/smart_agv/install/_local_setup_util_ps1.py'
+[28.838s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/jetson_orin/agv_wifi_update/smart_agv/install/setup.ps1'
+[28.846s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/jetson_orin/agv_wifi_update/smart_agv/install/local_setup.sh'
+[28.849s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/jetson_orin/agv_wifi_update/smart_agv/install/_local_setup_util_sh.py'
+[28.851s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/jetson_orin/agv_wifi_update/smart_agv/install/setup.sh'
+[28.859s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/jetson_orin/agv_wifi_update/smart_agv/install/local_setup.bash'
+[28.862s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/jetson_orin/agv_wifi_update/smart_agv/install/setup.bash'
+[28.872s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/jetson_orin/agv_wifi_update/smart_agv/install/local_setup.zsh'
+[28.874s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/jetson_orin/agv_wifi_update/smart_agv/install/setup.zsh'

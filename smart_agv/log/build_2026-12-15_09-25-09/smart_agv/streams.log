@@ -1,0 +1,22 @@
+[1.796s] Invoking command in '/home/jetson_orin/agv_wifi_update/smart_agv/build/smart_agv': PYTHONPATH=/home/jetson_orin/agv_wifi_update/smart_agv/build/smart_agv/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/jetson_orin/agv_wifi_update/smart_agv/install/smart_agv/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/jetson_orin/agv_wifi_update/smart_agv/build/smart_agv/build --no-deps symlink_data
+[2.615s] running develop
+[3.123s] running egg_info
+[3.123s] writing smart_agv.egg-info/PKG-INFO
+[3.124s] writing dependency_links to smart_agv.egg-info/dependency_links.txt
+[3.125s] writing entry points to smart_agv.egg-info/entry_points.txt
+[3.125s] writing requirements to smart_agv.egg-info/requires.txt
+[3.125s] writing top-level names to smart_agv.egg-info/top_level.txt
+[3.130s] reading manifest file 'smart_agv.egg-info/SOURCES.txt'
+[3.132s] writing manifest file 'smart_agv.egg-info/SOURCES.txt'
+[3.137s] running build_ext
+[3.138s] Creating /home/jetson_orin/agv_wifi_update/smart_agv/install/smart_agv/lib/python3.10/site-packages/smart-agv.egg-link (link to .)
+[3.139s] Installing can_setup script to /home/jetson_orin/agv_wifi_update/smart_agv/install/smart_agv/lib/smart_agv
+[3.140s] Installing ps4_controller script to /home/jetson_orin/agv_wifi_update/smart_agv/install/smart_agv/lib/smart_agv
+[3.140s] Installing test script to /home/jetson_orin/agv_wifi_update/smart_agv/install/smart_agv/lib/smart_agv
+[3.141s] Installing vesc_control script to /home/jetson_orin/agv_wifi_update/smart_agv/install/smart_agv/lib/smart_agv
+[3.141s] Installing vesc_diff_drive script to /home/jetson_orin/agv_wifi_update/smart_agv/install/smart_agv/lib/smart_agv
+[3.141s] Installing web_control script to /home/jetson_orin/agv_wifi_update/smart_agv/install/smart_agv/lib/smart_agv
+[3.142s] 
+[3.142s] Installed /home/jetson_orin/agv_wifi_update/smart_agv/build/smart_agv
+[3.142s] running symlink_data
+[3.236s] Invoked command in '/home/jetson_orin/agv_wifi_update/smart_agv/build/smart_agv' returned '0': PYTHONPATH=/home/jetson_orin/agv_wifi_update/smart_agv/build/smart_agv/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/jetson_orin/agv_wifi_update/smart_agv/install/smart_agv/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/jetson_orin/agv_wifi_update/smart_agv/build/smart_agv/build --no-deps symlink_data

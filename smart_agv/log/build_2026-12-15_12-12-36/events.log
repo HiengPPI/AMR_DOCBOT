@@ -1,0 +1,284 @@
+[0.000000] (-) TimerEvent: {}
+[0.001064] (-) JobUnselected: {'identifier': 'ds4drv'}
+[0.001388] (-) JobUnselected: {'identifier': 'serial'}
+[0.001724] (-) JobUnselected: {'identifier': 'sllidar_ros2'}
+[0.001840] (-) JobUnselected: {'identifier': 'smart_agv'}
+[0.002030] (-) JobUnselected: {'identifier': 'smart_agv_lidar'}
+[0.002128] (-) JobUnselected: {'identifier': 'yesense_interface'}
+[0.002201] (yesense_std_ros2) JobQueued: {'identifier': 'yesense_std_ros2', 'dependencies': OrderedDict([('serial', '/home/jetson_orin/agv_wifi_update/smart_agv/install/serial'), ('yesense_interface', '/home/jetson_orin/agv_wifi_update/smart_agv/install/yesense_interface')])}
+[0.002286] (yesense_std_ros2) JobStarted: {'identifier': 'yesense_std_ros2'}
+[0.042045] (yesense_std_ros2) JobProgress: {'identifier': 'yesense_std_ros2', 'progress': 'cmake'}
+[0.043654] (yesense_std_ros2) JobProgress: {'identifier': 'yesense_std_ros2', 'progress': 'build'}
+[0.045771] (yesense_std_ros2) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/jetson_orin/agv_wifi_update/smart_agv/build/yesense_std_ros2', '--', '-j6', '-l6'], 'cwd': '/home/jetson_orin/agv_wifi_update/smart_agv/build/yesense_std_ros2', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'jetson_orin'), ('XDG_SESSION_TYPE', 'x11'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/home/jetson_orin/agv_wifi_update/smart_agv/install/yesense_interface/lib:/home/jetson_orin/agv_wifi_update/smart_agv/install/serial/lib:/home/jetson_orin/PPI_WS/install/yesense_interface/lib:/home/jetson_orin/PPI_WS/install/yahboom_web_savmap_interfaces/lib:/home/jetson_orin/PPI_WS/install/serial/lib:/home/jetson_orin/PPI_WS/install/ds4_driver_msgs/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/aarch64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/jetson_orin'), ('OLDPWD', '/home/jetson_orin'), ('DESKTOP_SESSION', 'ubuntu'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('SYSTEMD_EXEC_PID', '2762'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('IM_CONFIG_PHASE', '1'), ('COLCON_PREFIX_PATH', '/home/jetson_orin/agv_wifi_update/smart_agv/install:/home/jetson_orin/abu_r2_ws/install:/home/jetson_orin/abu_r1_robot/install:/home/jetson_orin/abu2026_ws/install:/home/jetson_orin/PPI_WS/install:/home/jetson_orin/yahboomcar_ws/install'), ('ROS_DISTRO', 'humble'), ('GTK_IM_MODULE', 'ibus'), ('LOGNAME', 'jetson_orin'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'jetson_orin'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('WINDOWPATH', '2'), ('PATH', '/opt/ros/humble/bin:/home/jetson_orin/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin'), ('SESSION_MANAGER', 'local/orin3:@/tmp/.ICE-unix/2733,unix/orin3:/tmp/.ICE-unix/2733'), ('XDG_MENU_PREFIX', 'gnome-'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/c2ec7bc3_0dc4_43ad_ba65_13306b70268e'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':1'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/gdm/Xauthority'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('GNOME_TERMINAL_SERVICE', ':1.96'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/home/jetson_orin/agv_wifi_update/smart_agv/install/yesense_std_ros2:/home/jetson_orin/agv_wifi_update/smart_agv/install/yesense_interface:/home/jetson_orin/agv_wifi_update/smart_agv/install/serial:/home/jetson_orin/agv_wifi_update/smart_agv/install/smart_agv:/home/jetson_orin/agv_wifi_update/smart_agv/install/sllidar_ros2:/home/jetson_orin/abu_r2_ws/install/r2_robot:/home/jetson_orin/abu_r1_robot/install/abu_r1_robot:/home/jetson_orin/abu2026_ws/install/abu_vision:/home/jetson_orin/abu2026_ws/install/abu_teleop_link:/home/jetson_orin/abu2026_ws/install/abu_sensor_fusion:/home/jetson_orin/abu2026_ws/install/abu_encoder:/home/jetson_orin/abu2026_ws/install/abu_can_motor:/home/jetson_orin/abu2026_ws/install/abu_arm_control:/home/jetson_orin/abu2026_ws/install/abu_msgs:/home/jetson_orin/PPI_WS/install/yesense_std_ros2:/home/jetson_orin/PPI_WS/install/yesense_interface:/home/jetson_orin/PPI_WS/install/yahboomcar_serial_comm:/home/jetson_orin/PPI_WS/install/yahboomcar_nav:/home/jetson_orin/PPI_WS/install/yahboomcar_multi:/home/jetson_orin/PPI_WS/install/yahboomcar_laser:/home/jetson_orin/PPI_WS/install/yahboomcar_description:/home/jetson_orin/PPI_WS/install/yahboomcar_ctrl:/home/jetson_orin/PPI_WS/install/yahboomcar_bringup:/home/jetson_orin/PPI_WS/install/yahboomcar_base_node:/home/jetson_orin/PPI_WS/install/yahboom_web_savmap_interfaces:/home/jetson_orin/PPI_WS/install/yahboom_app_save_map:/home/jetson_orin/PPI_WS/install/serial:/home/jetson_orin/PPI_WS/install/rplidar_ros:/home/jetson_orin/PPI_WS/install/robot_pose_publisher_ros2:/home/jetson_orin/PPI_WS/install/laserscan_to_point_publisher:/home/jetson_orin/PPI_WS/install/ds4_driver:/home/jetson_orin/PPI_WS/install/ds4_driver_msgs:/home/jetson_orin/yahboomcar_ws/install/yahboomcar_serial_comm:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('GPG_AGENT_INFO', '/run/user/1000/gnupg/S.gpg-agent:0:1'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/jetson_orin/agv_wifi_update/smart_agv/build/yesense_std_ros2'), ('LC_ALL', 'en_US.UTF-8'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/'), ('PYTHONPATH', '/home/jetson_orin/agv_wifi_update/smart_agv/install/yesense_interface/local/lib/python3.10/dist-packages:/home/jetson_orin/agv_wifi_update/smart_agv/build/smart_agv:/home/jetson_orin/agv_wifi_update/smart_agv/install/smart_agv/lib/python3.10/site-packages:/home/jetson_orin/abu_r2_ws/install/r2_robot/lib/python3.10/site-packages:/home/jetson_orin/abu_r1_robot/install/abu_r1_robot/lib/python3.10/site-packages:/home/jetson_orin/abu2026_ws/install/abu_vision/lib/python3.10/site-packages:/home/jetson_orin/abu2026_ws/build/abu_teleop_link:/home/jetson_orin/abu2026_ws/install/abu_teleop_link/lib/python3.10/site-packages:/home/jetson_orin/abu2026_ws/build/abu_sensor_fusion:/home/jetson_orin/abu2026_ws/install/abu_sensor_fusion/lib/python3.10/site-packages:/home/jetson_orin/abu2026_ws/build/abu_encoder:/home/jetson_orin/abu2026_ws/install/abu_encoder/lib/python3.10/site-packages:/home/jetson_orin/abu2026_ws/build/abu_can_motor:/home/jetson_orin/abu2026_ws/install/abu_can_motor/lib/python3.10/site-packages:/home/jetson_orin/abu2026_ws/build/abu_arm_control:/home/jetson_orin/abu2026_ws/install/abu_arm_control/lib/python3.10/site-packages:/home/jetson_orin/PPI_WS/install/yesense_interface/local/lib/python3.10/dist-packages:/home/jetson_orin/PPI_WS/install/yahboomcar_serial_comm/lib/python3.10/site-packages:/home/jetson_orin/PPI_WS/build/yahboomcar_nav:/home/jetson_orin/PPI_WS/install/yahboomcar_nav/lib/python3.10/site-packages:/home/jetson_orin/PPI_WS/build/yahboomcar_multi:/home/jetson_orin/PPI_WS/install/yahboomcar_multi/lib/python3.10/site-packages:/home/jetson_orin/PPI_WS/build/yahboomcar_laser:/home/jetson_orin/PPI_WS/install/yahboomcar_laser/lib/python3.10/site-packages:/home/jetson_orin/PPI_WS/build/yahboomcar_description:/home/jetson_orin/PPI_WS/install/yahboomcar_description/lib/python3.10/site-packages:/home/jetson_orin/PPI_WS/build/yahboomcar_ctrl:/home/jetson_orin/PPI_WS/install/yahboomcar_ctrl/lib/python3.10/site-packages:/home/jetson_orin/PPI_WS/install/yahboomcar_bringup/lib/python3.10/site-packages:/home/jetson_orin/PPI_WS/install/yahboom_web_savmap_interfaces/local/lib/python3.10/dist-packages:/home/jetson_orin/PPI_WS/build/yahboom_app_save_map:/home/jetson_orin/PPI_WS/install/yahboom_app_save_map/lib/python3.10/site-packages:/home/jetson_orin/PPI_WS/install/laserscan_to_point_publisher/lib/python3.10/site-packages:/home/jetson_orin/PPI_WS/install/ds4_driver/local/lib/python3.10/dist-packages:/home/jetson_orin/PPI_WS/install/ds4_driver_msgs/local/lib/python3.10/dist-packages:/home/jetson_orin/yahboomcar_ws/build/yahboomcar_serial_comm:/home/jetson_orin/yahboomcar_ws/install/yahboomcar_serial_comm/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/home/jetson_orin/agv_wifi_update/smart_agv/install/yesense_interface:/home/jetson_orin/agv_wifi_update/smart_agv/install/serial:/home/jetson_orin/agv_wifi_update/smart_agv/install/yesense_std_ros2:/home/jetson_orin/agv_wifi_update/smart_agv/install/sllidar_ros2:/home/jetson_orin/abu2026_ws/install/abu_msgs:/home/jetson_orin/PPI_WS/install/yesense_std_ros2:/home/jetson_orin/PPI_WS/install/yesense_interface:/home/jetson_orin/PPI_WS/install/yahboomcar_base_node:/home/jetson_orin/PPI_WS/install/yahboom_web_savmap_interfaces:/home/jetson_orin/PPI_WS/install/serial:/home/jetson_orin/PPI_WS/install/rplidar_ros:/home/jetson_orin/PPI_WS/install/robot_pose_publisher_ros2:/home/jetson_orin/PPI_WS/install/ds4_driver:/home/jetson_orin/PPI_WS/install/ds4_driver_msgs:/home/jetson_orin/agv_wifi_update/smart_agv/install/smart_agv:/home/jetson_orin/abu_r2_ws/install/r2_robot:/home/jetson_orin/abu_r1_robot/install/abu_r1_robot:/home/jetson_orin/abu2026_ws/install/abu_vision:/home/jetson_orin/abu2026_ws/install/abu_teleop_link:/home/jetson_orin/abu2026_ws/install/abu_sensor_fusion:/home/jetson_orin/abu2026_ws/install/abu_encoder:/home/jetson_orin/abu2026_ws/install/abu_can_motor:/home/jetson_orin/abu2026_ws/install/abu_arm_control:/home/jetson_orin/PPI_WS/install/yahboomcar_serial_comm:/home/jetson_orin/PPI_WS/install/yahboomcar_nav:/home/jetson_orin/PPI_WS/install/yahboomcar_multi:/home/jetson_orin/PPI_WS/install/yahboomcar_laser:/home/jetson_orin/PPI_WS/install/yahboomcar_description:/home/jetson_orin/PPI_WS/install/yahboomcar_ctrl:/home/jetson_orin/PPI_WS/install/yahboomcar_bringup:/home/jetson_orin/PPI_WS/install/yahboom_app_save_map:/home/jetson_orin/PPI_WS/install/laserscan_to_point_publisher:/home/jetson_orin/yahboomcar_ws/install/yahboomcar_serial_comm:/opt/ros/humble')]), 'shell': False}
+[0.099213] (-) TimerEvent: {}
+[0.163344] (yesense_std_ros2) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target yesense_node_publisher\x1b[0m\n'}
+[0.194353] (yesense_std_ros2) StdoutLine: {'line': b'[ 33%] Built target yesense_node_subscriber\n'}
+[0.199344] (-) TimerEvent: {}
+[0.213831] (yesense_std_ros2) StdoutLine: {'line': b'[ 50%] \x1b[32mBuilding CXX object CMakeFiles/yesense_node_publisher.dir/src/yesense_node.cpp.o\x1b[0m\n'}
+[0.299538] (-) TimerEvent: {}
+[0.400212] (-) TimerEvent: {}
+[0.500896] (-) TimerEvent: {}
+[0.601588] (-) TimerEvent: {}
+[0.702511] (-) TimerEvent: {}
+[0.803235] (-) TimerEvent: {}
+[0.903907] (-) TimerEvent: {}
+[1.004600] (-) TimerEvent: {}
+[1.105321] (-) TimerEvent: {}
+[1.206030] (-) TimerEvent: {}
+[1.306743] (-) TimerEvent: {}
+[1.407476] (-) TimerEvent: {}
+[1.508181] (-) TimerEvent: {}
+[1.608919] (-) TimerEvent: {}
+[1.709697] (-) TimerEvent: {}
+[1.810503] (-) TimerEvent: {}
+[1.911221] (-) TimerEvent: {}
+[2.011924] (-) TimerEvent: {}
+[2.112618] (-) TimerEvent: {}
+[2.213329] (-) TimerEvent: {}
+[2.314065] (-) TimerEvent: {}
+[2.415007] (-) TimerEvent: {}
+[2.515712] (-) TimerEvent: {}
+[2.616409] (-) TimerEvent: {}
+[2.717112] (-) TimerEvent: {}
+[2.818232] (-) TimerEvent: {}
+[2.920168] (-) TimerEvent: {}
+[3.020959] (-) TimerEvent: {}
+[3.121656] (-) TimerEvent: {}
+[3.222378] (-) TimerEvent: {}
+[3.323091] (-) TimerEvent: {}
+[3.423932] (-) TimerEvent: {}
+[3.524785] (-) TimerEvent: {}
+[3.625668] (-) TimerEvent: {}
+[3.726545] (-) TimerEvent: {}
+[3.827435] (-) TimerEvent: {}
+[3.928269] (-) TimerEvent: {}
+[4.029146] (-) TimerEvent: {}
+[4.129983] (-) TimerEvent: {}
+[4.230790] (-) TimerEvent: {}
+[4.331512] (-) TimerEvent: {}
+[4.432264] (-) TimerEvent: {}
+[4.533003] (-) TimerEvent: {}
+[4.633692] (-) TimerEvent: {}
+[4.734404] (-) TimerEvent: {}
+[4.835414] (-) TimerEvent: {}
+[4.936244] (-) TimerEvent: {}
+[5.037115] (-) TimerEvent: {}
+[5.137973] (-) TimerEvent: {}
+[5.238838] (-) TimerEvent: {}
+[5.339730] (-) TimerEvent: {}
+[5.440584] (-) TimerEvent: {}
+[5.541324] (-) TimerEvent: {}
+[5.642155] (-) TimerEvent: {}
+[5.743042] (-) TimerEvent: {}
+[5.843893] (-) TimerEvent: {}
+[5.944745] (-) TimerEvent: {}
+[6.045837] (-) TimerEvent: {}
+[6.146861] (-) TimerEvent: {}
+[6.247938] (-) TimerEvent: {}
+[6.348805] (-) TimerEvent: {}
+[6.450276] (-) TimerEvent: {}
+[6.551100] (-) TimerEvent: {}
+[6.652091] (-) TimerEvent: {}
+[6.752927] (-) TimerEvent: {}
+[6.853746] (-) TimerEvent: {}
+[6.954620] (-) TimerEvent: {}
+[7.055772] (-) TimerEvent: {}
+[7.156601] (-) TimerEvent: {}
+[7.257431] (-) TimerEvent: {}
+[7.358270] (-) TimerEvent: {}
+[7.459134] (-) TimerEvent: {}
+[7.559951] (-) TimerEvent: {}
+[7.660776] (-) TimerEvent: {}
+[7.761806] (-) TimerEvent: {}
+[7.862633] (-) TimerEvent: {}
+[7.963481] (-) TimerEvent: {}
+[8.064334] (-) TimerEvent: {}
+[8.165055] (-) TimerEvent: {}
+[8.265772] (-) TimerEvent: {}
+[8.366598] (-) TimerEvent: {}
+[8.467547] (-) TimerEvent: {}
+[8.568403] (-) TimerEvent: {}
+[8.669260] (-) TimerEvent: {}
+[8.770093] (-) TimerEvent: {}
+[8.870959] (-) TimerEvent: {}
+[8.971792] (-) TimerEvent: {}
+[9.072619] (-) TimerEvent: {}
+[9.173342] (-) TimerEvent: {}
+[9.274172] (-) TimerEvent: {}
+[9.375049] (-) TimerEvent: {}
+[9.475897] (-) TimerEvent: {}
+[9.576737] (-) TimerEvent: {}
+[9.677563] (-) TimerEvent: {}
+[9.778429] (-) TimerEvent: {}
+[9.879319] (-) TimerEvent: {}
+[9.980034] (-) TimerEvent: {}
+[10.080877] (-) TimerEvent: {}
+[10.181696] (-) TimerEvent: {}
+[10.282643] (-) TimerEvent: {}
+[10.383483] (-) TimerEvent: {}
+[10.484312] (-) TimerEvent: {}
+[10.585121] (-) TimerEvent: {}
+[10.685935] (-) TimerEvent: {}
+[10.786771] (-) TimerEvent: {}
+[10.887616] (-) TimerEvent: {}
+[10.988299] (-) TimerEvent: {}
+[11.089031] (-) TimerEvent: {}
+[11.189875] (-) TimerEvent: {}
+[11.290722] (-) TimerEvent: {}
+[11.391743] (-) TimerEvent: {}
+[11.492579] (-) TimerEvent: {}
+[11.593406] (-) TimerEvent: {}
+[11.694239] (-) TimerEvent: {}
+[11.795078] (-) TimerEvent: {}
+[11.895922] (-) TimerEvent: {}
+[11.996771] (-) TimerEvent: {}
+[12.097591] (-) TimerEvent: {}
+[12.198379] (-) TimerEvent: {}
+[12.299257] (-) TimerEvent: {}
+[12.400112] (-) TimerEvent: {}
+[12.501113] (-) TimerEvent: {}
+[12.601941] (-) TimerEvent: {}
+[12.702752] (-) TimerEvent: {}
+[12.803620] (-) TimerEvent: {}
+[12.904465] (-) TimerEvent: {}
+[13.005317] (-) TimerEvent: {}
+[13.106182] (-) TimerEvent: {}
+[13.207009] (-) TimerEvent: {}
+[13.307718] (-) TimerEvent: {}
+[13.408549] (-) TimerEvent: {}
+[13.509383] (-) TimerEvent: {}
+[13.610264] (-) TimerEvent: {}
+[13.711093] (-) TimerEvent: {}
+[13.811900] (-) TimerEvent: {}
+[13.912727] (-) TimerEvent: {}
+[14.013547] (-) TimerEvent: {}
+[14.114362] (-) TimerEvent: {}
+[14.215191] (-) TimerEvent: {}
+[14.315925] (-) TimerEvent: {}
+[14.416627] (-) TimerEvent: {}
+[14.517473] (-) TimerEvent: {}
+[14.618280] (-) TimerEvent: {}
+[14.719097] (-) TimerEvent: {}
+[14.819903] (-) TimerEvent: {}
+[14.920713] (-) TimerEvent: {}
+[15.021494] (-) TimerEvent: {}
+[15.122206] (-) TimerEvent: {}
+[15.223102] (-) TimerEvent: {}
+[15.323923] (-) TimerEvent: {}
+[15.424638] (-) TimerEvent: {}
+[15.525413] (-) TimerEvent: {}
+[15.626254] (-) TimerEvent: {}
+[15.727072] (-) TimerEvent: {}
+[15.827891] (-) TimerEvent: {}
+[15.928707] (-) TimerEvent: {}
+[16.029550] (-) TimerEvent: {}
+[16.130348] (-) TimerEvent: {}
+[16.231088] (-) TimerEvent: {}
+[16.331907] (-) TimerEvent: {}
+[16.432714] (-) TimerEvent: {}
+[16.533542] (-) TimerEvent: {}
+[16.634364] (-) TimerEvent: {}
+[16.735266] (-) TimerEvent: {}
+[16.836074] (-) TimerEvent: {}
+[16.936891] (-) TimerEvent: {}
+[17.037716] (-) TimerEvent: {}
+[17.138527] (-) TimerEvent: {}
+[17.239364] (-) TimerEvent: {}
+[17.340064] (-) TimerEvent: {}
+[17.440878] (-) TimerEvent: {}
+[17.541707] (-) TimerEvent: {}
+[17.642517] (-) TimerEvent: {}
+[17.743381] (-) TimerEvent: {}
+[17.844233] (-) TimerEvent: {}
+[17.945069] (-) TimerEvent: {}
+[18.045903] (-) TimerEvent: {}
+[18.146744] (-) TimerEvent: {}
+[18.247632] (-) TimerEvent: {}
+[18.348442] (-) TimerEvent: {}
+[18.449156] (-) TimerEvent: {}
+[18.549991] (-) TimerEvent: {}
+[18.650806] (-) TimerEvent: {}
+[18.751650] (-) TimerEvent: {}
+[18.852470] (-) TimerEvent: {}
+[18.953306] (-) TimerEvent: {}
+[19.054271] (-) TimerEvent: {}
+[19.155176] (-) TimerEvent: {}
+[19.255992] (-) TimerEvent: {}
+[19.356808] (-) TimerEvent: {}
+[19.457597] (-) TimerEvent: {}
+[19.558290] (-) TimerEvent: {}
+[19.659074] (-) TimerEvent: {}
+[19.759890] (-) TimerEvent: {}
+[19.860707] (-) TimerEvent: {}
+[19.961509] (-) TimerEvent: {}
+[20.062335] (-) TimerEvent: {}
+[20.163176] (-) TimerEvent: {}
+[20.263983] (-) TimerEvent: {}
+[20.364807] (-) TimerEvent: {}
+[20.465604] (-) TimerEvent: {}
+[20.566334] (-) TimerEvent: {}
+[20.667099] (-) TimerEvent: {}
+[20.767904] (-) TimerEvent: {}
+[20.868655] (-) TimerEvent: {}
+[20.969469] (-) TimerEvent: {}
+[21.070289] (-) TimerEvent: {}
+[21.171120] (-) TimerEvent: {}
+[21.271791] (-) TimerEvent: {}
+[21.372472] (-) TimerEvent: {}
+[21.473153] (-) TimerEvent: {}
+[21.573822] (-) TimerEvent: {}
+[21.674526] (-) TimerEvent: {}
+[21.775256] (-) TimerEvent: {}
+[21.875906] (-) TimerEvent: {}
+[21.976560] (-) TimerEvent: {}
+[22.077264] (-) TimerEvent: {}
+[22.177927] (-) TimerEvent: {}
+[22.278598] (-) TimerEvent: {}
+[22.379284] (-) TimerEvent: {}
+[22.480000] (-) TimerEvent: {}
+[22.580822] (-) TimerEvent: {}
+[22.681545] (-) TimerEvent: {}
+[22.782270] (-) TimerEvent: {}
+[22.883018] (-) TimerEvent: {}
+[22.930974] (yesense_std_ros2) StdoutLine: {'line': b'[ 66%] \x1b[32m\x1b[1mLinking CXX executable yesense_node_publisher\x1b[0m\n'}
+[22.983200] (-) TimerEvent: {}
+[23.083872] (-) TimerEvent: {}
+[23.184558] (-) TimerEvent: {}
+[23.285320] (-) TimerEvent: {}
+[23.386081] (-) TimerEvent: {}
+[23.486841] (-) TimerEvent: {}
+[23.587593] (-) TimerEvent: {}
+[23.688361] (-) TimerEvent: {}
+[23.789074] (-) TimerEvent: {}
+[23.889786] (-) TimerEvent: {}
+[23.990510] (-) TimerEvent: {}
+[24.062556] (yesense_std_ros2) StdoutLine: {'line': b'[100%] Built target yesense_node_publisher\n'}
+[24.091133] (yesense_std_ros2) CommandEnded: {'returncode': 0}
+[24.092677] (-) TimerEvent: {}
+[24.094078] (yesense_std_ros2) JobProgress: {'identifier': 'yesense_std_ros2', 'progress': 'install'}
+[24.114024] (yesense_std_ros2) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/jetson_orin/agv_wifi_update/smart_agv/build/yesense_std_ros2'], 'cwd': '/home/jetson_orin/agv_wifi_update/smart_agv/build/yesense_std_ros2', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'jetson_orin'), ('XDG_SESSION_TYPE', 'x11'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/home/jetson_orin/agv_wifi_update/smart_agv/install/yesense_interface/lib:/home/jetson_orin/agv_wifi_update/smart_agv/install/serial/lib:/home/jetson_orin/PPI_WS/install/yesense_interface/lib:/home/jetson_orin/PPI_WS/install/yahboom_web_savmap_interfaces/lib:/home/jetson_orin/PPI_WS/install/serial/lib:/home/jetson_orin/PPI_WS/install/ds4_driver_msgs/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/aarch64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/jetson_orin'), ('OLDPWD', '/home/jetson_orin'), ('DESKTOP_SESSION', 'ubuntu'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('SYSTEMD_EXEC_PID', '2762'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('IM_CONFIG_PHASE', '1'), ('COLCON_PREFIX_PATH', '/home/jetson_orin/agv_wifi_update/smart_agv/install:/home/jetson_orin/abu_r2_ws/install:/home/jetson_orin/abu_r1_robot/install:/home/jetson_orin/abu2026_ws/install:/home/jetson_orin/PPI_WS/install:/home/jetson_orin/yahboomcar_ws/install'), ('ROS_DISTRO', 'humble'), ('GTK_IM_MODULE', 'ibus'), ('LOGNAME', 'jetson_orin'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'jetson_orin'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('WINDOWPATH', '2'), ('PATH', '/opt/ros/humble/bin:/home/jetson_orin/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin'), ('SESSION_MANAGER', 'local/orin3:@/tmp/.ICE-unix/2733,unix/orin3:/tmp/.ICE-unix/2733'), ('XDG_MENU_PREFIX', 'gnome-'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/c2ec7bc3_0dc4_43ad_ba65_13306b70268e'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':1'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/gdm/Xauthority'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('GNOME_TERMINAL_SERVICE', ':1.96'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/home/jetson_orin/agv_wifi_update/smart_agv/install/yesense_std_ros2:/home/jetson_orin/agv_wifi_update/smart_agv/install/yesense_interface:/home/jetson_orin/agv_wifi_update/smart_agv/install/serial:/home/jetson_orin/agv_wifi_update/smart_agv/install/smart_agv:/home/jetson_orin/agv_wifi_update/smart_agv/install/sllidar_ros2:/home/jetson_orin/abu_r2_ws/install/r2_robot:/home/jetson_orin/abu_r1_robot/install/abu_r1_robot:/home/jetson_orin/abu2026_ws/install/abu_vision:/home/jetson_orin/abu2026_ws/install/abu_teleop_link:/home/jetson_orin/abu2026_ws/install/abu_sensor_fusion:/home/jetson_orin/abu2026_ws/install/abu_encoder:/home/jetson_orin/abu2026_ws/install/abu_can_motor:/home/jetson_orin/abu2026_ws/install/abu_arm_control:/home/jetson_orin/abu2026_ws/install/abu_msgs:/home/jetson_orin/PPI_WS/install/yesense_std_ros2:/home/jetson_orin/PPI_WS/install/yesense_interface:/home/jetson_orin/PPI_WS/install/yahboomcar_serial_comm:/home/jetson_orin/PPI_WS/install/yahboomcar_nav:/home/jetson_orin/PPI_WS/install/yahboomcar_multi:/home/jetson_orin/PPI_WS/install/yahboomcar_laser:/home/jetson_orin/PPI_WS/install/yahboomcar_description:/home/jetson_orin/PPI_WS/install/yahboomcar_ctrl:/home/jetson_orin/PPI_WS/install/yahboomcar_bringup:/home/jetson_orin/PPI_WS/install/yahboomcar_base_node:/home/jetson_orin/PPI_WS/install/yahboom_web_savmap_interfaces:/home/jetson_orin/PPI_WS/install/yahboom_app_save_map:/home/jetson_orin/PPI_WS/install/serial:/home/jetson_orin/PPI_WS/install/rplidar_ros:/home/jetson_orin/PPI_WS/install/robot_pose_publisher_ros2:/home/jetson_orin/PPI_WS/install/laserscan_to_point_publisher:/home/jetson_orin/PPI_WS/install/ds4_driver:/home/jetson_orin/PPI_WS/install/ds4_driver_msgs:/home/jetson_orin/yahboomcar_ws/install/yahboomcar_serial_comm:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('GPG_AGENT_INFO', '/run/user/1000/gnupg/S.gpg-agent:0:1'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/jetson_orin/agv_wifi_update/smart_agv/build/yesense_std_ros2'), ('LC_ALL', 'en_US.UTF-8'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/'), ('PYTHONPATH', '/home/jetson_orin/agv_wifi_update/smart_agv/install/yesense_interface/local/lib/python3.10/dist-packages:/home/jetson_orin/agv_wifi_update/smart_agv/build/smart_agv:/home/jetson_orin/agv_wifi_update/smart_agv/install/smart_agv/lib/python3.10/site-packages:/home/jetson_orin/abu_r2_ws/install/r2_robot/lib/python3.10/site-packages:/home/jetson_orin/abu_r1_robot/install/abu_r1_robot/lib/python3.10/site-packages:/home/jetson_orin/abu2026_ws/install/abu_vision/lib/python3.10/site-packages:/home/jetson_orin/abu2026_ws/build/abu_teleop_link:/home/jetson_orin/abu2026_ws/install/abu_teleop_link/lib/python3.10/site-packages:/home/jetson_orin/abu2026_ws/build/abu_sensor_fusion:/home/jetson_orin/abu2026_ws/install/abu_sensor_fusion/lib/python3.10/site-packages:/home/jetson_orin/abu2026_ws/build/abu_encoder:/home/jetson_orin/abu2026_ws/install/abu_encoder/lib/python3.10/site-packages:/home/jetson_orin/abu2026_ws/build/abu_can_motor:/home/jetson_orin/abu2026_ws/install/abu_can_motor/lib/python3.10/site-packages:/home/jetson_orin/abu2026_ws/build/abu_arm_control:/home/jetson_orin/abu2026_ws/install/abu_arm_control/lib/python3.10/site-packages:/home/jetson_orin/PPI_WS/install/yesense_interface/local/lib/python3.10/dist-packages:/home/jetson_orin/PPI_WS/install/yahboomcar_serial_comm/lib/python3.10/site-packages:/home/jetson_orin/PPI_WS/build/yahboomcar_nav:/home/jetson_orin/PPI_WS/install/yahboomcar_nav/lib/python3.10/site-packages:/home/jetson_orin/PPI_WS/build/yahboomcar_multi:/home/jetson_orin/PPI_WS/install/yahboomcar_multi/lib/python3.10/site-packages:/home/jetson_orin/PPI_WS/build/yahboomcar_laser:/home/jetson_orin/PPI_WS/install/yahboomcar_laser/lib/python3.10/site-packages:/home/jetson_orin/PPI_WS/build/yahboomcar_description:/home/jetson_orin/PPI_WS/install/yahboomcar_description/lib/python3.10/site-packages:/home/jetson_orin/PPI_WS/build/yahboomcar_ctrl:/home/jetson_orin/PPI_WS/install/yahboomcar_ctrl/lib/python3.10/site-packages:/home/jetson_orin/PPI_WS/install/yahboomcar_bringup/lib/python3.10/site-packages:/home/jetson_orin/PPI_WS/install/yahboom_web_savmap_interfaces/local/lib/python3.10/dist-packages:/home/jetson_orin/PPI_WS/build/yahboom_app_save_map:/home/jetson_orin/PPI_WS/install/yahboom_app_save_map/lib/python3.10/site-packages:/home/jetson_orin/PPI_WS/install/laserscan_to_point_publisher/lib/python3.10/site-packages:/home/jetson_orin/PPI_WS/install/ds4_driver/local/lib/python3.10/dist-packages:/home/jetson_orin/PPI_WS/install/ds4_driver_msgs/local/lib/python3.10/dist-packages:/home/jetson_orin/yahboomcar_ws/build/yahboomcar_serial_comm:/home/jetson_orin/yahboomcar_ws/install/yahboomcar_serial_comm/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/home/jetson_orin/agv_wifi_update/smart_agv/install/yesense_interface:/home/jetson_orin/agv_wifi_update/smart_agv/install/serial:/home/jetson_orin/agv_wifi_update/smart_agv/install/yesense_std_ros2:/home/jetson_orin/agv_wifi_update/smart_agv/install/sllidar_ros2:/home/jetson_orin/abu2026_ws/install/abu_msgs:/home/jetson_orin/PPI_WS/install/yesense_std_ros2:/home/jetson_orin/PPI_WS/install/yesense_interface:/home/jetson_orin/PPI_WS/install/yahboomcar_base_node:/home/jetson_orin/PPI_WS/install/yahboom_web_savmap_interfaces:/home/jetson_orin/PPI_WS/install/serial:/home/jetson_orin/PPI_WS/install/rplidar_ros:/home/jetson_orin/PPI_WS/install/robot_pose_publisher_ros2:/home/jetson_orin/PPI_WS/install/ds4_driver:/home/jetson_orin/PPI_WS/install/ds4_driver_msgs:/home/jetson_orin/agv_wifi_update/smart_agv/install/smart_agv:/home/jetson_orin/abu_r2_ws/install/r2_robot:/home/jetson_orin/abu_r1_robot/install/abu_r1_robot:/home/jetson_orin/abu2026_ws/install/abu_vision:/home/jetson_orin/abu2026_ws/install/abu_teleop_link:/home/jetson_orin/abu2026_ws/install/abu_sensor_fusion:/home/jetson_orin/abu2026_ws/install/abu_encoder:/home/jetson_orin/abu2026_ws/install/abu_can_motor:/home/jetson_orin/abu2026_ws/install/abu_arm_control:/home/jetson_orin/PPI_WS/install/yahboomcar_serial_comm:/home/jetson_orin/PPI_WS/install/yahboomcar_nav:/home/jetson_orin/PPI_WS/install/yahboomcar_multi:/home/jetson_orin/PPI_WS/install/yahboomcar_laser:/home/jetson_orin/PPI_WS/install/yahboomcar_description:/home/jetson_orin/PPI_WS/install/yahboomcar_ctrl:/home/jetson_orin/PPI_WS/install/yahboomcar_bringup:/home/jetson_orin/PPI_WS/install/yahboom_app_save_map:/home/jetson_orin/PPI_WS/install/laserscan_to_point_publisher:/home/jetson_orin/yahboomcar_ws/install/yahboomcar_serial_comm:/opt/ros/humble')]), 'shell': False}
+[24.133133] (yesense_std_ros2) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[24.133942] (yesense_std_ros2) StdoutLine: {'line': b'-- Execute custom install script\n'}
+[24.135077] (yesense_std_ros2) StdoutLine: {'line': b'-- Up-to-date symlink: /home/jetson_orin/agv_wifi_update/smart_agv/install/yesense_std_ros2/share/yesense_std_ros2/launch/yesense_node.launch.py\n'}
+[24.135829] (yesense_std_ros2) StdoutLine: {'line': b'-- Up-to-date symlink: /home/jetson_orin/agv_wifi_update/smart_agv/install/yesense_std_ros2/share/yesense_std_ros2/config/yesense_config.yaml\n'}
+[24.136580] (yesense_std_ros2) StdoutLine: {'line': b'-- Up-to-date symlink: /home/jetson_orin/agv_wifi_update/smart_agv/install/yesense_std_ros2/lib/yesense_std_ros2/yesense_node_publisher\n'}
+[24.136992] (yesense_std_ros2) StdoutLine: {'line': b'-- Up-to-date symlink: /home/jetson_orin/agv_wifi_update/smart_agv/install/yesense_std_ros2/lib/yesense_std_ros2/yesense_node_subscriber\n'}
+[24.137350] (yesense_std_ros2) StdoutLine: {'line': b'-- Up-to-date symlink: /home/jetson_orin/agv_wifi_update/smart_agv/install/yesense_std_ros2/share/ament_index/resource_index/package_run_dependencies/yesense_std_ros2\n'}
+[24.137691] (yesense_std_ros2) StdoutLine: {'line': b'-- Up-to-date symlink: /home/jetson_orin/agv_wifi_update/smart_agv/install/yesense_std_ros2/share/ament_index/resource_index/parent_prefix_path/yesense_std_ros2\n'}
+[24.138028] (yesense_std_ros2) StdoutLine: {'line': b'-- Up-to-date symlink: /home/jetson_orin/agv_wifi_update/smart_agv/install/yesense_std_ros2/share/yesense_std_ros2/environment/ament_prefix_path.sh\n'}
+[24.138368] (yesense_std_ros2) StdoutLine: {'line': b'-- Up-to-date symlink: /home/jetson_orin/agv_wifi_update/smart_agv/install/yesense_std_ros2/share/yesense_std_ros2/environment/ament_prefix_path.dsv\n'}
+[24.138749] (yesense_std_ros2) StdoutLine: {'line': b'-- Up-to-date symlink: /home/jetson_orin/agv_wifi_update/smart_agv/install/yesense_std_ros2/share/yesense_std_ros2/environment/path.sh\n'}
+[24.139154] (yesense_std_ros2) StdoutLine: {'line': b'-- Up-to-date symlink: /home/jetson_orin/agv_wifi_update/smart_agv/install/yesense_std_ros2/share/yesense_std_ros2/environment/path.dsv\n'}
+[24.139432] (yesense_std_ros2) StdoutLine: {'line': b'-- Up-to-date symlink: /home/jetson_orin/agv_wifi_update/smart_agv/install/yesense_std_ros2/share/yesense_std_ros2/local_setup.bash\n'}
+[24.140006] (yesense_std_ros2) StdoutLine: {'line': b'-- Up-to-date symlink: /home/jetson_orin/agv_wifi_update/smart_agv/install/yesense_std_ros2/share/yesense_std_ros2/local_setup.sh\n'}
+[24.140432] (yesense_std_ros2) StdoutLine: {'line': b'-- Up-to-date symlink: /home/jetson_orin/agv_wifi_update/smart_agv/install/yesense_std_ros2/share/yesense_std_ros2/local_setup.zsh\n'}
+[24.140729] (yesense_std_ros2) StdoutLine: {'line': b'-- Up-to-date symlink: /home/jetson_orin/agv_wifi_update/smart_agv/install/yesense_std_ros2/share/yesense_std_ros2/local_setup.dsv\n'}
+[24.141002] (yesense_std_ros2) StdoutLine: {'line': b'-- Symlinking: /home/jetson_orin/agv_wifi_update/smart_agv/install/yesense_std_ros2/share/yesense_std_ros2/package.dsv\n'}
+[24.161226] (yesense_std_ros2) StdoutLine: {'line': b'-- Up-to-date symlink: /home/jetson_orin/agv_wifi_update/smart_agv/install/yesense_std_ros2/share/ament_index/resource_index/packages/yesense_std_ros2\n'}
+[24.162326] (yesense_std_ros2) StdoutLine: {'line': b'-- Up-to-date symlink: /home/jetson_orin/agv_wifi_update/smart_agv/install/yesense_std_ros2/share/yesense_std_ros2/cmake/yesense_std_ros2Config.cmake\n'}
+[24.162684] (yesense_std_ros2) StdoutLine: {'line': b'-- Up-to-date symlink: /home/jetson_orin/agv_wifi_update/smart_agv/install/yesense_std_ros2/share/yesense_std_ros2/cmake/yesense_std_ros2Config-version.cmake\n'}
+[24.163070] (yesense_std_ros2) StdoutLine: {'line': b'-- Up-to-date symlink: /home/jetson_orin/agv_wifi_update/smart_agv/install/yesense_std_ros2/share/yesense_std_ros2/package.xml\n'}
+[24.166625] (yesense_std_ros2) CommandEnded: {'returncode': 0}
+[24.192962] (-) TimerEvent: {}
+[24.236127] (yesense_std_ros2) JobEnded: {'identifier': 'yesense_std_ros2', 'rc': 0}
+[24.237969] (-) EventReactorShutdown: {}

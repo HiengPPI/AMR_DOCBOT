@@ -1,0 +1,1 @@
+prepend-non-duplicate;PYTHONPATH;/home/jetson_orin/agv_wifi_update/smart_agv/build/smart_agv_lidar

@@ -1,0 +1,1 @@
+/home/jetson_orin/agv_wifi_update/smart_agv/src/yesense_interface/msg/GnssPos.msg

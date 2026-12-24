@@ -1,0 +1,3175 @@
+
+<!doctype html>
+<html lang="en">
+
+<head>
+
+<meta charset="utf-8">
+<meta name="viewport"
+      content="width=device-width, initial-scale=1, viewport-fit=cover">
+
+<title>RoboCAM Smart AGV V2.3.1</title>
+
+<style>
+
+/* =========================================
+   1. THEME
+   ========================================= */
+
+:root {
+    color-scheme: dark;
+
+    --bg: #0b1320;
+    --panel: #121f30;
+    --line: #2b4057;
+    --text: #edf5ff;
+    --muted: #a0b3c7;
+    --blue: #51c6f4;
+    --green: #58d9a5;
+    --red: #f6757e;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font: 15px system-ui, sans-serif;
+}
+
+main {
+    max-width: 1100px;
+    margin: auto;
+    padding: 18px;
+    padding-bottom: 30px;
+}
+
+h1 {
+    font-size: 25px;
+    margin: 4px 0;
+}
+
+h2 {
+    font-size: 18px;
+    margin: 0 0 14px;
+}
+
+small, .muted {
+    color: var(--muted);
+}
+
+button, input {
+    font: inherit;
+}
+
+button {
+    background: #21374e;
+    color: var(--text);
+    border: 1px solid var(--line);
+    border-radius: 11px;
+    padding: 12px;
+    cursor: pointer;
+    font-weight: 650;
+    touch-action: manipulation;
+
+    transition:
+        background .15s,
+        border-color .15s,
+        opacity .15s;
+}
+
+button:disabled {
+    opacity: .45;
+    cursor: default;
+}
+
+button:not(:disabled):active {
+    filter: brightness(1.2);
+}
+
+.row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    flex-wrap: wrap;
+}
+
+.panel {
+    background: var(--panel);
+    border: 1px solid var(--line);
+    border-radius: 16px;
+    padding: 18px;
+    margin: 12px 0;
+}
+
+.primary {
+    background: #135675;
+    border-color: #278fb7;
+}
+
+.ok {
+    color: var(--green);
+}
+
+.bad {
+    color: var(--red);
+}
+
+.status {
+    font-size: 13px;
+    white-space: nowrap;
+}
+
+.note {
+    min-height: 1.5em;
+    color: var(--muted);
+    font-size: 13px;
+    margin-top: 8px;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+}
+
+[hidden] {
+    display: none !important;
+}
+
+/* =========================================
+   2. HEADER AND TABS
+   ========================================= */
+
+.header-actions {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+#rotateScreen {
+    background: #21374e;
+    color: var(--blue);
+    border-color: #397a99;
+    padding: 10px 14px;
+    font-size: 13px;
+}
+
+.tabs {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 8px;
+    margin-top: 16px;
+}
+
+.tabs button.active {
+    background: #135675;
+    border-color: var(--blue);
+    color: white;
+}
+
+.operator {
+    padding: 12px 18px;
+}
+
+/* =========================================
+   3. MANUAL CONTROL LAYOUT
+   ========================================= */
+
+.manual-grid {
+    display: grid;
+
+    grid-template-columns:
+        minmax(0, 1fr)
+        minmax(0, 1fr);
+
+    grid-template-areas:
+        "left right"
+        "settings settings";
+
+    gap: 14px;
+    align-items: center;
+}
+
+.left-card {
+    grid-area: left;
+}
+
+.right-card {
+    grid-area: right;
+}
+
+.settings-card {
+    grid-area: settings;
+}
+
+.stickcard {
+    text-align: center;
+    background: #0b1625;
+    border: 1px solid var(--line);
+    border-radius: 15px;
+    padding: 14px;
+    min-width: 0;
+}
+
+.settings-card {
+    background: #0b1625;
+    border: 1px solid var(--line);
+    border-radius: 15px;
+    padding: 14px;
+    min-width: 0;
+}
+
+/* =========================================
+   4. JOYSTICK DESIGN
+   ========================================= */
+
+.stick {
+    position: relative;
+
+    width: min(100%, 220px);
+    aspect-ratio: 1;
+
+    margin: 14px auto;
+
+    border: 2px solid #425b75;
+    border-radius: 50%;
+
+    background: radial-gradient(
+        circle,
+        #20374d 0%,
+        #142539 55%,
+        #0b1625 100%
+    );
+
+    touch-action: none;
+    user-select: none;
+    -webkit-user-select: none;
+    overscroll-behavior: contain;
+}
+
+.stick::after {
+    content: '';
+    position: absolute;
+    inset: 12%;
+    border: 1px solid #39526a;
+    border-radius: 50%;
+    pointer-events: none;
+}
+
+.guide {
+    position: absolute;
+    inset: 50% 12% auto;
+    height: 1px;
+    background: #425b75;
+    pointer-events: none;
+}
+
+.vertical .guide {
+    inset: 12% auto 12% 50%;
+    height: auto;
+    width: 1px;
+}
+
+.knob {
+    position: absolute;
+
+    left: 50%;
+    top: 50%;
+
+    width: 31%;
+    aspect-ratio: 1;
+
+    border-radius: 50%;
+    border: 2px solid #75c8ec;
+
+    background: linear-gradient(
+        150deg,
+        #5594be,
+        #1d4869
+    );
+
+    box-shadow: 0 5px 18px #0006;
+
+    transform: translate(-50%, -50%);
+
+    z-index: 2;
+    pointer-events: none;
+}
+
+.stick.disabled {
+    opacity: .42;
+}
+
+.stick:not(.disabled) {
+    cursor: grab;
+}
+
+.stick.held {
+    cursor: grabbing;
+    border-color: var(--blue);
+    box-shadow: 0 0 18px #51c6f420;
+}
+
+.axis-value {
+    color: var(--blue);
+    font-size: 19px;
+    font-weight: bold;
+    margin-top: 8px;
+    font-variant-numeric: tabular-nums;
+}
+
+/* =========================================
+   5. SPEED SETTINGS
+   ========================================= */
+
+.speed-value {
+    color: var(--blue);
+    font-weight: bold;
+    font-variant-numeric: tabular-nums;
+}
+
+input[type=range] {
+    width: 100%;
+    accent-color: var(--blue);
+    margin: 12px 0 18px;
+}
+
+.metric {
+    background: #101e30;
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    padding: 12px;
+}
+
+.metric strong {
+    display: block;
+    color: var(--blue);
+    font-size: 25px;
+    font-variant-numeric: tabular-nums;
+}
+
+/* =========================================
+   6. DIGITAL INPUT AND OUTPUT
+   ========================================= */
+
+.tile {
+    background: #0b1625;
+    border: 1px solid var(--line);
+    border-radius: 13px;
+    padding: 15px;
+}
+
+.switches {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 6px;
+    margin: 12px 0 8px;
+}
+
+.switches button {
+    min-height: 46px;
+}
+
+.selected-on {
+    background: #176c55;
+    border-color: var(--green);
+}
+
+.selected-off {
+    background: #475569;
+    border-color: #94a3b8;
+}
+
+.io-pending {
+    color: var(--blue);
+}
+
+/* =========================================
+   7. AUTO NAVIGATION
+   ========================================= */
+
+.map-placeholder {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+    min-height: 190px;
+    padding: 20px;
+
+    background: #0b1625;
+    border: 1px dashed #425b75;
+    border-radius: 12px;
+
+    text-align: center;
+    color: var(--muted);
+}
+
+/* =========================================
+   8. STOP BUTTON
+   ========================================= */
+
+.stopbar {
+    position: sticky;
+    bottom: 0;
+    z-index: 10;
+
+    background: var(--bg);
+    padding: 8px 0;
+
+    padding-bottom:
+        max(8px, env(safe-area-inset-bottom));
+}
+
+.stop {
+    background: #992b3b;
+    border-color: var(--red);
+    color: white;
+
+    width: 100%;
+    min-height: 54px;
+
+    font-size: 17px;
+    letter-spacing: .4px;
+}
+
+/* =========================================
+   9. MOBILE PORTRAIT MODE
+   ========================================= */
+
+@media (max-width: 550px) {
+
+    main {
+        padding: 10px;
+    }
+
+    h1 {
+        font-size: 19px;
+    }
+
+    h2 {
+        font-size: 16px;
+    }
+
+    .panel {
+        padding: 12px;
+    }
+
+    .manual-grid {
+        gap: 8px;
+    }
+
+    .stickcard {
+        padding: 8px;
+    }
+
+    .settings-card {
+        padding: 10px;
+    }
+
+    .stick {
+        margin: 10px auto;
+    }
+
+    .tile {
+        padding: 10px;
+    }
+
+    .grid {
+        gap: 8px;
+    }
+
+    .metric strong {
+        font-size: 22px;
+    }
+}
+
+/* =========================================
+   10. LANDSCAPE MODE
+   ========================================= */
+
+@media (orientation: landscape)
+       and (min-width: 560px) {
+
+    main {
+        max-width: 1400px;
+        padding: 8px 16px;
+    }
+
+    h1 {
+        font-size: 20px;
+    }
+
+    .panel {
+        margin: 8px 0;
+        padding: 12px;
+    }
+
+    .tabs {
+        margin-top: 8px;
+    }
+
+    .tabs button {
+        padding: 8px;
+    }
+
+    .manual-grid {
+
+        grid-template-columns:
+            minmax(0, 1fr)
+            minmax(0, 1.1fr)
+            minmax(0, 1fr);
+
+        grid-template-areas:
+            "left settings right";
+
+        align-items: center;
+        gap: 12px;
+    }
+
+    .stick {
+        width: min(100%, 38vh, 250px);
+        margin: 8px auto;
+    }
+
+    .stickcard {
+        padding: 10px;
+    }
+
+    .settings-card {
+        padding: 12px;
+    }
+
+    .metric {
+        padding: 8px;
+    }
+
+    .metric strong {
+        font-size: 20px;
+    }
+
+    input[type=range] {
+        margin: 8px 0 12px;
+    }
+
+    .stop {
+        min-height: 44px;
+        font-size: 15px;
+    }
+
+    .desktop-note {
+        display: none;
+    }
+}
+
+/* Compact smartphone landscape */
+
+@media (orientation: landscape)
+       and (max-height: 500px) {
+
+    main {
+        padding: 6px 12px;
+    }
+
+    h1 {
+        font-size: 17px;
+    }
+
+    .brand {
+        font-size: 10px;
+    }
+
+    .panel {
+        padding: 8px;
+        margin: 6px 0;
+    }
+
+    .stick {
+        width: min(100%, 31vh, 180px);
+        margin: 5px auto;
+    }
+
+    .stickcard {
+        padding: 6px;
+    }
+
+    .settings-card {
+        padding: 8px;
+    }
+
+    .note {
+        font-size: 11px;
+        margin-top: 4px;
+    }
+
+    .metric strong {
+        font-size: 18px;
+    }
+
+    .metric small {
+        font-size: 10px;
+    }
+
+    input[type=range] {
+        margin: 5px 0;
+    }
+
+    .stopbar {
+        padding-top: 4px;
+    }
+
+    .stop {
+        min-height: 40px;
+    }
+}
+
+/* =========================================
+   V2.2 LARGE LANDSCAPE JOYSTICKS
+   ========================================= */
+
+@media (orientation: landscape) {
+
+    main {
+        max-width: 100%;
+        padding: 6px 12px;
+    }
+
+    .manual-grid {
+        grid-template-columns:
+            minmax(0, 1.35fr)
+            minmax(0, 0.85fr)
+            minmax(0, 1.35fr);
+
+        grid-template-areas:
+            "left settings right";
+
+        gap: 8px;
+        align-items: center;
+    }
+
+    /* Larger joystick diameter */
+    .stick {
+        width: min(100%, 55vh, 320px);
+        margin: 5px auto;
+    }
+
+    /* Larger joystick handle */
+    .knob {
+        width: 36%;
+    }
+
+    .stickcard {
+        padding: 6px;
+        background: transparent;
+        border: none;
+    }
+
+    .settings-card {
+        padding: 8px;
+    }
+
+    .settings-card .row {
+        gap: 4px;
+        font-size: 12px;
+    }
+
+    .metric {
+        padding: 6px;
+    }
+
+    .metric strong {
+        font-size: 18px;
+    }
+
+    .axis-value {
+        font-size: 15px;
+        margin-top: 4px;
+    }
+
+    input[type=range] {
+        margin: 6px 0 10px;
+    }
+}
+
+/* Compact smartphone landscape */
+@media (orientation: landscape)
+       and (max-height: 500px) {
+
+    .stick {
+        width: min(100%, 55vh, 280px);
+        margin: 4px auto;
+    }
+
+    .panel {
+        padding: 6px;
+        margin: 4px 0;
+    }
+
+    .tabs {
+        margin-top: 4px;
+    }
+
+    .tabs button {
+        padding: 6px;
+    }
+
+    #manual h2 {
+        display: none;
+    }
+
+    .operator {
+        padding: 6px 10px;
+    }
+
+    .stop {
+        min-height: 44px;
+    }
+}
+
+/* =========================================
+   V2.3 LANDSCAPE GAME CONTROLLER LOCK
+   ========================================= */
+
+html.joy-lock,
+html.joy-lock body {
+    width: 100%;
+    height: 100%;
+    overflow: hidden !important;
+    overscroll-behavior: none;
+    touch-action: none;
+}
+
+html.joy-lock main {
+    position: fixed;
+    inset: 0;
+
+    width: 100%;
+    height: 100vh;
+    height: 100dvh;
+    max-width: none;
+
+    padding: 6px 12px;
+    padding-left: max(12px, env(safe-area-inset-left));
+    padding-right: max(12px, env(safe-area-inset-right));
+    padding-bottom: max(6px, env(safe-area-inset-bottom));
+
+    display: grid;
+
+    grid-template-rows:
+        auto
+        auto
+        auto
+        minmax(0, 1fr)
+        auto;
+
+    gap: 5px;
+
+    overflow: hidden;
+    overscroll-behavior: none;
+    user-select: none;
+    -webkit-user-select: none;
+}
+
+/* Remove unnecessary spacing */
+
+html.joy-lock .panel {
+    margin: 0;
+    padding: 6px;
+}
+
+html.joy-lock .tabs {
+    margin: 0;
+}
+
+html.joy-lock .tabs button {
+    padding: 7px;
+}
+
+html.joy-lock .desktop-note,
+html.joy-lock .brand,
+html.joy-lock header small,
+html.joy-lock #manual h2 {
+    display: none;
+}
+
+html.joy-lock h1 {
+    font-size: 17px;
+    margin: 0;
+}
+
+/* Fixed manual controller area */
+
+html.joy-lock #manual {
+    display: flex;
+    flex-direction: column;
+    min-height: 0;
+}
+
+html.joy-lock .manual-grid {
+    flex: 1;
+    min-height: 0;
+
+    grid-template-columns:
+        minmax(0, 1.35fr)
+        minmax(0, 0.85fr)
+        minmax(0, 1.35fr);
+
+    grid-template-areas:
+        "left settings right";
+
+    align-items: stretch;
+    gap: 8px;
+}
+
+/* Automatically fit large joysticks */
+
+html.joy-lock .stickcard {
+    container-type: size;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+    min-height: 0;
+    min-width: 0;
+    padding: 2px;
+}
+
+html.joy-lock .stick {
+    width: min(100%, 45vh, 320px);
+
+    /* Fit available controller height */
+    width: min(100%, max(0px, calc(100cqh - 46px)), 320px);
+
+    flex-shrink: 0;
+    margin: 3px auto;
+    touch-action: none !important;
+    overscroll-behavior: none;
+}
+
+html.joy-lock .knob {
+    width: 36%;
+    pointer-events: none;
+}
+
+html.joy-lock .stickcard .muted,
+html.joy-lock .stickcard small {
+    display: none;
+}
+
+html.joy-lock .axis-value {
+    font-size: 13px;
+    margin-top: 2px;
+}
+
+/* Compact center speed panel */
+
+html.joy-lock .settings-card {
+    align-self: center;
+    padding: 6px;
+}
+
+html.joy-lock .settings-card .row {
+    font-size: 12px;
+    gap: 3px;
+}
+
+html.joy-lock input[type=range] {
+    margin: 3px 0 6px;
+    touch-action: none;
+}
+
+html.joy-lock .metric {
+    padding: 5px;
+}
+
+html.joy-lock .metric strong {
+    font-size: 17px;
+}
+
+/* STOP always stays visible */
+
+html.joy-lock .stopbar {
+    position: relative;
+    bottom: auto;
+    padding: 0;
+    z-index: 100;
+}
+
+html.joy-lock .stop {
+    width: 100%;
+    min-height: 44px;
+    margin: 0;
+}
+
+/* Touchscreen optimization */
+
+html.joy-lock button {
+    touch-action: manipulation;
+}
+
+html.joy-lock * {
+    -webkit-tap-highlight-color: transparent;
+}
+
+/* Extra space on wider landscape phones */
+
+@media (min-width: 700px) {
+
+    html.joy-lock main {
+        grid-template-columns: 1.2fr 1fr;
+
+        grid-template-rows:
+            auto
+            auto
+            minmax(0, 1fr)
+            auto;
+    }
+
+    html.joy-lock header {
+        grid-column: 1;
+    }
+
+    html.joy-lock .tabs {
+        grid-column: 2;
+    }
+
+    html.joy-lock .operator,
+    html.joy-lock #manual,
+    html.joy-lock .stopbar {
+        grid-column: 1 / -1;
+    }
+}
+
+/* V2.3.1 compact, fixed landscape controller */
+html.joy-lock main {
+    grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr);
+    grid-template-rows: auto auto minmax(0, 1fr) auto;
+    gap: 4px;
+    padding-top: max(4px, env(safe-area-inset-top));
+}
+html.joy-lock header { grid-column: 1; grid-row: 1; gap: 4px; flex-wrap: nowrap; }
+html.joy-lock .tabs { grid-column: 2; grid-row: 1; align-self: center; gap: 4px; }
+html.joy-lock .operator { grid-column: 1 / -1; grid-row: 2; display: flex; align-items: center; gap: 8px; padding: 4px 8px; }
+html.joy-lock .operator > .row { flex: 0 0 auto; flex-wrap: nowrap; gap: 8px; }
+html.joy-lock .operator small, html.joy-lock .operator br { display: none; }
+html.joy-lock .operator .note { flex: 1; min-width: 0; margin: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; min-height: 0; }
+html.joy-lock #manual { grid-column: 1 / -1; grid-row: 3; overflow: hidden; }
+html.joy-lock .stopbar { grid-column: 1 / -1; grid-row: 4; }
+html.joy-lock .manual-grid { grid-template-rows: minmax(0, 1fr); overflow: hidden; }
+html.joy-lock .stickcard { padding: 0; justify-content: center; }
+html.joy-lock .stick { width: min(100%, max(0px, calc(100cqh - 38px)), 320px); margin: 2px auto; }
+html.joy-lock .stickcard > strong { font-size: 13px; line-height: 16px; }
+html.joy-lock .axis-value { line-height: 16px; margin: 0; }
+html.joy-lock .header-actions { gap: 4px; flex-wrap: nowrap; }
+html.joy-lock #rotateScreen, html.joy-lock #arm { padding: 6px 8px; font-size: 12px; }
+html.joy-lock .settings-card { min-height: 0; max-height: 100%; }
+@media (max-height: 500px) {
+    html.joy-lock h1 { font-size: 14px; white-space: nowrap; }
+    html.joy-lock .status { font-size: 11px; }
+    html.joy-lock .tabs button { padding: 6px 3px; font-size: 12px; }
+    html.joy-lock .settings-card { padding: 5px; }
+    html.joy-lock .settings-card .row { gap: 2px; font-size: 11px; flex-wrap: nowrap; }
+    html.joy-lock input[type=range] { display: block; margin: 2px 0 4px; }
+    html.joy-lock .settings-card .grid { gap: 4px; }
+    html.joy-lock .metric { padding: 3px; }
+    html.joy-lock .metric strong { font-size: 15px; }
+    html.joy-lock .metric small { font-size: 9px; }
+}
+@media (max-height: 320px) {
+    html.joy-lock .settings-card .metric { display: flex; align-items: center; gap: 3px; flex-wrap: wrap; }
+    html.joy-lock .metric strong { font-size: 13px; }
+    html.joy-lock .metric small:last-child { display: none; }
+}
+
+/* V2.3.2 EXTRA LARGE JOYSTICKS */
+
+html.joy-lock .manual-grid {
+
+    grid-template-columns:
+        minmax(0, 1.5fr)
+        minmax(150px, 0.85fr)
+        minmax(0, 1.5fr);
+
+    gap: 4px;
+}
+
+html.joy-lock .stick {
+
+    width: min(
+        100%,
+        max(0px, calc(100cqh - 20px)),
+        400px
+    );
+
+    margin: 2px auto;
+}
+
+/* Remove percentage label to save space */
+
+html.joy-lock .axis-value {
+    display: none;
+}
+
+/* Compact joystick title */
+
+html.joy-lock .stickcard > strong {
+    font-size: 12px;
+    line-height: 16px;
+}
+
+html.joy-lock #manual {
+    padding: 2px;
+}
+
+#devices { margin: 10px 0; border: 1px solid var(--line); border-radius: 12px; background: var(--panel); }
+#devices summary { padding: 12px; cursor: pointer; font-weight: 650; }
+#deviceCount { color: var(--muted); font-size: 13px; margin-left: 8px; }
+#streamRows { display: grid; grid-template-columns: repeat(auto-fit,minmax(138px,1fr)); gap: 7px; padding: 0 10px 10px; }
+.stream { background: var(--bg); border-radius: 8px; padding: 10px; font-size: 14px; }
+.stream span, .stream small { display: block; margin-top: 4px; color: var(--muted); }
+.stream span { font-weight: 650; }
+.stream span[data-state="Active"] { color: var(--green); }
+.stream span[data-state="Stale"] { color: #ffc36d; }
+.stream small { font-size: 12px; font-variant-numeric: tabular-nums; overflow-wrap: anywhere; }
+#devices p { color: var(--muted); margin: 0 12px 12px; font-size: 12px; }
+#streamStrip, html.joy-lock #devices { display: none; }
+html.joy-lock main { grid-template-rows: auto auto auto minmax(0, 1fr) auto; }
+html.joy-lock #streamStrip {
+    display: flex; grid-column: 1 / -1; grid-row: 2;
+    justify-content: space-evenly; gap: 3px; color: var(--muted);
+    font-size: clamp(10px, 1.5vw, 13px); white-space: nowrap;
+}
+#streamStrip [data-state="Active"] { color: var(--green); }
+#streamStrip [data-state="Stale"] { color: #ffc36d; }
+html.joy-lock .operator { grid-row: 3; }
+html.joy-lock #manual { grid-row: 4; }
+html.joy-lock .stopbar { grid-row: 5; }
+</style>
+
+</head>
+
+<body>
+
+<main>
+
+<!-- ======================================
+     HEADER
+     ====================================== -->
+
+<header class="row">
+
+    <div>
+
+        <small class="brand">
+            ROBOCAM TECH SOLUTIONS / ROBOTICS
+        </small>
+
+        <h1>Smart AGV · V2.3.1</h1>
+
+        <small>
+            ROS 2 Humble · Differential Drive
+        </small>
+
+    </div>
+
+    <div class="header-actions">
+
+        <strong id="network" class="status bad">
+            ● Offline
+        </strong>
+
+        <button id="rotateScreen">
+            ⟳ Landscape
+        </button>
+
+    </div>
+
+</header>
+<div id="streamStrip" aria-label="Device activity">Connecting…</div>
+<details id="devices" open>
+    <summary>Device activity <span id="deviceCount">Connecting…</span></summary>
+    <div id="streamRows"></div>
+    <p>Active means data arrived within the last second. Waiting means no data yet.
+       Stale means updates stopped. Rates reflect ROS messages, including simulated data.</p>
+</details>
+
+<!-- ======================================
+     CONTROL TABS
+     ====================================== -->
+
+<nav class="tabs" aria-label="Control mode">
+
+    <button data-tab="manual" class="active">
+        Manual
+    </button>
+
+    <button data-tab="auto">
+        Auto
+    </button>
+
+    <button data-tab="io">
+        I/O
+    </button>
+
+</nav>
+
+<!-- ======================================
+     GLOBAL OPERATOR CONTROL
+     ====================================== -->
+
+<section class="panel operator">
+
+    <div class="row">
+
+        <div>
+
+            <small>Operator control</small>
+            <br>
+
+            <strong id="mode">
+                DISARMED
+            </strong>
+
+        </div>
+
+        <button class="primary"
+                id="arm"
+                disabled>
+
+            Enable control
+
+        </button>
+
+    </div>
+
+    <div id="notice" class="note" role="status">
+
+        Connecting automatically...
+
+    </div>
+
+</section>
+
+<!-- ======================================
+     MANUAL TAB
+     ====================================== -->
+
+<section id="manual" class="panel">
+
+    <h2>Manual movement</h2>
+
+    <p class="muted desktop-note">
+
+        Hold and drag the joysticks to move.
+        Release to stop the corresponding axis.
+
+    </p>
+
+    <div class="manual-grid">
+
+        <!-- LEFT JOYSTICK -->
+
+        <div class="stickcard left-card">
+
+            <strong>Linear joystick</strong>
+
+            <div class="muted">
+                ↑ Forward
+            </div>
+
+            <div class="stick vertical disabled"
+                 id="left"
+                 aria-label="Linear joystick">
+
+                <div class="guide"></div>
+
+                <div class="knob"></div>
+
+            </div>
+
+            <small>↓ Reverse</small>
+
+            <div class="axis-value"
+                 id="leftValue">
+
+                0%
+
+            </div>
+
+        </div>
+
+        <!-- SPEED SETTINGS -->
+
+        <div class="settings-card">
+
+            <div class="row">
+
+                <label for="speed">
+                    Linear limit
+                </label>
+
+                <strong class="speed-value"
+                        id="speedLabel">
+
+                    0.05 m/s
+
+                </strong>
+
+            </div>
+
+            <input id="speed"
+                   type="range"
+                   min="0.05"
+                   max="0.15"
+                   step="0.01"
+                   value="0.05">
+
+            <div class="row">
+
+                <label for="turn">
+                    Angular limit
+                </label>
+
+                <strong class="speed-value"
+                        id="turnLabel">
+
+                    0.10 rad/s
+
+                </strong>
+
+            </div>
+
+            <input id="turn"
+                   type="range"
+                   min="0.10"
+                   max="0.30"
+                   step="0.01"
+                   value="0.10">
+
+            <div class="grid">
+
+                <div class="metric">
+
+                    <small>Command V</small>
+
+                    <strong id="linear">
+                        0.00
+                    </strong>
+
+                    <small>m/s</small>
+
+                </div>
+
+                <div class="metric">
+
+                    <small>Command W</small>
+
+                    <strong id="angular">
+                        0.00
+                    </strong>
+
+                    <small>rad/s</small>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- RIGHT JOYSTICK -->
+
+        <div class="stickcard right-card">
+
+            <strong>Angular joystick</strong>
+
+            <div class="muted">
+                ↶ Left / Right ↷
+            </div>
+
+            <div class="stick disabled"
+                 id="right"
+                 aria-label="Angular joystick">
+
+                <div class="guide"></div>
+
+                <div class="knob"></div>
+
+            </div>
+
+            <small>Rotation only</small>
+
+            <div class="axis-value"
+                 id="rightValue">
+
+                0%
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <p class="muted desktop-note"
+       style="font-size:12px">
+
+        V and W display commanded velocities,
+        not measured VESC feedback.
+
+    </p>
+
+</section>
+
+<!-- ======================================
+     AUTO TAB
+     ====================================== -->
+
+<section id="auto" class="panel" hidden>
+
+    <h2>Autonomous navigation</h2>
+
+    <div class="map-placeholder">
+
+        <div style="font-size:40px">
+            ◉
+        </div>
+
+        <strong>SLAM Navigation Map</strong>
+
+        <p>
+            Waiting for Nav2 integration
+        </p>
+
+    </div>
+
+    <div class="grid" style="margin-top:12px">
+
+        <div class="tile">
+
+            <small>Navigation status</small>
+
+            <p>Not configured</p>
+
+        </div>
+
+        <div class="tile">
+
+            <small>Robot position</small>
+
+            <p>Unavailable</p>
+
+        </div>
+
+        <div class="tile">
+
+            <small>Destination</small>
+
+            <p>Not selected</p>
+
+        </div>
+
+        <div class="tile">
+
+            <small>Navigation progress</small>
+
+            <p>—</p>
+
+        </div>
+
+    </div>
+
+    <div class="grid" style="margin-top:12px">
+
+        <button class="primary" disabled>
+            Start navigation
+        </button>
+
+        <button disabled>
+            Cancel goal
+        </button>
+
+    </div>
+
+    <p class="muted">
+
+        Auto mode will be connected after
+        wheel odometry, IMU, SLAM and Nav2
+        are completed.
+
+    </p>
+
+</section>
+
+<!-- ======================================
+     DIGITAL I/O TAB
+     ====================================== -->
+
+<section id="io" class="panel" hidden>
+
+    <h2>Digital inputs</h2>
+
+    <div id="inputs" class="grid"></div>
+
+    <h2 style="margin-top:22px">
+
+        Digital outputs
+
+    </h2>
+
+    <small>
+
+        Enable control to operate outputs.
+        Movement commands remain zero
+        while this tab is active.
+
+    </small>
+
+    <div id="outputs"
+         class="grid"
+         style="margin-top:12px">
+
+    </div>
+
+</section>
+
+<!-- ======================================
+     GLOBAL STOP BUTTON
+     ====================================== -->
+
+<div class="stopbar">
+
+    <button class="stop" id="stop">
+
+        ■ STOP &amp; DISARM
+
+    </button>
+
+</div>
+
+<p class="muted desktop-note"
+   style="font-size:12px">
+
+    RoboCAM Smart AGV V2.3.1 · Private Wi-Fi only ·
+    350 ms server watchdog ·
+    Physical emergency stop required.
+    Output states may remain latched on disconnect.
+
+</p>
+
+</main>
+
+<script>
+
+// ===========================================
+// 1. SYSTEM VARIABLES
+// ===========================================
+
+const $ = id => document.getElementById(id);
+
+const newSid = () => Array.from(
+
+    crypto.getRandomValues(
+        new Uint8Array(16)
+    ),
+
+    x => x.toString(16).padStart(2, '0')
+
+).join('');
+
+let sid = newSid();
+
+let tab = 'manual';
+
+let online = false;
+let armed = false;
+let busy = false;
+
+let inflight = false;
+let activePath = '';
+
+let stopPending = false;
+let armPending = false;
+let urgentDrive = false;
+
+let ioJob = null;
+
+let seq = 0;
+let lastPoll = -Infinity;
+
+let stationary = true;
+
+let requested = [
+    null, null, null, null
+];
+
+let feedback = [
+    null, null, null, null
+];
+
+const axes = {
+
+    left: {
+
+        value: 0,
+        pointer: null
+
+    },
+
+    right: {
+
+        value: 0,
+        pointer: null
+
+    }
+};
+
+// ===========================================
+// 2. CREATE DIGITAL INPUT AND OUTPUT CARDS
+// ===========================================
+
+for (let i = 0; i < 4; i++) {
+
+    $('inputs').insertAdjacentHTML(
+
+        'beforeend',
+
+        `<div class="tile row">
+
+            <strong>DI ${i + 1}</strong>
+
+            <span id="di${i}" class="muted">
+                Unknown
+            </span>
+
+        </div>`
+    );
+
+    $('outputs').insertAdjacentHTML(
+
+        'beforeend',
+
+        `<div class="tile">
+
+            <div class="row">
+
+                <strong>DO ${i + 1}</strong>
+
+                <span id="fb${i}" class="muted">
+                    Unknown
+                </span>
+
+            </div>
+
+            <div class="switches">
+
+                <button data-io="${i}"
+                        data-value="0"
+                        disabled>
+
+                    OFF
+
+                </button>
+
+                <button data-io="${i}"
+                        data-value="1"
+                        disabled>
+
+                    ON
+
+                </button>
+
+            </div>
+
+            <small id="rq${i}">
+
+                Command: —
+
+            </small>
+
+        </div>`
+    );
+}
+
+const buttons = [
+
+    ...document.querySelectorAll('[data-io]')
+
+];
+
+// ===========================================
+// 3. DISPLAY HELPERS
+// ===========================================
+
+function note(text) {
+
+    $('notice').textContent = text;
+
+}
+
+function showAxis(id) {
+
+    const a = axes[id];
+
+    const el = $(id);
+
+    const travel = el.clientWidth * .32;
+
+    const x = id === 'right'
+
+        ? -a.value * travel
+
+        : 0;
+
+    const y = id === 'left'
+
+        ? -a.value * travel
+
+        : 0;
+
+    el.querySelector('.knob')
+      .style.transform =
+
+        `translate(-50%, -50%)
+         translate(${x}px, ${y}px)`;
+
+    el.classList.toggle(
+
+        'held',
+
+        a.pointer !== null
+
+    );
+
+    $(id + 'Value').textContent =
+
+        Math.round(a.value * 100) + '%';
+
+}
+
+function clearAxes() {
+
+    for (const id of ['left', 'right']) {
+
+        const a = axes[id];
+
+        const oldPointer = a.pointer;
+
+        a.pointer = null;
+        a.value = 0;
+
+        if (
+
+            oldPointer !== null &&
+
+            $(id).hasPointerCapture(oldPointer)
+
+        ) {
+
+            $(id).releasePointerCapture(
+                oldPointer
+            );
+
+        }
+
+        showAxis(id);
+
+    }
+
+    urgentDrive = false;
+
+}
+
+function manualAllowed() {
+
+    return online &&
+           armed &&
+           tab === 'manual' &&
+           !stopPending &&
+           !document.hidden;
+
+}
+
+function render() {
+
+    $('network').textContent = online
+
+        ? '● Connected'
+
+        : '● Offline';
+
+    $('network').className =
+
+        'status ' + (online ? 'ok' : 'bad');
+
+    $('mode').textContent = armed
+
+        ? 'ENABLED'
+
+        : busy
+            ? 'IN USE'
+            : 'DISARMED';
+
+    $('mode').className =
+
+        armed ? 'ok' : '';
+
+    $('arm').disabled =
+
+        !online ||
+        armed ||
+        busy ||
+        armPending ||
+        activePath === 'arm' ||
+        stopPending ||
+        tab === 'auto' ||
+        document.hidden;
+
+    for (const id of ['left', 'right']) {
+
+        $(id).classList.toggle(
+
+            'disabled',
+
+            !manualAllowed()
+
+        );
+
+    }
+
+    for (const b of buttons) {
+
+        const i = Number(b.dataset.io);
+
+        const value =
+
+            b.dataset.value === '1';
+
+        // Do not disable output buttons
+        // during normal background heartbeats.
+
+        b.disabled =
+
+            !online ||
+            !armed ||
+            tab !== 'io' ||
+            !stationary ||
+            !!ioJob ||
+            stopPending ||
+            document.hidden;
+
+        b.classList.toggle(
+
+            'selected-on',
+
+            value && requested[i] === true
+
+        );
+
+        b.classList.toggle(
+
+            'selected-off',
+
+            !value && requested[i] === false
+
+        );
+
+    }
+}
+
+// ===========================================
+// 4. UPDATE SERVER STATUS
+// ===========================================
+
+const deviceRows = new Map();
+function showDevices(devices) {
+    if (!devices) {
+        $('deviceCount').textContent = 'Unavailable';
+        $('streamRows').replaceChildren();
+        $('streamStrip').textContent = 'Devices unavailable';
+        deviceRows.clear();
+        return;
+    }
+    if (!deviceRows.size) $('streamStrip').replaceChildren();
+    let active = 0;
+    for (const [label, stream] of Object.entries(devices)) {
+        if (!deviceRows.has(label)) {
+            const card = document.createElement('div');
+            card.className = 'stream';
+            const title = document.createElement('strong');
+            title.textContent = label;
+            const status = document.createElement('span');
+            const rate = document.createElement('small');
+            const topic = document.createElement('small');
+            topic.textContent = stream.topic;
+            card.append(title, status, rate, topic);
+            $('streamRows').append(card);
+            const badge = document.createElement('span');
+            $('streamStrip').append(badge);
+            deviceRows.set(label, {status, rate, badge});
+        }
+        const {status, rate, badge} = deviceRows.get(label);
+        if (badge.dataset.state !== stream.status) {
+            badge.dataset.state = stream.status;
+            badge.title = label + ' · ' + stream.status;
+            badge.textContent = ({Active:'● ', Stale:'! ', Waiting:'○ '})[stream.status] + label;
+        }
+        if (stream.status === 'Active') active++;
+        status.dataset.state = stream.status;
+        status.textContent = '● ' + stream.status;
+        rate.textContent = stream.age == null ? 'No messages' :
+            (stream.hz == null ? '' : stream.hz + ' Hz · ') +
+            (stream.age < 0.1 ? 'Just now' : Math.floor(stream.age * 10) / 10 + 's ago');
+    }
+    $('deviceCount').textContent = active + ' of ' + deviceRows.size + ' active';
+}
+
+function update(d, path) {
+    showDevices(d.devices);
+
+    online = true;
+
+    busy = !!d.busy;
+
+    // Only an explicit successful arm request
+    // may enable local control.
+
+    if (path === 'arm') {
+
+        armed =
+
+            !!d.ok &&
+            !!d.armed &&
+            !stopPending &&
+            tab !== 'auto' &&
+            !document.hidden;
+
+    } else {
+
+        armed =
+
+            armed &&
+            !!d.armed &&
+            !stopPending &&
+            tab !== 'auto' &&
+            !document.hidden;
+
+    }
+
+    stationary =
+
+        d.linear === 0 &&
+        d.lateral === 0 &&
+        d.angular === 0;
+
+    if (!armed) {
+
+        clearAxes();
+
+        ioJob = null;
+
+    }
+
+    requested = d.requested;
+    feedback = d.feedback;
+
+    $('linear').textContent =
+
+        Number(d.linear).toFixed(3);
+
+    $('angular').textContent =
+
+        Number(d.angular).toFixed(3);
+
+    for (let i = 0; i < 4; i++) {
+
+        for (const [id, value] of [
+
+            ['di' + i, d.inputs[i]],
+
+            ['fb' + i, feedback[i]]
+
+        ]) {
+
+            $(id).textContent =
+
+                value === null
+
+                    ? 'Unknown'
+
+                    : value
+                        ? 'ON'
+                        : 'OFF';
+
+            $(id).className =
+
+                value === true
+
+                    ? 'ok'
+
+                    : 'muted';
+
+        }
+
+        $('rq' + i).textContent =
+
+            'Command: ' +
+
+            (
+
+                requested[i] === null
+
+                    ? '—'
+
+                    : requested[i]
+                        ? 'ON'
+                        : 'OFF'
+
+            );
+
+    }
+
+    render();
+
+}
+
+// ===========================================
+// 5. HTTP COMMUNICATION
+// ===========================================
+
+async function api(path, data = {}) {
+
+    const controller = new AbortController();
+
+    const timeout = setTimeout(
+
+        () => controller.abort(),
+
+        280
+
+    );
+
+    try {
+
+        const response = await fetch(
+
+            '/api/' + path,
+
+            {
+
+                method: 'POST',
+
+                headers: {
+
+                    'Content-Type':
+                        'application/json',
+
+                    'X-AGV-Client':
+                        'web'
+
+                },
+
+                body: JSON.stringify({
+
+                    sid,
+
+                    ...data
+
+                }),
+
+                signal: controller.signal,
+
+                cache: 'no-store'
+
+            }
+        );
+
+        const result = await response.json();
+
+        if (
+
+            !response.ok &&
+
+            response.status !== 409
+
+        ) {
+
+            throw Error(
+
+                result.error ||
+
+                'Request failed'
+
+            );
+
+        }
+
+        return result;
+
+    } finally {
+
+        clearTimeout(timeout);
+
+    }
+}
+
+// ===========================================
+// 6. CONNECTION LOST
+// ===========================================
+
+function lost() {
+    showDevices(null);
+
+    online = false;
+    armed = false;
+    busy = false;
+
+    armPending = false;
+    stopPending = false;
+
+    ioJob = null;
+
+    clearAxes();
+
+    // Never automatically resume the previous
+    // operator control session.
+
+    sid = newSid();
+
+    seq = 0;
+
+    note(
+
+        'Connection lost. Wait for reconnect ' +
+
+        'and enable control again.'
+
+    );
+
+    render();
+
+}
+
+// ===========================================
+// 7. CONTROL REQUEST PROCESSOR
+// ===========================================
+
+async function pump(force = false) {
+
+    if (inflight) return;
+
+    let path;
+
+    let data = {};
+
+    // Highest priority: STOP
+
+    if (stopPending) {
+
+        path = 'stop';
+
+    }
+
+    else if (document.hidden) {
+
+        return;
+
+    }
+
+    else if (armPending) {
+
+        path = 'arm';
+
+        armPending = false;
+
+    }
+
+    else if (
+
+        armed &&
+        tab === 'io' &&
+        ioJob
+
+    ) {
+
+        path = 'output';
+
+        data = ioJob;
+
+    }
+
+    else if (armed && tab !== 'auto') {
+
+        path = 'drive';
+
+        urgentDrive = false;
+
+        data = {
+
+            seq: ++seq,
+
+            // Left joystick: linear.x
+
+            v: tab === 'manual'
+
+                ? axes.left.value *
+
+                  Number($('speed').value)
+
+                : 0,
+
+            // Two-wheel differential drive:
+            // sideways velocity must remain zero.
+
+            y: 0,
+
+            // Right joystick: angular.z
+
+            w: tab === 'manual'
+
+                ? axes.right.value *
+
+                  Number($('turn').value)
+
+                : 0
+
+        };
+
+    }
+
+    else if (
+
+        force ||
+
+        performance.now() - lastPoll >= 700
+
+    ) {
+
+        path = 'status';
+
+        lastPoll = performance.now();
+
+    }
+
+    else {
+
+        return;
+
+    }
+
+    inflight = true;
+
+    activePath = path;
+
+    render();
+
+    try {
+
+        const wasOnline = online;
+
+        const result = await api(path, data);
+
+        update(result, path);
+
+        if (path === 'arm') {
+
+            if (armed) {
+
+                note(
+
+                    'Control enabled. ' +
+
+                    'Release joysticks to stop.'
+
+                );
+
+            } else {
+
+                note('Control not enabled.');
+
+            }
+
+        }
+
+        if (path === 'output') {
+
+            ioJob = null;
+
+            note(
+
+                result.ok
+
+                    ? 'Output command accepted.'
+
+                    : 'Output command rejected.'
+
+            );
+
+        }
+
+        if (path === 'stop') {
+
+            stopPending = false;
+            armed = false;
+
+            note(
+
+                'Control stopped. ' +
+
+                'Enable again to move.'
+
+            );
+
+        }
+
+        if (
+
+            path === 'drive' &&
+
+            !result.ok
+
+        ) {
+
+            note(
+
+                'Control expired. Enable again.'
+
+            );
+
+        }
+
+        if (
+
+            path === 'status' &&
+
+            !wasOnline
+
+        ) {
+
+            note(
+
+                'Connected. Select Manual or I/O ' +
+
+                'and enable control.'
+
+            );
+
+        }
+
+    }
+
+    catch (error) {
+
+        lost();
+
+    }
+
+    finally {
+
+        inflight = false;
+
+        activePath = '';
+
+        render();
+
+        // Process pending safety or operator
+        // commands immediately.
+
+        if (
+
+            stopPending ||
+
+            armPending ||
+
+            (armed && ioJob) ||
+
+            (armed && urgentDrive)
+
+        ) {
+
+            pump();
+
+        }
+
+    }
+
+}
+
+// ===========================================
+// 8. STOP AND ARM FUNCTIONS
+// ===========================================
+
+function stop() {
+
+    clearAxes();
+
+    ioJob = null;
+
+    armPending = false;
+    armed = false;
+
+    stopPending = true;
+
+    render();
+
+    pump();
+
+}
+
+function safeDisarm() {
+
+    clearAxes();
+
+    if (
+
+        armed ||
+
+        armPending ||
+
+        activePath === 'arm'
+
+    ) {
+
+        stop();
+
+    }
+
+}
+
+$('stop').onclick = stop;
+
+$('arm').onclick = () => {
+
+    if (
+
+        !online ||
+        armed ||
+        busy ||
+        tab === 'auto' ||
+        armPending ||
+        activePath === 'arm' ||
+        stopPending ||
+        document.hidden
+
+    ) {
+
+        return;
+
+    }
+
+    clearAxes();
+
+    armPending = true;
+
+    render();
+
+    pump();
+
+};
+
+// ===========================================
+// 9. MANUAL / AUTO / I/O TAB CONTROL
+// ===========================================
+
+for (
+
+    const button of
+
+    document.querySelectorAll('[data-tab]')
+
+) {
+
+    button.onclick = () => {
+
+        const next = button.dataset.tab;
+
+        if (next === tab) return;
+
+        // Stop movement before switching modes.
+
+        safeDisarm();
+
+        tab = next;
+
+        for (
+
+            const id of
+
+            ['manual', 'auto', 'io']
+
+        ) {
+
+            $(id).hidden = id !== tab;
+
+        }
+
+        for (
+
+            const b of
+
+            document.querySelectorAll('[data-tab]')
+
+        ) {
+
+            b.classList.toggle(
+
+                'active',
+
+                b.dataset.tab === tab
+
+            );
+
+        }
+
+        clearAxes();
+
+        render();
+
+        if (tab === 'auto') {
+
+            note(
+
+                'Auto mode is reserved for Nav2.'
+
+            );
+
+        }
+
+    };
+
+}
+
+// ===========================================
+// 10. JOYSTICK CALCULATION
+// ===========================================
+
+function move(id, event) {
+
+    const a = axes[id];
+
+    const rect =
+
+        $(id).getBoundingClientRect();
+
+    const travel = rect.width * .32;
+
+    if (travel <= 0) return;
+
+    let n;
+
+    if (id === 'left') {
+
+        // Positive linear.x = forward
+
+        n = (
+
+            rect.top +
+
+            rect.height / 2 -
+
+            event.clientY
+
+        ) / travel;
+
+    } else {
+
+        // Positive angular.z = turn left
+
+        n = (
+
+            rect.left +
+
+            rect.width / 2 -
+
+            event.clientX
+
+        ) / travel;
+
+    }
+
+    // Clamp input from -1.0 to +1.0
+
+    n = Math.max(
+
+        -1,
+
+        Math.min(1, n)
+
+    );
+
+    // Joystick dead zone = 8%
+
+    a.value = Math.abs(n) < .08
+
+        ? 0
+
+        : Math.sign(n) *
+
+          (Math.abs(n) - .08) / .92;
+
+    showAxis(id);
+
+}
+
+// ===========================================
+// 11. TOUCH AND MOUSE JOYSTICK EVENTS
+// ===========================================
+
+for (const id of ['left', 'right']) {
+
+    const el = $(id);
+
+    const a = axes[id];
+
+    el.addEventListener(
+
+        'pointerdown',
+
+        event => {
+
+            if (
+
+                !manualAllowed() ||
+
+                a.pointer !== null ||
+
+                event.button !== 0
+
+            ) {
+
+                return;
+
+            }
+
+            event.preventDefault();
+
+            try {
+
+                el.setPointerCapture(
+
+                    event.pointerId
+
+                );
+
+            } catch (error) {
+
+                return;
+
+            }
+
+            a.pointer = event.pointerId;
+
+            move(id, event);
+
+            pump();
+
+        }
+
+    );
+
+    el.addEventListener(
+
+        'pointermove',
+
+        event => {
+
+            if (
+
+                a.pointer === event.pointerId &&
+
+                manualAllowed()
+
+            ) {
+
+                move(id, event);
+
+            }
+
+        }
+
+    );
+
+    // Automatically center on release.
+
+    for (const name of [
+
+        'pointerup',
+
+        'pointercancel',
+
+        'lostpointercapture'
+
+    ]) {
+
+        el.addEventListener(
+
+            name,
+
+            event => {
+
+                if (
+
+                    a.pointer !== event.pointerId
+
+                ) {
+
+                    return;
+
+                }
+
+                a.pointer = null;
+
+                a.value = 0;
+
+                showAxis(id);
+
+                // Request a new command immediately.
+
+                urgentDrive = true;
+
+                pump();
+
+            }
+
+        );
+
+    }
+
+    el.addEventListener(
+
+        'contextmenu',
+
+        event => event.preventDefault()
+
+    );
+
+}
+
+// ===========================================
+// 12. DIGITAL OUTPUT CONTROL
+// ===========================================
+
+for (const b of buttons) {
+
+    b.onclick = () => {
+
+        if (
+
+            !online ||
+            !armed ||
+            tab !== 'io' ||
+            !stationary ||
+            ioJob ||
+            stopPending ||
+            document.hidden
+
+        ) {
+
+            return;
+
+        }
+
+        ioJob = {
+
+            index: Number(b.dataset.io),
+
+            value: b.dataset.value === '1'
+
+        };
+
+        $('rq' + ioJob.index).textContent =
+
+            'Sending command...';
+
+        render();
+
+        pump();
+
+    };
+
+}
+
+// ===========================================
+// 13. SPEED ADJUSTMENT
+// ===========================================
+
+$('speed').oninput = () => {
+
+    $('speedLabel').textContent =
+
+        Number(
+
+            $('speed').value
+
+        ).toFixed(2) + ' m/s';
+
+};
+
+$('turn').oninput = () => {
+
+    $('turnLabel').textContent =
+
+        Number(
+
+            $('turn').value
+
+        ).toFixed(2) + ' rad/s';
+
+};
+
+// ===========================================
+// 14. LANDSCAPE / FULLSCREEN CONTROL
+// ===========================================
+
+const rotateButton = $('rotateScreen');
+
+function updateRotateButton() {
+
+    rotateButton.textContent =
+
+        document.fullscreenElement
+
+            ? '⤢ Exit Fullscreen'
+
+            : '⟳ Landscape';
+
+}
+
+rotateButton.onclick = async () => {
+
+    // Disarm before changing orientation.
+
+    safeDisarm();
+
+    try {
+
+        if (!document.fullscreenElement) {
+
+            // Browser fullscreen API
+
+            if (
+
+                typeof document.documentElement
+                    .requestFullscreen === 'function'
+
+            ) {
+
+                await document.documentElement
+                    .requestFullscreen();
+
+            } else {
+
+                note(
+
+                    'Please rotate your phone sideways.'
+
+                );
+
+                return;
+
+            }
+
+            // Lock screen to landscape when
+            // the browser supports it.
+
+            if (screen.orientation?.lock) {
+
+                try {
+
+                    await screen.orientation
+                        .lock('landscape');
+
+                    note(
+
+                        'Landscape enabled. ' +
+
+                        'Enable control again.'
+
+                    );
+
+                }
+
+                catch (error) {
+
+                    note(
+
+                        'Fullscreen enabled. ' +
+
+                        'Rotate your phone sideways.'
+
+                    );
+
+                }
+
+            } else {
+
+                note(
+
+                    'Fullscreen enabled. ' +
+
+                    'Rotate your phone sideways.'
+
+                );
+
+            }
+
+        } else {
+
+            // Return to normal orientation.
+
+            if (screen.orientation?.unlock) {
+
+                try {
+
+                    screen.orientation.unlock();
+
+                } catch (error) {
+
+                    // Browser controls orientation.
+
+                }
+
+            }
+
+            await document.exitFullscreen();
+
+            note(
+
+                'Normal screen mode. ' +
+
+                'Enable control again.'
+
+            );
+
+        }
+
+    }
+
+    catch (error) {
+
+        note(
+
+            'Automatic rotation is unavailable. ' +
+
+            'Enable auto-rotate on your phone.'
+
+        );
+
+    }
+
+    updateRotateButton();
+
+};
+
+document.addEventListener(
+
+    'fullscreenchange',
+
+    () => {
+
+        safeDisarm();
+
+        updateRotateButton();
+
+    }
+
+);
+
+function orientationChanged() {
+
+    // Clear joystick positions and require
+    // operator reactivation after rotation.
+
+    safeDisarm();
+
+    updateRotateButton();
+
+}
+
+if (screen.orientation?.addEventListener) {
+
+    screen.orientation.addEventListener(
+
+        'change',
+
+        orientationChanged
+
+    );
+
+}
+
+// Fallback for browsers without
+// screen.orientation support.
+
+const landscapeQuery =
+
+    window.matchMedia('(orientation: landscape)');
+
+if (landscapeQuery.addEventListener) {
+
+    landscapeQuery.addEventListener(
+
+        'change',
+
+        orientationChanged
+
+    );
+
+} else if (landscapeQuery.addListener) {
+
+    landscapeQuery.addListener(
+
+        orientationChanged
+
+    );
+
+}
+
+// Recalculate joystick positions after resize.
+
+window.addEventListener(
+
+    'resize',
+
+    () => {
+
+        showAxis('left');
+
+        showAxis('right');
+
+    }
+
+);
+
+// ===========================================
+// 15. SAFETY EVENTS
+// ===========================================
+
+window.addEventListener(
+
+    'blur',
+
+    safeDisarm
+
+);
+
+document.addEventListener(
+
+    'visibilitychange',
+
+    () => {
+
+        if (document.hidden) {
+
+            safeDisarm();
+
+        } else {
+
+            pump(true);
+
+        }
+
+    }
+
+);
+
+window.addEventListener(
+
+    'pagehide',
+
+    safeDisarm
+
+);
+
+window.addEventListener(
+
+    'offline',
+
+    lost
+
+);
+
+window.addEventListener(
+
+    'online',
+
+    () => pump(true)
+
+);
+
+// ===========================================
+// 16. AUTOMATIC COMMUNICATION
+// ===========================================
+
+// Browser heartbeat every 80 ms.
+// Python server publishes Twist at 20 Hz.
+// The existing server watchdog remains active.
+
+setInterval(
+
+    () => pump(),
+
+    80
+
+);
+
+// ===========================================
+// 17. START SYSTEM
+// ===========================================
+
+updateRotateButton();
+
+render();
+
+pump(true);
+
+// ===========================================
+// 18. AUTOMATIC LANDSCAPE JOYSTICK LOCK
+// ===========================================
+
+const joyLandscape = window.matchMedia(
+    '(orientation: landscape)'
+);
+
+function updateJoystickLock() {
+
+    // Lock only in Landscape + Manual mode
+    const locked =
+        joyLandscape.matches &&
+        tab === 'manual';
+
+    const wasLocked =
+        document.documentElement.classList
+            .contains('joy-lock');
+
+    if (locked !== wasLocked) {
+
+        // Stop and disarm before changing layout
+        safeDisarm();
+
+        document.documentElement.classList.toggle(
+            'joy-lock',
+            locked
+        );
+
+        if (locked) {
+
+            window.scrollTo(0, 0);
+
+            note(
+                'Joystick screen locked. ' +
+                'Enable control to drive.'
+            );
+
+        }
+
+    }
+
+    // Recalculate joystick geometry
+    requestAnimationFrame(() => {
+
+        showAxis('left');
+        showAxis('right');
+
+    });
+
+}
+
+// Prevent touchscreen scrolling
+document.addEventListener(
+    'touchmove',
+
+    event => {
+
+        if (
+            document.documentElement.classList
+                .contains('joy-lock')
+        ) {
+
+            // Keep native speed sliders usable
+            if (
+                event.target.closest(
+                    'input[type="range"]'
+                )
+            ) {
+                return;
+            }
+
+            if (event.cancelable) {
+                event.preventDefault();
+            }
+
+        }
+
+    },
+
+    { passive: false }
+);
+
+// Prevent accidental mouse scrolling
+document.addEventListener(
+    'wheel',
+
+    event => {
+
+        if (
+            document.documentElement.classList
+                .contains('joy-lock') &&
+            event.cancelable
+        ) {
+            event.preventDefault();
+        }
+
+    },
+
+    { passive: false }
+);
+
+// Update when switching tabs
+document.querySelectorAll('[data-tab]')
+    .forEach(button => {
+
+        button.addEventListener(
+            'click',
+            updateJoystickLock
+        );
+
+    });
+
+// Update when rotating screen
+window.addEventListener('resize', () => {
+    if (document.documentElement.classList.contains('joy-lock')) {
+        safeDisarm();
+    }
+    updateJoystickLock();
+});
+
+// Update when entering/exiting fullscreen
+document.addEventListener(
+    'fullscreenchange',
+    updateJoystickLock
+);
+
+if (joyLandscape.addEventListener) {
+
+    joyLandscape.addEventListener(
+        'change',
+        updateJoystickLock
+    );
+
+}
+
+// Initialize screen lock
+updateJoystickLock();
+
+</script>
+
+</body>
+
+</html>

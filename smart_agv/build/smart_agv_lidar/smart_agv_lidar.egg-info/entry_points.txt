@@ -1,0 +1,3 @@
+[console_scripts]
+lidar_filter = smart_agv_lidar.lidar_filter:main
+

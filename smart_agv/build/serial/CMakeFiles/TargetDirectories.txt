@@ -1,0 +1,10 @@
+/home/jetson_orin/agv_wifi_update/smart_agv/build/serial/CMakeFiles/uninstall.dir
+/home/jetson_orin/agv_wifi_update/smart_agv/build/serial/CMakeFiles/serial_uninstall.dir
+/home/jetson_orin/agv_wifi_update/smart_agv/build/serial/CMakeFiles/serial.dir
+/home/jetson_orin/agv_wifi_update/smart_agv/build/serial/CMakeFiles/test.dir
+/home/jetson_orin/agv_wifi_update/smart_agv/build/serial/CMakeFiles/edit_cache.dir
+/home/jetson_orin/agv_wifi_update/smart_agv/build/serial/CMakeFiles/rebuild_cache.dir
+/home/jetson_orin/agv_wifi_update/smart_agv/build/serial/CMakeFiles/list_install_components.dir
+/home/jetson_orin/agv_wifi_update/smart_agv/build/serial/CMakeFiles/install.dir
+/home/jetson_orin/agv_wifi_update/smart_agv/build/serial/CMakeFiles/install/local.dir
+/home/jetson_orin/agv_wifi_update/smart_agv/build/serial/CMakeFiles/install/strip.dir

@@ -1,0 +1,1 @@
+/home/jetson_orin/agv_wifi_update/smart_agv/build/yesense_interface/rosidl_cmake/rosidl_cmake-extras.cmake

@@ -1,0 +1,1 @@
+/home/jetson_orin/agv_wifi_update/smart_agv/src/smart_agv_lidar/setup.py

@@ -1,0 +1,37 @@
+[0.859s] Invoking command in '/home/jetson_orin/agv_wifi_update/smart_agv/build/sllidar_ros2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/jetson_orin/abu_r2_ws/install/r2_robot:/home/jetson_orin/abu_r1_robot/install/abu_r1_robot:/home/jetson_orin/abu2026_ws/install/abu_vision:/home/jetson_orin/abu2026_ws/install/abu_teleop_link:/home/jetson_orin/abu2026_ws/install/abu_sensor_fusion:/home/jetson_orin/abu2026_ws/install/abu_encoder:/home/jetson_orin/abu2026_ws/install/abu_can_motor:/home/jetson_orin/abu2026_ws/install/abu_arm_control:/home/jetson_orin/PPI_WS/install/yahboomcar_serial_comm:/home/jetson_orin/PPI_WS/install/yahboomcar_nav:/home/jetson_orin/PPI_WS/install/yahboomcar_multi:/home/jetson_orin/PPI_WS/install/yahboomcar_laser:/home/jetson_orin/PPI_WS/install/yahboomcar_description:/home/jetson_orin/PPI_WS/install/yahboomcar_ctrl:/home/jetson_orin/PPI_WS/install/yahboomcar_bringup:/home/jetson_orin/PPI_WS/install/yahboom_app_save_map:/home/jetson_orin/PPI_WS/install/laserscan_to_point_publisher:/home/jetson_orin/yahboomcar_ws/install/yahboomcar_serial_comm:/opt/ros/humble /usr/bin/cmake /home/jetson_orin/agv_wifi_update/smart_agv/src/sllidar_ros2 -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/jetson_orin/agv_wifi_update/smart_agv/install/sllidar_ros2
+[2.522s] -- The C compiler identification is GNU 11.4.0
+[2.523s] -- The CXX compiler identification is GNU 11.4.0
+[2.524s] -- Detecting C compiler ABI info
+[2.524s] -- Detecting C compiler ABI info - done
+[2.524s] -- Check for working C compiler: /usr/bin/cc - skipped
+[2.525s] -- Detecting C compile features
+[2.525s] -- Detecting C compile features - done
+[2.525s] -- Detecting CXX compiler ABI info
+[2.525s] -- Detecting CXX compiler ABI info - done
+[2.525s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[2.526s] -- Detecting CXX compile features
+[2.526s] -- Detecting CXX compile features - done
+[2.526s] -- Found ament_cmake: 1.3.11 (/opt/ros/humble/share/ament_cmake/cmake)
+[3.518s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[3.764s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[3.907s] -- Found rclcpp: 16.0.12 (/opt/ros/humble/share/rclcpp/cmake)
+[4.076s] -- Found rosidl_generator_c: 3.1.6 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[4.099s] -- Found rosidl_adapter: 3.1.6 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[4.131s] -- Found rosidl_generator_cpp: 3.1.6 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[4.174s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[4.238s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[4.409s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[4.424s] -- Found rmw_fastrtps_cpp: 6.2.7 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[4.670s] -- Found OpenSSL: /usr/lib/aarch64-linux-gnu/libcrypto.so (found version "3.0.2")  
+[4.753s] -- Found FastRTPS: /opt/ros/humble/include  
+[4.871s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[4.913s] -- Looking for pthread.h
+[5.083s] -- Looking for pthread.h - found
+[5.083s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+[5.260s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+[5.262s] -- Found Threads: TRUE  
+[5.429s] -- Found sensor_msgs: 4.8.0 (/opt/ros/humble/share/sensor_msgs/cmake)
+[5.528s] -- Found std_srvs: 4.8.0 (/opt/ros/humble/share/std_srvs/cmake)
+[5.776s] -- Configuring done
+[5.817s] -- Generating done
+[5.831s] -- Build files have been written to: /home/jetson_orin/agv_wifi_update/smart_agv/build/sllidar_ros2

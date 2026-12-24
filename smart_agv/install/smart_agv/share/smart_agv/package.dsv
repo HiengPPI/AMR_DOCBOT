@@ -1,0 +1,9 @@
+source;share/smart_agv/hook/pythonpath.ps1
+source;share/smart_agv/hook/pythonpath.dsv
+source;share/smart_agv/hook/pythonpath.sh
+source;share/smart_agv/hook/ament_prefix_path.ps1
+source;share/smart_agv/hook/ament_prefix_path.dsv
+source;share/smart_agv/hook/ament_prefix_path.sh
+source;../../build/smart_agv/share/smart_agv/hook/pythonpath_develop.ps1
+source;../../build/smart_agv/share/smart_agv/hook/pythonpath_develop.dsv
+source;../../build/smart_agv/share/smart_agv/hook/pythonpath_develop.sh

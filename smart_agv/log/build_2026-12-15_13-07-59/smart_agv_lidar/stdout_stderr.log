@@ -1,0 +1,22 @@
+running develop
+running egg_info
+creating smart_agv_lidar.egg-info
+writing smart_agv_lidar.egg-info/PKG-INFO
+writing dependency_links to smart_agv_lidar.egg-info/dependency_links.txt
+writing entry points to smart_agv_lidar.egg-info/entry_points.txt
+writing requirements to smart_agv_lidar.egg-info/requires.txt
+writing top-level names to smart_agv_lidar.egg-info/top_level.txt
+writing manifest file 'smart_agv_lidar.egg-info/SOURCES.txt'
+reading manifest file 'smart_agv_lidar.egg-info/SOURCES.txt'
+writing manifest file 'smart_agv_lidar.egg-info/SOURCES.txt'
+running build_ext
+Creating /home/jetson_orin/agv_wifi_update/smart_agv/install/smart_agv_lidar/lib/python3.10/site-packages/smart-agv-lidar.egg-link (link to .)
+Installing lidar_filter script to /home/jetson_orin/agv_wifi_update/smart_agv/install/smart_agv_lidar/lib/smart_agv_lidar
+
+Installed /home/jetson_orin/agv_wifi_update/smart_agv/build/smart_agv_lidar
+running symlink_data
+creating /home/jetson_orin/agv_wifi_update/smart_agv/install/smart_agv_lidar/share/ament_index
+creating /home/jetson_orin/agv_wifi_update/smart_agv/install/smart_agv_lidar/share/ament_index/resource_index
+creating /home/jetson_orin/agv_wifi_update/smart_agv/install/smart_agv_lidar/share/ament_index/resource_index/packages
+symbolically linking /home/jetson_orin/agv_wifi_update/smart_agv/build/smart_agv_lidar/resource/smart_agv_lidar -> /home/jetson_orin/agv_wifi_update/smart_agv/install/smart_agv_lidar/share/ament_index/resource_index/packages
+symbolically linking /home/jetson_orin/agv_wifi_update/smart_agv/build/smart_agv_lidar/package.xml -> /home/jetson_orin/agv_wifi_update/smart_agv/install/smart_agv_lidar/share/smart_agv_lidar

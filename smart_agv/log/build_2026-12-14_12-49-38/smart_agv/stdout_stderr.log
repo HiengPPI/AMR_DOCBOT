@@ -1,0 +1,19 @@
+running develop
+running egg_info
+writing smart_agv.egg-info/PKG-INFO
+writing dependency_links to smart_agv.egg-info/dependency_links.txt
+writing entry points to smart_agv.egg-info/entry_points.txt
+writing requirements to smart_agv.egg-info/requires.txt
+writing top-level names to smart_agv.egg-info/top_level.txt
+reading manifest file 'smart_agv.egg-info/SOURCES.txt'
+writing manifest file 'smart_agv.egg-info/SOURCES.txt'
+running build_ext
+Creating /home/jetson_orin/agv_wifi_update/smart_agv/install/smart_agv/lib/python3.10/site-packages/smart-agv.egg-link (link to .)
+Installing can_setup script to /home/jetson_orin/agv_wifi_update/smart_agv/install/smart_agv/lib/smart_agv
+Installing ps4_controller script to /home/jetson_orin/agv_wifi_update/smart_agv/install/smart_agv/lib/smart_agv
+Installing test script to /home/jetson_orin/agv_wifi_update/smart_agv/install/smart_agv/lib/smart_agv
+Installing vesc_control script to /home/jetson_orin/agv_wifi_update/smart_agv/install/smart_agv/lib/smart_agv
+Installing web_control script to /home/jetson_orin/agv_wifi_update/smart_agv/install/smart_agv/lib/smart_agv
+
+Installed /home/jetson_orin/agv_wifi_update/smart_agv/build/smart_agv
+running symlink_data

@@ -1,0 +1,1 @@
+/home/jetson_orin/agv_wifi_update/smart_agv/build/yesense_interface/rosidl_typesupport_introspection_cpp/yesense_interface/msg/detail/pos_only__rosidl_typesupport_introspection_cpp.hpp

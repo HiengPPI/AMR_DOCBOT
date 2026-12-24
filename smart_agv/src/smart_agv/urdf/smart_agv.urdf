@@ -1,0 +1,269 @@
+<robot name="smart_agv">
+  <material name="navy">
+    <color rgba="0.055 0.12 0.21 1" />
+  </material>
+  <material name="blue">
+    <color rgba="0.05 0.43 0.76 1" />
+  </material>
+  <material name="rubber">
+    <color rgba="0.08 0.09 0.11 1" />
+  </material>
+  <material name="metal">
+    <color rgba="0.58 0.68 0.76 1" />
+  </material>
+  <material name="amber">
+    <color rgba="1 0.55 0.04 1" />
+  </material>
+  <material name="mint">
+    <color rgba="0.05 0.88 0.65 1" />
+  </material>
+  <material name="white">
+    <color rgba="1 1 1 1" />
+  </material>
+  <link name="base_link" />
+  <joint name="chassis_link_joint" type="fixed">
+    <parent link="base_link" />
+    <child link="chassis_link" />
+    <origin xyz="0.000000 0.000000 0.200000" rpy="0 0 0" />
+  </joint>
+  <link name="chassis_link">
+    <visual>
+      <origin xyz="0.000000 0.000000 0.000000" rpy="0 0 0" />
+      <geometry>
+        <box size="0.500000 0.480000 0.200000" />
+      </geometry>
+      <material name="white" />
+    </visual>
+    <visual>
+      <origin xyz="0.000000 0.000000 0.016000" rpy="0 0 0" />
+      <geometry>
+        <box size="0.501000 0.481000 0.120000" />
+      </geometry>
+      <material name="white" />
+    </visual>
+    <visual>
+      <origin xyz="0.000000 0.000000 0.098000" rpy="0 0 0" />
+      <geometry>
+        <box size="0.488000 0.468000 0.005000" />
+      </geometry>
+      <material name="white" />
+    </visual>
+    <visual>
+      <origin xyz="0.250000 -0.153600 0.016000" rpy="0 0 0" />
+      <geometry>
+        <box size="0.003000 0.065000 0.018000" />
+      </geometry>
+      <material name="amber" />
+    </visual>
+    <visual>
+      <origin xyz="0.250000 0.153600 0.016000" rpy="0 0 0" />
+      <geometry>
+        <box size="0.003000 0.065000 0.018000" />
+      </geometry>
+      <material name="amber" />
+    </visual>
+    <visual>
+      <origin xyz="0.000000 0.142500 -0.112500" rpy="0 0 0" />
+      <geometry>
+        <box size="0.045000 0.015000 0.025000" />
+      </geometry>
+      <material name="metal" />
+    </visual>
+    <visual>
+      <origin xyz="0.000000 -0.142500 -0.112500" rpy="0 0 0" />
+      <geometry>
+        <box size="0.045000 0.015000 0.025000" />
+      </geometry>
+      <material name="metal" />
+    </visual>
+  </link>
+  <joint name="left_wheel_link_joint" type="fixed">
+    <parent link="base_link" />
+    <child link="left_wheel_link" />
+    <origin xyz="0.000000 0.182500 0.075000" rpy="0 0 0" />
+  </joint>
+  <link name="left_wheel_link">
+    <visual>
+      <origin xyz="0.000000 0.000000 0.000000" rpy="1.5707963267948966 0 0" />
+      <geometry>
+        <cylinder radius="0.075" length="0.06" />
+      </geometry>
+      <material name="rubber" />
+    </visual>
+    <visual>
+      <origin xyz="0.000000 0.000000 0.000000" rpy="1.5707963267948966 0 0" />
+      <geometry>
+        <cylinder radius="0.04875" length="0.063" />
+      </geometry>
+      <material name="metal" />
+    </visual>
+    <visual>
+      <origin xyz="0.000000 0.000000 0.000000" rpy="1.5707963267948966 0 0" />
+      <geometry>
+        <cylinder radius="0.027" length="0.066" />
+      </geometry>
+      <material name="blue" />
+    </visual>
+    <visual>
+      <origin xyz="0.037500 0.034000 0.000000" rpy="0 0 0" />
+      <geometry>
+        <box size="0.057000 0.003000 0.010000" />
+      </geometry>
+      <material name="amber" />
+    </visual>
+  </link>
+  <joint name="right_wheel_link_joint" type="fixed">
+    <parent link="base_link" />
+    <child link="right_wheel_link" />
+    <origin xyz="0.000000 -0.182500 0.075000" rpy="0 0 0" />
+  </joint>
+  <link name="right_wheel_link">
+    <visual>
+      <origin xyz="0.000000 0.000000 0.000000" rpy="1.5707963267948966 0 0" />
+      <geometry>
+        <cylinder radius="0.075" length="0.06" />
+      </geometry>
+      <material name="rubber" />
+    </visual>
+    <visual>
+      <origin xyz="0.000000 0.000000 0.000000" rpy="1.5707963267948966 0 0" />
+      <geometry>
+        <cylinder radius="0.04875" length="0.063" />
+      </geometry>
+      <material name="metal" />
+    </visual>
+    <visual>
+      <origin xyz="0.000000 0.000000 0.000000" rpy="1.5707963267948966 0 0" />
+      <geometry>
+        <cylinder radius="0.027" length="0.066" />
+      </geometry>
+      <material name="blue" />
+    </visual>
+    <visual>
+      <origin xyz="0.037500 -0.034000 0.000000" rpy="0 0 0" />
+      <geometry>
+        <box size="0.057000 0.003000 0.010000" />
+      </geometry>
+      <material name="amber" />
+    </visual>
+  </link>
+  <joint name="caster_front_link_joint" type="fixed">
+    <parent link="base_link" />
+    <child link="caster_front_link" />
+    <origin xyz="0.170000 0.000000 0.035000" rpy="0 0 0" />
+  </joint>
+  <link name="caster_front_link">
+    <visual>
+      <origin xyz="0.000000 0.000000 0.000000" rpy="1.5707963267948966 0 0" />
+      <geometry>
+        <cylinder radius="0.035" length="0.04" />
+      </geometry>
+      <material name="rubber" />
+    </visual>
+    <visual>
+      <origin xyz="0.000000 0.000000 0.000000" rpy="1.5707963267948966 0 0" />
+      <geometry>
+        <cylinder radius="0.0175" length="0.045" />
+      </geometry>
+      <material name="metal" />
+    </visual>
+    <visual>
+      <origin xyz="0.000000 0.000000 0.050000" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.014" length="0.03" />
+      </geometry>
+      <material name="metal" />
+    </visual>
+    <visual>
+      <origin xyz="0.000000 -0.024000 0.020500" rpy="0 0 0" />
+      <geometry>
+        <box size="0.024000 0.006000 0.041000" />
+      </geometry>
+      <material name="navy" />
+    </visual>
+    <visual>
+      <origin xyz="0.000000 0.024000 0.020500" rpy="0 0 0" />
+      <geometry>
+        <box size="0.024000 0.006000 0.041000" />
+      </geometry>
+      <material name="navy" />
+    </visual>
+  </link>
+  <joint name="caster_rear_link_joint" type="fixed">
+    <parent link="base_link" />
+    <child link="caster_rear_link" />
+    <origin xyz="-0.170000 0.000000 0.035000" rpy="0 0 0" />
+  </joint>
+  <link name="caster_rear_link">
+    <visual>
+      <origin xyz="0.000000 0.000000 0.000000" rpy="1.5707963267948966 0 0" />
+      <geometry>
+        <cylinder radius="0.035" length="0.04" />
+      </geometry>
+      <material name="rubber" />
+    </visual>
+    <visual>
+      <origin xyz="0.000000 0.000000 0.000000" rpy="1.5707963267948966 0 0" />
+      <geometry>
+        <cylinder radius="0.0175" length="0.045" />
+      </geometry>
+      <material name="metal" />
+    </visual>
+    <visual>
+      <origin xyz="0.000000 0.000000 0.050000" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.014" length="0.03" />
+      </geometry>
+      <material name="metal" />
+    </visual>
+    <visual>
+      <origin xyz="0.000000 -0.024000 0.020500" rpy="0 0 0" />
+      <geometry>
+        <box size="0.024000 0.006000 0.041000" />
+      </geometry>
+      <material name="navy" />
+    </visual>
+    <visual>
+      <origin xyz="0.000000 0.024000 0.020500" rpy="0 0 0" />
+      <geometry>
+        <box size="0.024000 0.006000 0.041000" />
+      </geometry>
+      <material name="navy" />
+    </visual>
+  </link>
+  <joint name="laser_joint" type="fixed">
+    <parent link="base_link" />
+    <child link="laser" />
+    <origin xyz="0.170000 0.000000 0.326000" rpy="0.0 0.0 3.141592653589793" />
+  </joint>
+  <link name="laser">
+    <visual>
+      <origin xyz="0.000000 0.000000 0.000000" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.038" length="0.052" />
+      </geometry>
+      <material name="rubber" />
+    </visual>
+    <visual>
+      <origin xyz="0.000000 0.000000 0.000000" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0385" length="0.006" />
+      </geometry>
+      <material name="amber" />
+    </visual>
+  </link>
+  <joint name="imu_link_joint" type="fixed">
+    <parent link="base_link" />
+    <child link="imu_link" />
+    <origin xyz="0.000000 0.000000 0.309000" rpy="0.0 0.0 0.0" />
+  </joint>
+  <link name="imu_link">
+    <visual>
+      <origin xyz="0.000000 0.000000 0.000000" rpy="0 0 0" />
+      <geometry>
+        <box size="0.055000 0.038000 0.018000" />
+      </geometry>
+      <material name="mint" />
+    </visual>
+  </link>
+</robot>

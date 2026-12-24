@@ -1,0 +1,17 @@
+[2.602s] Invoking command in '/home/jetson_orin/agv_wifi_update/smart_agv/build/smart_agv_lidar': PYTHONPATH=/home/jetson_orin/agv_wifi_update/smart_agv/build/smart_agv_lidar/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/jetson_orin/agv_wifi_update/smart_agv/install/smart_agv_lidar/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/jetson_orin/agv_wifi_update/smart_agv/build/smart_agv_lidar/build --no-deps symlink_data
+[3.302s] running develop
+[3.772s] running egg_info
+[3.772s] writing smart_agv_lidar.egg-info/PKG-INFO
+[3.773s] writing dependency_links to smart_agv_lidar.egg-info/dependency_links.txt
+[3.773s] writing entry points to smart_agv_lidar.egg-info/entry_points.txt
+[3.773s] writing requirements to smart_agv_lidar.egg-info/requires.txt
+[3.774s] writing top-level names to smart_agv_lidar.egg-info/top_level.txt
+[3.778s] reading manifest file 'smart_agv_lidar.egg-info/SOURCES.txt'
+[3.779s] writing manifest file 'smart_agv_lidar.egg-info/SOURCES.txt'
+[3.784s] running build_ext
+[3.785s] Creating /home/jetson_orin/agv_wifi_update/smart_agv/install/smart_agv_lidar/lib/python3.10/site-packages/smart-agv-lidar.egg-link (link to .)
+[3.787s] Installing lidar_filter script to /home/jetson_orin/agv_wifi_update/smart_agv/install/smart_agv_lidar/lib/smart_agv_lidar
+[3.787s] 
+[3.787s] Installed /home/jetson_orin/agv_wifi_update/smart_agv/build/smart_agv_lidar
+[3.787s] running symlink_data
+[3.882s] Invoked command in '/home/jetson_orin/agv_wifi_update/smart_agv/build/smart_agv_lidar' returned '0': PYTHONPATH=/home/jetson_orin/agv_wifi_update/smart_agv/build/smart_agv_lidar/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/jetson_orin/agv_wifi_update/smart_agv/install/smart_agv_lidar/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/jetson_orin/agv_wifi_update/smart_agv/build/smart_agv_lidar/build --no-deps symlink_data

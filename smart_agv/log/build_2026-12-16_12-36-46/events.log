@@ -1,0 +1,354 @@
+[0.000000] (-) TimerEvent: {}
+[0.001188] (-) JobUnselected: {'identifier': 'serial'}
+[0.002055] (-) JobUnselected: {'identifier': 'sllidar_ros2'}
+[0.002637] (-) JobUnselected: {'identifier': 'smart_agv_lidar'}
+[0.003017] (-) JobUnselected: {'identifier': 'yesense_interface'}
+[0.003373] (-) JobUnselected: {'identifier': 'yesense_std_ros2'}
+[0.003490] (smart_agv) JobQueued: {'identifier': 'smart_agv', 'dependencies': OrderedDict()}
+[0.004400] (smart_agv) JobStarted: {'identifier': 'smart_agv'}
+[0.099773] (-) TimerEvent: {}
+[0.200154] (-) TimerEvent: {}
+[0.300534] (-) TimerEvent: {}
+[0.401003] (-) TimerEvent: {}
+[0.501488] (-) TimerEvent: {}
+[0.602035] (-) TimerEvent: {}
+[0.702460] (-) TimerEvent: {}
+[0.803012] (-) TimerEvent: {}
+[0.903482] (-) TimerEvent: {}
+[1.003914] (-) TimerEvent: {}
+[1.104243] (-) TimerEvent: {}
+[1.204610] (-) TimerEvent: {}
+[1.305139] (-) TimerEvent: {}
+[1.405592] (-) TimerEvent: {}
+[1.506011] (-) TimerEvent: {}
+[1.606388] (-) TimerEvent: {}
+[1.706838] (-) TimerEvent: {}
+[1.807747] (-) TimerEvent: {}
+[1.908230] (-) TimerEvent: {}
+[2.008688] (-) TimerEvent: {}
+[2.109192] (-) TimerEvent: {}
+[2.209709] (-) TimerEvent: {}
+[2.310218] (-) TimerEvent: {}
+[2.410715] (-) TimerEvent: {}
+[2.511201] (-) TimerEvent: {}
+[2.611667] (-) TimerEvent: {}
+[2.712171] (-) TimerEvent: {}
+[2.812660] (-) TimerEvent: {}
+[2.913155] (-) TimerEvent: {}
+[3.013671] (-) TimerEvent: {}
+[3.114135] (-) TimerEvent: {}
+[3.214625] (-) TimerEvent: {}
+[3.315159] (-) TimerEvent: {}
+[3.415667] (-) TimerEvent: {}
+[3.516131] (-) TimerEvent: {}
+[3.616585] (-) TimerEvent: {}
+[3.717045] (-) TimerEvent: {}
+[3.817551] (-) TimerEvent: {}
+[3.918036] (-) TimerEvent: {}
+[4.018519] (-) TimerEvent: {}
+[4.119005] (-) TimerEvent: {}
+[4.219497] (-) TimerEvent: {}
+[4.319981] (-) TimerEvent: {}
+[4.420434] (-) TimerEvent: {}
+[4.520902] (-) TimerEvent: {}
+[4.621419] (-) TimerEvent: {}
+[4.721935] (-) TimerEvent: {}
+[4.822437] (-) TimerEvent: {}
+[4.922943] (-) TimerEvent: {}
+[5.023451] (-) TimerEvent: {}
+[5.123970] (-) TimerEvent: {}
+[5.224472] (-) TimerEvent: {}
+[5.324961] (-) TimerEvent: {}
+[5.425504] (-) TimerEvent: {}
+[5.526011] (-) TimerEvent: {}
+[5.626501] (-) TimerEvent: {}
+[5.726968] (-) TimerEvent: {}
+[5.827450] (-) TimerEvent: {}
+[5.927961] (-) TimerEvent: {}
+[6.028474] (-) TimerEvent: {}
+[6.128984] (-) TimerEvent: {}
+[6.229544] (-) TimerEvent: {}
+[6.330074] (-) TimerEvent: {}
+[6.430586] (-) TimerEvent: {}
+[6.531093] (-) TimerEvent: {}
+[6.631593] (-) TimerEvent: {}
+[6.732105] (-) TimerEvent: {}
+[6.832590] (-) TimerEvent: {}
+[6.933084] (-) TimerEvent: {}
+[7.033570] (-) TimerEvent: {}
+[7.134085] (-) TimerEvent: {}
+[7.234580] (-) TimerEvent: {}
+[7.335078] (-) TimerEvent: {}
+[7.435575] (-) TimerEvent: {}
+[7.536102] (-) TimerEvent: {}
+[7.636611] (-) TimerEvent: {}
+[7.737077] (-) TimerEvent: {}
+[7.837600] (-) TimerEvent: {}
+[7.938113] (-) TimerEvent: {}
+[8.038644] (-) TimerEvent: {}
+[8.139173] (-) TimerEvent: {}
+[8.239668] (-) TimerEvent: {}
+[8.340178] (-) TimerEvent: {}
+[8.440691] (-) TimerEvent: {}
+[8.541209] (-) TimerEvent: {}
+[8.641738] (-) TimerEvent: {}
+[8.742206] (-) TimerEvent: {}
+[8.842682] (-) TimerEvent: {}
+[8.943153] (-) TimerEvent: {}
+[9.043639] (-) TimerEvent: {}
+[9.144165] (-) TimerEvent: {}
+[9.244666] (-) TimerEvent: {}
+[9.345193] (-) TimerEvent: {}
+[9.445767] (-) TimerEvent: {}
+[9.546271] (-) TimerEvent: {}
+[9.646765] (-) TimerEvent: {}
+[9.747259] (-) TimerEvent: {}
+[9.847767] (-) TimerEvent: {}
+[9.948249] (-) TimerEvent: {}
+[10.048736] (-) TimerEvent: {}
+[10.149242] (-) TimerEvent: {}
+[10.249810] (-) TimerEvent: {}
+[10.350312] (-) TimerEvent: {}
+[10.450809] (-) TimerEvent: {}
+[10.551314] (-) TimerEvent: {}
+[10.651823] (-) TimerEvent: {}
+[10.752304] (-) TimerEvent: {}
+[10.852811] (-) TimerEvent: {}
+[10.953293] (-) TimerEvent: {}
+[11.053786] (-) TimerEvent: {}
+[11.154256] (-) TimerEvent: {}
+[11.254725] (-) TimerEvent: {}
+[11.355222] (-) TimerEvent: {}
+[11.455716] (-) TimerEvent: {}
+[11.556178] (-) TimerEvent: {}
+[11.656653] (-) TimerEvent: {}
+[11.757103] (-) TimerEvent: {}
+[11.857570] (-) TimerEvent: {}
+[11.958022] (-) TimerEvent: {}
+[12.058494] (-) TimerEvent: {}
+[12.159015] (-) TimerEvent: {}
+[12.259494] (-) TimerEvent: {}
+[12.360245] (-) TimerEvent: {}
+[12.461741] (-) TimerEvent: {}
+[12.562136] (-) TimerEvent: {}
+[12.662621] (-) TimerEvent: {}
+[12.763081] (-) TimerEvent: {}
+[12.863528] (-) TimerEvent: {}
+[12.963987] (-) TimerEvent: {}
+[13.064470] (-) TimerEvent: {}
+[13.164953] (-) TimerEvent: {}
+[13.265417] (-) TimerEvent: {}
+[13.365843] (-) TimerEvent: {}
+[13.466350] (-) TimerEvent: {}
+[13.566871] (-) TimerEvent: {}
+[13.667552] (-) TimerEvent: {}
+[13.768302] (-) TimerEvent: {}
+[13.869002] (-) TimerEvent: {}
+[13.969597] (-) TimerEvent: {}
+[14.070042] (-) TimerEvent: {}
+[14.170517] (-) TimerEvent: {}
+[14.270989] (-) TimerEvent: {}
+[14.371489] (-) TimerEvent: {}
+[14.471958] (-) TimerEvent: {}
+[14.572411] (-) TimerEvent: {}
+[14.672913] (-) TimerEvent: {}
+[14.773428] (-) TimerEvent: {}
+[14.873856] (-) TimerEvent: {}
+[14.974276] (-) TimerEvent: {}
+[15.074703] (-) TimerEvent: {}
+[15.175157] (-) TimerEvent: {}
+[15.275669] (-) TimerEvent: {}
+[15.376170] (-) TimerEvent: {}
+[15.476644] (-) TimerEvent: {}
+[15.577155] (-) TimerEvent: {}
+[15.677685] (-) TimerEvent: {}
+[15.778196] (-) TimerEvent: {}
+[15.878691] (-) TimerEvent: {}
+[15.979188] (-) TimerEvent: {}
+[16.079698] (-) TimerEvent: {}
+[16.180199] (-) TimerEvent: {}
+[16.280701] (-) TimerEvent: {}
+[16.381187] (-) TimerEvent: {}
+[16.481704] (-) TimerEvent: {}
+[16.582439] (-) TimerEvent: {}
+[16.682982] (-) TimerEvent: {}
+[16.783492] (-) TimerEvent: {}
+[16.884001] (-) TimerEvent: {}
+[16.984517] (-) TimerEvent: {}
+[17.085029] (-) TimerEvent: {}
+[17.185558] (-) TimerEvent: {}
+[17.286106] (-) TimerEvent: {}
+[17.386614] (-) TimerEvent: {}
+[17.487119] (-) TimerEvent: {}
+[17.587632] (-) TimerEvent: {}
+[17.688187] (-) TimerEvent: {}
+[17.788682] (-) TimerEvent: {}
+[17.889123] (-) TimerEvent: {}
+[17.989550] (-) TimerEvent: {}
+[18.089967] (-) TimerEvent: {}
+[18.190436] (-) TimerEvent: {}
+[18.290962] (-) TimerEvent: {}
+[18.391442] (-) TimerEvent: {}
+[18.491880] (-) TimerEvent: {}
+[18.592375] (-) TimerEvent: {}
+[18.692860] (-) TimerEvent: {}
+[18.793314] (-) TimerEvent: {}
+[18.893843] (-) TimerEvent: {}
+[18.994365] (-) TimerEvent: {}
+[19.094886] (-) TimerEvent: {}
+[19.195405] (-) TimerEvent: {}
+[19.295911] (-) TimerEvent: {}
+[19.396558] (-) TimerEvent: {}
+[19.497093] (-) TimerEvent: {}
+[19.597612] (-) TimerEvent: {}
+[19.698307] (-) TimerEvent: {}
+[19.798802] (-) TimerEvent: {}
+[19.899225] (-) TimerEvent: {}
+[19.999675] (-) TimerEvent: {}
+[20.100188] (-) TimerEvent: {}
+[20.200677] (-) TimerEvent: {}
+[20.301102] (-) TimerEvent: {}
+[20.401604] (-) TimerEvent: {}
+[20.502051] (-) TimerEvent: {}
+[20.602466] (-) TimerEvent: {}
+[20.702884] (-) TimerEvent: {}
+[20.803299] (-) TimerEvent: {}
+[20.903752] (-) TimerEvent: {}
+[21.004274] (-) TimerEvent: {}
+[21.104758] (-) TimerEvent: {}
+[21.205261] (-) TimerEvent: {}
+[21.305765] (-) TimerEvent: {}
+[21.406181] (-) TimerEvent: {}
+[21.506639] (-) TimerEvent: {}
+[21.607133] (-) TimerEvent: {}
+[21.707601] (-) TimerEvent: {}
+[21.808053] (-) TimerEvent: {}
+[21.908534] (-) TimerEvent: {}
+[22.008978] (-) TimerEvent: {}
+[22.109494] (-) TimerEvent: {}
+[22.210001] (-) TimerEvent: {}
+[22.310474] (-) TimerEvent: {}
+[22.410939] (-) TimerEvent: {}
+[22.511456] (-) TimerEvent: {}
+[22.611974] (-) TimerEvent: {}
+[22.712488] (-) TimerEvent: {}
+[22.812995] (-) TimerEvent: {}
+[22.913558] (-) TimerEvent: {}
+[23.014061] (-) TimerEvent: {}
+[23.114572] (-) TimerEvent: {}
+[23.215092] (-) TimerEvent: {}
+[23.315605] (-) TimerEvent: {}
+[23.416189] (-) TimerEvent: {}
+[23.516692] (-) TimerEvent: {}
+[23.617204] (-) TimerEvent: {}
+[23.717722] (-) TimerEvent: {}
+[23.818232] (-) TimerEvent: {}
+[23.918744] (-) TimerEvent: {}
+[24.019255] (-) TimerEvent: {}
+[24.119774] (-) TimerEvent: {}
+[24.220289] (-) TimerEvent: {}
+[24.320806] (-) TimerEvent: {}
+[24.421312] (-) TimerEvent: {}
+[24.521853] (-) TimerEvent: {}
+[24.622336] (-) TimerEvent: {}
+[24.722767] (-) TimerEvent: {}
+[24.823201] (-) TimerEvent: {}
+[24.923635] (-) TimerEvent: {}
+[25.024387] (-) TimerEvent: {}
+[25.124919] (-) TimerEvent: {}
+[25.225521] (-) TimerEvent: {}
+[25.326131] (-) TimerEvent: {}
+[25.426728] (-) TimerEvent: {}
+[25.527244] (-) TimerEvent: {}
+[25.627761] (-) TimerEvent: {}
+[25.728285] (-) TimerEvent: {}
+[25.828840] (-) TimerEvent: {}
+[25.929423] (-) TimerEvent: {}
+[26.029930] (-) TimerEvent: {}
+[26.130445] (-) TimerEvent: {}
+[26.231225] (-) TimerEvent: {}
+[26.331750] (-) TimerEvent: {}
+[26.432185] (-) TimerEvent: {}
+[26.532620] (-) TimerEvent: {}
+[26.633048] (-) TimerEvent: {}
+[26.733529] (-) TimerEvent: {}
+[26.834035] (-) TimerEvent: {}
+[26.934522] (-) TimerEvent: {}
+[27.034942] (-) TimerEvent: {}
+[27.135373] (-) TimerEvent: {}
+[27.235799] (-) TimerEvent: {}
+[27.336369] (-) TimerEvent: {}
+[27.437026] (-) TimerEvent: {}
+[27.537539] (-) TimerEvent: {}
+[27.638028] (-) TimerEvent: {}
+[27.738524] (-) TimerEvent: {}
+[27.839082] (-) TimerEvent: {}
+[27.939634] (-) TimerEvent: {}
+[28.040162] (-) TimerEvent: {}
+[28.140877] (-) TimerEvent: {}
+[28.241835] (-) TimerEvent: {}
+[28.342407] (-) TimerEvent: {}
+[28.443063] (-) TimerEvent: {}
+[28.543538] (-) TimerEvent: {}
+[28.644098] (-) TimerEvent: {}
+[28.744558] (-) TimerEvent: {}
+[28.845064] (-) TimerEvent: {}
+[28.945563] (-) TimerEvent: {}
+[29.046057] (-) TimerEvent: {}
+[29.146550] (-) TimerEvent: {}
+[29.247050] (-) TimerEvent: {}
+[29.347524] (-) TimerEvent: {}
+[29.448001] (-) TimerEvent: {}
+[29.548514] (-) TimerEvent: {}
+[29.649039] (-) TimerEvent: {}
+[29.749574] (-) TimerEvent: {}
+[29.850096] (-) TimerEvent: {}
+[29.950597] (-) TimerEvent: {}
+[30.032631] (smart_agv) Command: {'cmd': ['/usr/bin/python3', '-W', 'ignore:setup.py install is deprecated', '-W', 'ignore:easy_install command is deprecated', 'setup.py', 'develop', '--editable', '--build-directory', '/home/jetson_orin/agv_wifi_update/smart_agv/build/smart_agv/build', '--no-deps', 'symlink_data'], 'cwd': '/home/jetson_orin/agv_wifi_update/smart_agv/build/smart_agv', 'env': {'GJS_DEBUG_TOPICS': 'JS ERROR;JS LOG', 'LESSOPEN': '| /usr/bin/lesspipe %s', 'VSCODE_CWD': '/home/jetson_orin', 'VSCODE_ESM_ENTRYPOINT': 'vs/workbench/api/node/extensionHostProcess', 'CODEX_CI': '1', 'USER': 'jetson_orin', 'CODEX_INTERNAL_ORIGINATOR_OVERRIDE': 'codex_vscode', 'VSCODE_NLS_CONFIG': '{"userLocale":"en-us","osLocale":"en-us","resolvedLanguage":"en","defaultMessagesFile":"/usr/share/code/resources/app/out/nls.messages.json","locale":"en-us","availableLanguages":{}}', 'VSCODE_HANDLES_UNCAUGHT_ERRORS': 'true', 'XDG_SESSION_TYPE': 'x11', 'SHLVL': '0', 'LD_LIBRARY_PATH': '/home/jetson_orin/agv_wifi_update/smart_agv/install/yesense_interface/lib:/home/jetson_orin/agv_wifi_update/smart_agv/install/serial/lib:/home/jetson_orin/PPI_WS/install/yesense_interface/lib:/home/jetson_orin/PPI_WS/install/yahboom_web_savmap_interfaces/lib:/home/jetson_orin/PPI_WS/install/serial/lib:/home/jetson_orin/PPI_WS/install/ds4_driver_msgs/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/aarch64-linux-gnu:/opt/ros/humble/lib', 'HOME': '/home/jetson_orin', 'CHROME_DESKTOP': 'code.desktop', 'OLDPWD': '/home/jetson_orin/agv_wifi_update/smart_agv/src/smart_agv', 'DESKTOP_SESSION': 'ubuntu', 'VSCODE_IPC_HOOK': '/run/user/1000/vscode-d430bd75-1.12-main.sock', 'GIO_LAUNCHED_DESKTOP_FILE': '/usr/share/applications/code.desktop', 'ROS_PYTHON_VERSION': '3', 'GNOME_SHELL_SESSION_MODE': 'ubuntu', 'GTK_MODULES': 'gail:atk-bridge', 'PAGER': 'cat', 'MANAGERPID': '2349', 'LC_CTYPE': 'C.UTF-8', 'SYSTEMD_EXEC_PID': '2524', 'NO_COLOR': '1', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'COLORTERM': '', 'GIO_LAUNCHED_DESKTOP_FILE_PID': '5267', 'VSCODE_CRASH_REPORTER_PROCESS_TYPE': 'extensionHost', 'IM_CONFIG_PHASE': '1', 'COLCON_PREFIX_PATH': '/home/jetson_orin/agv_wifi_update/smart_agv/install:/home/jetson_orin/abu_r2_ws/install:/home/jetson_orin/abu_r1_robot/install:/home/jetson_orin/abu2026_ws/install:/home/jetson_orin/PPI_WS/install:/home/jetson_orin/yahboomcar_ws/install', 'CODEX_PERMISSION_PROFILE': ':workspace', 'CODEX_TOOL_CALL_ID': 'exec-ef0f0cb7-8974-4ce4-8a07-90201e741bc4', 'ROS_DISTRO': 'humble', 'GTK_IM_MODULE': 'ibus', 'LOGNAME': 'jetson_orin', 'JOURNAL_STREAM': '8:45344', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'XDG_SESSION_CLASS': 'user', 'CODEX_APPLY_PATCH_PRESERVE_LINE_ENDINGS': '1', 'RUST_LOG': 'warn', 'USERNAME': 'jetson_orin', 'TERM': 'dumb', 'GNOME_DESKTOP_SESSION_ID': 'this-is-deprecated', 'FC_FONTATIONS': '1', 'ROS_LOCALHOST_ONLY': '0', 'WINDOWPATH': '2', 'PATH': '/home/jetson_orin/.local/bin:/home/jetson_orin/.codex/tmp/arg0-linux/codex-arg0zw2Eb7:/home/jetson_orin/.local/bin:/opt/ros/humble/bin:/home/jetson_orin/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/home/jetson_orin/.vscode/extensions/openai.chatgpt-26.1209.41427-linux-arm64/bin/linux-aarch64', 'SESSION_MANAGER': 'local/orin3:@/tmp/.ICE-unix/2494,unix/orin3:/tmp/.ICE-unix/2494', 'CODEX_VERSION': '0.177.4', 'CODEX_SESSION_ID': '01a278fe-095b-7b51-858e-930b6b4dfbd4', 'INVOCATION_ID': 'a90266f956f3429f9769efbd01c9adcb', 'XDG_MENU_PREFIX': 'gnome-', 'XDG_RUNTIME_DIR': '/run/user/1000', 'GDK_BACKEND': 'x11', 'DISPLAY': ':1', 'CODEX_SANDBOX_NETWORK_DISABLED': '1', 'LANG': 'en_US.UTF-8', 'XDG_CURRENT_DESKTOP': 'ubuntu:GNOME', 'XMODIFIERS': '@im=ibus', 'GH_PAGER': 'cat', 'XDG_SESSION_DESKTOP': 'ubuntu', 'XAUTHORITY': '/run/user/1000/gdm/Xauthority', 'SSH_AGENT_LAUNCHER': 'gnome-keyring', 'SSH_AUTH_SOCK': '/run/user/1000/keyring/ssh', 'AMENT_PREFIX_PATH': '/home/jetson_orin/agv_wifi_update/smart_agv/install/yesense_std_ros2:/home/jetson_orin/agv_wifi_update/smart_agv/install/yesense_interface:/home/jetson_orin/agv_wifi_update/smart_agv/install/smart_agv_lidar:/home/jetson_orin/agv_wifi_update/smart_agv/install/smart_agv:/home/jetson_orin/agv_wifi_update/smart_agv/install/sllidar_ros2:/home/jetson_orin/agv_wifi_update/smart_agv/install/serial:/home/jetson_orin/abu_r2_ws/install/r2_robot:/home/jetson_orin/abu_r1_robot/install/abu_r1_robot:/home/jetson_orin/abu2026_ws/install/abu_vision:/home/jetson_orin/abu2026_ws/install/abu_teleop_link:/home/jetson_orin/abu2026_ws/install/abu_sensor_fusion:/home/jetson_orin/abu2026_ws/install/abu_encoder:/home/jetson_orin/abu2026_ws/install/abu_can_motor:/home/jetson_orin/abu2026_ws/install/abu_arm_control:/home/jetson_orin/abu2026_ws/install/abu_msgs:/home/jetson_orin/PPI_WS/install/yesense_std_ros2:/home/jetson_orin/PPI_WS/install/yesense_interface:/home/jetson_orin/PPI_WS/install/yahboomcar_serial_comm:/home/jetson_orin/PPI_WS/install/yahboomcar_nav:/home/jetson_orin/PPI_WS/install/yahboomcar_multi:/home/jetson_orin/PPI_WS/install/yahboomcar_laser:/home/jetson_orin/PPI_WS/install/yahboomcar_description:/home/jetson_orin/PPI_WS/install/yahboomcar_ctrl:/home/jetson_orin/PPI_WS/install/yahboomcar_bringup:/home/jetson_orin/PPI_WS/install/yahboomcar_base_node:/home/jetson_orin/PPI_WS/install/yahboom_web_savmap_interfaces:/home/jetson_orin/PPI_WS/install/yahboom_app_save_map:/home/jetson_orin/PPI_WS/install/serial:/home/jetson_orin/PPI_WS/install/rplidar_ros:/home/jetson_orin/PPI_WS/install/robot_pose_publisher_ros2:/home/jetson_orin/PPI_WS/install/laserscan_to_point_publisher:/home/jetson_orin/PPI_WS/install/ds4_driver:/home/jetson_orin/PPI_WS/install/ds4_driver_msgs:/home/jetson_orin/yahboomcar_ws/install/yahboomcar_serial_comm:/opt/ros/humble', 'SHELL': '/bin/bash', 'QT_ACCESSIBILITY': '1', 'ELECTRON_RUN_AS_NODE': '1', 'GDMSESSION': 'ubuntu', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'CODEX_THREAD_ID': '01a278fe-095b-7b51-858e-930b6b4dfbd4', 'GPG_AGENT_INFO': '/run/user/1000/gnupg/S.gpg-agent:0:1', 'GJS_DEBUG_OUTPUT': 'stderr', 'GIT_PAGER': 'cat', 'QT_IM_MODULE': 'ibus', 'PWD': '/home/jetson_orin/agv_wifi_update/smart_agv/build/smart_agv', 'LC_ALL': 'en_US.UTF-8', 'XDG_CONFIG_DIRS': '/etc/xdg/xdg-ubuntu:/etc/xdg', 'VSCODE_CODE_CACHE_PATH': '/home/jetson_orin/.config/Code/CachedData/0958016b2af9f09bb4257e0df4a95e2f90590f9f', 'XDG_DATA_DIRS': '/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/', 'PYTHONPATH': '/home/jetson_orin/agv_wifi_update/smart_agv/build/smart_agv/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/jetson_orin/agv_wifi_update/smart_agv/install/smart_agv/lib/python3.10/site-packages:/home/jetson_orin/agv_wifi_update/smart_agv/install/yesense_interface/local/lib/python3.10/dist-packages:/home/jetson_orin/agv_wifi_update/smart_agv/build/smart_agv_lidar:/home/jetson_orin/agv_wifi_update/smart_agv/install/smart_agv_lidar/lib/python3.10/site-packages:/home/jetson_orin/agv_wifi_update/smart_agv/build/smart_agv:/home/jetson_orin/agv_wifi_update/smart_agv/install/smart_agv/lib/python3.10/site-packages:/home/jetson_orin/abu_r2_ws/install/r2_robot/lib/python3.10/site-packages:/home/jetson_orin/abu_r1_robot/install/abu_r1_robot/lib/python3.10/site-packages:/home/jetson_orin/abu2026_ws/install/abu_vision/lib/python3.10/site-packages:/home/jetson_orin/abu2026_ws/build/abu_teleop_link:/home/jetson_orin/abu2026_ws/install/abu_teleop_link/lib/python3.10/site-packages:/home/jetson_orin/abu2026_ws/build/abu_sensor_fusion:/home/jetson_orin/abu2026_ws/install/abu_sensor_fusion/lib/python3.10/site-packages:/home/jetson_orin/abu2026_ws/build/abu_encoder:/home/jetson_orin/abu2026_ws/install/abu_encoder/lib/python3.10/site-packages:/home/jetson_orin/abu2026_ws/build/abu_can_motor:/home/jetson_orin/abu2026_ws/install/abu_can_motor/lib/python3.10/site-packages:/home/jetson_orin/abu2026_ws/build/abu_arm_control:/home/jetson_orin/abu2026_ws/install/abu_arm_control/lib/python3.10/site-packages:/home/jetson_orin/PPI_WS/install/yesense_interface/local/lib/python3.10/dist-packages:/home/jetson_orin/PPI_WS/install/yahboomcar_serial_comm/lib/python3.10/site-packages:/home/jetson_orin/PPI_WS/build/yahboomcar_nav:/home/jetson_orin/PPI_WS/install/yahboomcar_nav/lib/python3.10/site-packages:/home/jetson_orin/PPI_WS/build/yahboomcar_multi:/home/jetson_orin/PPI_WS/install/yahboomcar_multi/lib/python3.10/site-packages:/home/jetson_orin/PPI_WS/build/yahboomcar_laser:/home/jetson_orin/PPI_WS/install/yahboomcar_laser/lib/python3.10/site-packages:/home/jetson_orin/PPI_WS/build/yahboomcar_description:/home/jetson_orin/PPI_WS/install/yahboomcar_description/lib/python3.10/site-packages:/home/jetson_orin/PPI_WS/build/yahboomcar_ctrl:/home/jetson_orin/PPI_WS/install/yahboomcar_ctrl/lib/python3.10/site-packages:/home/jetson_orin/PPI_WS/install/yahboomcar_bringup/lib/python3.10/site-packages:/home/jetson_orin/PPI_WS/install/yahboom_web_savmap_interfaces/local/lib/python3.10/dist-packages:/home/jetson_orin/PPI_WS/build/yahboom_app_save_map:/home/jetson_orin/PPI_WS/install/yahboom_app_save_map/lib/python3.10/site-packages:/home/jetson_orin/PPI_WS/install/laserscan_to_point_publisher/lib/python3.10/site-packages:/home/jetson_orin/PPI_WS/install/ds4_driver/local/lib/python3.10/dist-packages:/home/jetson_orin/PPI_WS/install/ds4_driver_msgs/local/lib/python3.10/dist-packages:/home/jetson_orin/yahboomcar_ws/build/yahboomcar_serial_comm:/home/jetson_orin/yahboomcar_ws/install/yahboomcar_serial_comm/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages', 'COLCON': '1', 'CMAKE_PREFIX_PATH': '/home/jetson_orin/agv_wifi_update/smart_agv/install/yesense_std_ros2:/home/jetson_orin/agv_wifi_update/smart_agv/install/yesense_interface:/home/jetson_orin/agv_wifi_update/smart_agv/install/sllidar_ros2:/home/jetson_orin/agv_wifi_update/smart_agv/install/serial:/home/jetson_orin/abu2026_ws/install/abu_msgs:/home/jetson_orin/PPI_WS/install/yesense_std_ros2:/home/jetson_orin/PPI_WS/install/yesense_interface:/home/jetson_orin/PPI_WS/install/yahboomcar_base_node:/home/jetson_orin/PPI_WS/install/yahboom_web_savmap_interfaces:/home/jetson_orin/PPI_WS/install/serial:/home/jetson_orin/PPI_WS/install/rplidar_ros:/home/jetson_orin/PPI_WS/install/robot_pose_publisher_ros2:/home/jetson_orin/PPI_WS/install/ds4_driver:/home/jetson_orin/PPI_WS/install/ds4_driver_msgs', 'VSCODE_PID': '5267'}, 'shell': False}
+[30.050711] (-) TimerEvent: {}
+[30.151061] (-) TimerEvent: {}
+[30.251421] (-) TimerEvent: {}
+[30.351795] (-) TimerEvent: {}
+[30.452164] (-) TimerEvent: {}
+[30.552564] (-) TimerEvent: {}
+[30.652931] (-) TimerEvent: {}
+[30.748783] (smart_agv) StdoutLine: {'line': b'running develop\n'}
+[30.753046] (-) TimerEvent: {}
+[30.853441] (-) TimerEvent: {}
+[30.953822] (-) TimerEvent: {}
+[31.054197] (-) TimerEvent: {}
+[31.154598] (-) TimerEvent: {}
+[31.221698] (smart_agv) StdoutLine: {'line': b'running egg_info\n'}
+[31.222277] (smart_agv) StdoutLine: {'line': b'writing smart_agv.egg-info/PKG-INFO\n'}
+[31.222882] (smart_agv) StdoutLine: {'line': b'writing dependency_links to smart_agv.egg-info/dependency_links.txt\n'}
+[31.223423] (smart_agv) StdoutLine: {'line': b'writing entry points to smart_agv.egg-info/entry_points.txt\n'}
+[31.223762] (smart_agv) StdoutLine: {'line': b'writing requirements to smart_agv.egg-info/requires.txt\n'}
+[31.223928] (smart_agv) StdoutLine: {'line': b'writing top-level names to smart_agv.egg-info/top_level.txt\n'}
+[31.228736] (smart_agv) StdoutLine: {'line': b"reading manifest file 'smart_agv.egg-info/SOURCES.txt'\n"}
+[31.230721] (smart_agv) StdoutLine: {'line': b"writing manifest file 'smart_agv.egg-info/SOURCES.txt'\n"}
+[31.236236] (smart_agv) StdoutLine: {'line': b'running build_ext\n'}
+[31.236563] (smart_agv) StdoutLine: {'line': b'Creating /home/jetson_orin/agv_wifi_update/smart_agv/install/smart_agv/lib/python3.10/site-packages/smart-agv.egg-link (link to .)\n'}
+[31.238464] (smart_agv) StdoutLine: {'line': b'Installing agv_tf script to /home/jetson_orin/agv_wifi_update/smart_agv/install/smart_agv/lib/smart_agv\n'}
+[31.238967] (smart_agv) StdoutLine: {'line': b'Installing can_setup script to /home/jetson_orin/agv_wifi_update/smart_agv/install/smart_agv/lib/smart_agv\n'}
+[31.239372] (smart_agv) StdoutLine: {'line': b'Installing ps4_controller script to /home/jetson_orin/agv_wifi_update/smart_agv/install/smart_agv/lib/smart_agv\n'}
+[31.240049] (smart_agv) StdoutLine: {'line': b'Installing test script to /home/jetson_orin/agv_wifi_update/smart_agv/install/smart_agv/lib/smart_agv\n'}
+[31.240519] (smart_agv) StdoutLine: {'line': b'Installing vesc_control script to /home/jetson_orin/agv_wifi_update/smart_agv/install/smart_agv/lib/smart_agv\n'}
+[31.240844] (smart_agv) StdoutLine: {'line': b'Installing vesc_diff_drive script to /home/jetson_orin/agv_wifi_update/smart_agv/install/smart_agv/lib/smart_agv\n'}
+[31.240999] (smart_agv) StdoutLine: {'line': b'Installing web_control script to /home/jetson_orin/agv_wifi_update/smart_agv/install/smart_agv/lib/smart_agv\n'}
+[31.241471] (smart_agv) StdoutLine: {'line': b'Installing wheel_odometry script to /home/jetson_orin/agv_wifi_update/smart_agv/install/smart_agv/lib/smart_agv\n'}
+[31.241675] (smart_agv) StdoutLine: {'line': b'\n'}
+[31.241958] (smart_agv) StdoutLine: {'line': b'Installed /home/jetson_orin/agv_wifi_update/smart_agv/build/smart_agv\n'}
+[31.242284] (smart_agv) StdoutLine: {'line': b'running symlink_data\n'}
+[31.242794] (smart_agv) StdoutLine: {'line': b'creating /home/jetson_orin/agv_wifi_update/smart_agv/install/smart_agv/share/smart_agv/config\n'}
+[31.243286] (smart_agv) StdoutLine: {'line': b'symbolically linking /home/jetson_orin/agv_wifi_update/smart_agv/build/smart_agv/config/robot_dimensions.yaml -> /home/jetson_orin/agv_wifi_update/smart_agv/install/smart_agv/share/smart_agv/config\n'}
+[31.243449] (smart_agv) StdoutLine: {'line': b'creating /home/jetson_orin/agv_wifi_update/smart_agv/install/smart_agv/share/smart_agv/launch\n'}
+[31.243590] (smart_agv) StdoutLine: {'line': b'symbolically linking /home/jetson_orin/agv_wifi_update/smart_agv/build/smart_agv/launch/display.launch.py -> /home/jetson_orin/agv_wifi_update/smart_agv/install/smart_agv/share/smart_agv/launch\n'}
+[31.243728] (smart_agv) StdoutLine: {'line': b'creating /home/jetson_orin/agv_wifi_update/smart_agv/install/smart_agv/share/smart_agv/rviz\n'}
+[31.243867] (smart_agv) StdoutLine: {'line': b'symbolically linking /home/jetson_orin/agv_wifi_update/smart_agv/build/smart_agv/rviz/smart_agv.rviz -> /home/jetson_orin/agv_wifi_update/smart_agv/install/smart_agv/share/smart_agv/rviz\n'}
+[31.244002] (smart_agv) StdoutLine: {'line': b'creating /home/jetson_orin/agv_wifi_update/smart_agv/install/smart_agv/share/smart_agv/urdf\n'}
+[31.244129] (smart_agv) StdoutLine: {'line': b'symbolically linking /home/jetson_orin/agv_wifi_update/smart_agv/build/smart_agv/urdf/smart_agv.urdf -> /home/jetson_orin/agv_wifi_update/smart_agv/install/smart_agv/share/smart_agv/urdf\n'}
+[31.254692] (-) TimerEvent: {}
+[31.337364] (smart_agv) CommandEnded: {'returncode': 0}
+[31.354970] (-) TimerEvent: {}
+[31.381299] (smart_agv) JobEnded: {'identifier': 'smart_agv', 'rc': 0}
+[31.383412] (-) EventReactorShutdown: {}
